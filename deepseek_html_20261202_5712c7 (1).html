@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripToDeal | Egypt Destination Management & B2B Partner</title>
+    <meta name="description" content="Your trusted Egypt Destination Management Partner. We design and deliver complete travel programs, sports tourism, and educational group travel for international markets.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* ═══════════════ GLOBAL DESIGN SYSTEM ═══════════════ */
+        :root {
+            --navy: #0A192F;
+            --sand: #C5A880;
+            --sand-light: #E2D1B9;
+            --off-white: #FCFBF7;
+            --text-dark: #112240;
+            --text-muted: #6B7280;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Montserrat', sans-serif;
+            
+            --transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { 
+            font-family: var(--font-body); 
+            background-color: var(--off-white); 
+            color: var(--text-dark); 
+            line-height: 1.7; 
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; color: var(--navy); line-height: 1.2; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        img { max-width: 100%; display: block; object-fit: cover; }
+        .container { width: 90%; max-width: 1300px; margin: 0 auto; }
+
+        /* ═══════════════ NAVBAR ═══════════════ */
+        .navbar {
+            position: fixed; top: 0; left: 0; width: 100%;
+            padding: 1.5rem 0; z-index: 1000;
+            transition: var(--transition);
+        }
+        .navbar.scrolled {
+            background: rgba(252, 251, 247, 0.95); backdrop-filter: blur(10px);
+            padding: 1rem 0; box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        .navbar.scrolled .logo, .navbar.scrolled .nav-links a { color: var(--navy); }
+        .navbar.scrolled .btn-nav { border-color: var(--navy); color: var(--navy); }
+        
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        
+        .logo { font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700; color: #fff; letter-spacing: 1px; }
+        .logo span { color: var(--sand); }
+        
+        .nav-links { display: flex; gap: 2rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; color: #fff; }
+        .nav-links a:hover { color: var(--sand); }
+        
+        .btn-nav { 
+            border: 1px solid #fff; color: #fff; padding: 0.7rem 1.8rem; 
+            font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; border-radius: 2px;
+        }
+        .btn-nav:hover { background: #fff; color: var(--navy); }
+
+        /* ═══════════════ HERO SECTION ═══════════════ */
+        .hero {
+            position: relative; height: 100vh; display: flex; align-items: center; justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(10, 25, 47, 0.5), rgba(10, 25, 47, 0.7)), 
+                        url('https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/2021-10-16%20(1).jpg') center/cover fixed;
+        }
+        .hero-content { max-width: 900px; padding: 0 20px; color: #fff; margin-top: 50px; }
+        .hero-subtitle { font-size: 0.85rem; font-weight: 600; letter-spacing: 5px; text-transform: uppercase; margin-bottom: 1.5rem; display: block; color: var(--sand-light); }
+        .hero h1 { font-size: clamp(3rem, 6vw, 5rem); color: #fff; margin-bottom: 1.5rem; font-weight: 400; line-height: 1.1; }
+        .hero p { font-size: 1.2rem; color: #e2e8f0; max-width: 700px; margin: 0 auto 3rem; font-weight: 300; }
+        
+        .btn-primary { 
+            background: var(--sand); color: var(--navy); padding: 1.2rem 3rem; 
+            font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.8rem;
+            border-radius: 2px; display: inline-block; border: 1px solid var(--sand);
+        }
+        .btn-primary:hover { background: transparent; color: var(--sand); }
+        .btn-secondary {
+            background: transparent; color: #fff; padding: 1.2rem 3rem;
+            font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.8rem;
+            border-radius: 2px; display: inline-block; border: 1px solid #fff; margin-left: 15px;
+        }
+        .btn-secondary:hover { background: #fff; color: var(--navy); }
+
+        /* ═══════════════ SECTION TITLES ═══════════════ */
+        .section-title { text-align: center; margin-bottom: 4rem; }
+        .section-title .subtitle { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px; color: var(--sand); font-weight: 600; display: block; margin-bottom: 1rem; }
+        .section-title h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 400; }
+        .section-title p { color: var(--text-muted); max-width: 600px; margin: 1rem auto 0; font-size: 1.05rem; }
+
+        /* ═══════════════ ABOUT / 3 PILLARS ═══════════════ */
+        .about-pillars { padding: 8rem 0; background: #fff; }
+        .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 4rem; }
+        .pillar { text-align: center; padding: 3rem 2rem; border: 1px solid #eee; border-radius: 4px; transition: var(--transition); }
+        .pillar:hover { box-shadow: 0 15px 30px rgba(0,0,0,0.05); transform: translateY(-5px); border-color: var(--sand); }
+        .pillar-icon { font-size: 2.5rem; color: var(--sand); margin-bottom: 1.5rem; }
+        .pillar h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+        .pillar p { font-size: 0.95rem; color: var(--text-muted); }
+
+        /* ═══════════════ PROGRAMS ═══════════════ */
+        .programs { padding: 8rem 0; background: var(--off-white); }
+        .programs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+        .prog-card { background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: var(--transition); }
+        .prog-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .prog-img { height: 200px; width: 100%; object-fit: cover; }
+        .prog-content { padding: 2rem; }
+        .prog-content h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+        .prog-content p { font-size: 0.9rem; color: var(--text-muted); }
+
+        /* ═══════════════ SPORTS TOURISM (Strategic Highlight) ═══════════════ */
+        .sports { position: relative; padding: 8rem 0; color: #fff; background: var(--navy); overflow: hidden; }
+        .sports-bg {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/2021-10-16%20(4).jpg') center/cover;
+            opacity: 0.2;
+        }
+        .sports-content { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .sports h2 { color: #fff; font-size: 3rem; margin-bottom: 1.5rem; font-weight: 400; }
+        .sports p { color: #a0aec0; margin-bottom: 2rem; font-size: 1.1rem; }
+        .sports-list { list-style: none; }
+        .sports-list li { margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 15px; font-size: 1rem; color: #e2e8f0; }
+        .sports-list li::before { content: '✓'; color: var(--sand); font-weight: bold; font-size: 1.2rem; }
+
+        /* ═══════════════ B2B PARTNERSHIP ═══════════════ */
+        .b2b { padding: 8rem 0; background: #fff; }
+        .b2b-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .b2b-text h2 { font-size: 3rem; margin-bottom: 1.5rem; font-weight: 400; }
+        .b2b-text p { color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem; }
+        .b2b-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .b2b-list li { font-weight: 500; display: flex; align-items: center; gap: 10px; }
+        .b2b-list li::before { content: '▪'; color: var(--sand); font-size: 1.5rem; }
+        .b2b-img { height: 500px; border-radius: 4px; background: url('https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/IMG_1732.JPG') center/cover; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+        /* ═══════════════ CTA / CONTACT ═══════════════ */
+        .cta-section { padding: 8rem 0; background: var(--navy); text-align: center; color: #fff; border-bottom: 5px solid var(--sand); }
+        .cta-section h2 { color: #fff; font-size: 3.5rem; margin-bottom: 1.5rem; font-weight: 400; }
+        .cta-section p { color: #a0aec0; font-size: 1.2rem; max-width: 600px; margin: 0 auto 3rem; }
+        .contact-info { display: flex; justify-content: center; gap: 3rem; margin-top: 2rem; font-size: 1.1rem; }
+        .contact-info a { color: var(--sand); border-bottom: 1px solid transparent; }
+        .contact-info a:hover { border-bottom-color: var(--sand); }
+
+        /* ═══════════════ FOOTER ═══════════════ */
+        .footer { background: #050C1A; color: #6B7280; padding: 2rem 0; text-align: center; font-size: 0.85rem; }
+        .footer a { color: var(--sand); }
+
+        /* ═══════════════ RESPONSIVE ═══════════════ */
+        @media (max-width: 992px) {
+            .pillars-grid, .programs-grid, .sports-content, .b2b-wrapper { grid-template-columns: 1fr; }
+            .b2b-img { height: 350px; }
+            .hero { background-attachment: scroll; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.8rem; }
+            .btn-secondary { margin-left: 0; margin-top: 15px; display: block; }
+            .b2b-list { grid-template-columns: 1fr; }
+            .contact-info { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Trip<span>To</span>Deal</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#programs">Programs</a>
+                <a href="#sports">Sports</a>
+                <a href="#b2b">B2B Partners</a>
+            </div>
+            <a href="#contact" class="btn-nav">Request Proposal</a>
+        </div>
+    </nav>
+
+    <!-- 01. HERO SECTION -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="hero-subtitle">Inbound Tourism · Egypt</span>
+            <h1>Discover Egypt. Experience More.</h1>
+            <p>Your Trusted Egypt Destination Management Partner. We design, organize, and deliver complete Egypt travel programs for international tour operators, agencies, and specialist groups.</p>
+            <div>
+                <a href="#programs" class="btn-primary">Explore Programs</a>
+                <a href="#contact" class="btn-secondary">Partner With Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 02. ABOUT & 3 PILLARS -->
+    <section class="about-pillars" id="about">
+        <div class="container">
+            <div class="section-title">
+                <span class="subtitle">Who We Are</span>
+                <h2>Your On-Ground Partner in Egypt</h2>
+                <p>We do not sell individual trips; we provide complete, ready-to-sell Egypt programs for international markets, fully customizable to your clients' needs.</p>
+            </div>
+            
+            <div class="pillars-grid">
+                <div class="pillar">
+                    <div class="pillar-icon">🏛️</div>
+                    <h3>Complete Travel Programs</h3>
+                    <p>Comprehensive itineraries covering Cairo, Luxor, Aswan, the Red Sea, Sinai, Alexandria, and the Western Desert Oases.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-icon">⚽</div>
+                    <h3>Sports Tourism</h3>
+                    <p>Organizing sports camps, team visits, international tournaments, and sports exchange programs in Egypt.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-icon">🎓</div>
+                    <h3>Educational & Group</h3>
+                    <p>Tailored programs for students, universities, schools, and international institutional groups.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03. EGYPT TRAVEL PROGRAMS -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-title">
+                <span class="subtitle">Our Portfolio</span>
+                <h2>Egypt Travel Programs</h2>
+                <p>Professional, customizable products for your market.</p>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="prog-card">
+                    <img src="https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/2021-10-16%20(7).jpg" alt="Classic Egypt" class="prog-img">
+                    <div class="prog-content">
+                        <h3>Classic Egypt</h3>
+                        <p>Cairo, Luxor, Aswan & Nile Cruises.</p>
+                    </div>
+                </div>
+                <div class="prog-card">
+                    <img src="https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/2021-10-16%20(8).jpg" alt="Religious Journeys" class="prog-img">
+                    <div class="prog-content">
+                        <h3>Religious & Spiritual</h3>
+                        <p>Sinai, Biblical Heritage & Sacred Egypt.</p>
+                    </div>
+                </div>
+                <div class="prog-card">
+                    <img src="https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/2021-10-16%20(1).jpg" alt="Nature & Adventure" class="prog-img">
+                    <div class="prog-content">
+                        <h3>Nature & Adventure</h3>
+                        <p>Oases, deserts and unique off-the-beaten-path experiences.</p>
+                    </div>
+                </div>
+                <div class="prog-card">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" alt="Red Sea" class="prog-img">
+                    <div class="prog-content">
+                        <h3>Red Sea Holidays</h3>
+                        <p>Hurghada, Sharm El Sheikh & coastal resort experiences.</p>
+                    </div>
+                </div>
+                <div class="prog-card">
+                    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80" alt="Egypt Discovery" class="prog-img">
+                    <div class="prog-content">
+                        <h3>Egypt Discovery</h3>
+                        <p>Alexandria, Mediterranean coast and rich heritage.</p>
+                    </div>
+                </div>
+                <div class="prog-card">
+                    <img src="https://raw.githubusercontent.com/tamerato2008-create/Egypt-Program-/main/IMG_5910a.JPG" alt="Tailor-Made" class="prog-img">
+                    <div class="prog-content">
+                        <h3>Tailor-Made Journeys</h3>
+                        <p>Custom-designed programs built specifically for your international market.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04. SPORTS TOURISM (Dedicated Section) -->
+    <section class="sports" id="sports">
+        <div class="sports-bg"></div>
+        <div class="container sports-content">
+            <div>
+                <span class="subtitle" style="color: var(--sand);">Strategic Specialization</span>
+                <h2>Bringing International Sports Groups to Egypt.</h2>
+                <p>TripToDeal develops and coordinates sports tourism programs for international teams, clubs, academies, and sports organizations. We combine athletic activity with the ultimate Egyptian travel experience.</p>
+                <a href="#contact" class="btn-primary" style="margin-top: 1rem;">Plan a Sports Camp</a>
+            </div>
+            <div>
+                <ul class="sports-list">
+                    <li>Football and sports training camps.</li>
+                    <li>International sports team visits.</li>
+                    <li>Sports group travel and accommodation coordination.</li>
+                    <li>Training facilities and sports venue arrangements.</li>
+                    <li>Cultural excursions and leisure programs.</li>
+                    <li>Sports events and international exchange programs.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 05. B2B PARTNERSHIP MODEL -->
+    <section class="b2b" id="b2b">
+        <div class="container b2b-wrapper">
+            <div class="b2b-text">
+                <span class="subtitle">Partnership Model</span>
+                <h2>Your Market. Our Destination Expertise.</h2>
+                <p>We provide complete ground arrangements, itinerary development, local coordination, and flawless on-ground delivery for your clients.</p>
+                
+                <ul class="b2b-list">
+                    <li>International Tour Operators</li>
+                    <li>Travel Agencies</li>
+                    <li>Group Travel Organizers</li>
+                    <li>Educational Institutions</li>
+                    <li>Sports Clubs & Organizations</li>
+                    <li>Specialist Travel Companies</li>
+                </ul>
+            </div>
+            <div class="b2b-img"></div>
+        </div>
+    </section>
+
+    <!-- 06. CTA & CONTACT -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Let's Bring Your Clients to Egypt.</h2>
+            <p>Whether you are looking for a ready-made Egypt program or a tailor-made itinerary for your market, TripToDeal is ready to become your local destination partner.</p>
+            
+            <div class="contact-info">
+                <a href="mailto:tamer@triptodeal.com">✉ tamer@triptodeal.com</a>
+                <a href="https://triptodeal.com">🌐 triptodeal.com</a>
+            </div>
+            <p style="font-size: 0.9rem; margin-top: 2rem; color: var(--sand);">Established in 2009 | Over 20 Years of Inbound Tourism Experience</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 TripToDeal. Licensed Egyptian Tour Operator. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS for Navbar Scroll -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
