@@ -1,1 +1,1344 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A private 9-day Egypt cultural journey through Cairo, Luxor, the Nile, Aswan and Abu Simbel, arranged by TripToDeal Destination Management Company.">
+<title>Private Cultural & Nile Journey | TripToDeal Egypt</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #0A1928;
+  --navy-2: #10283D;
+  --navy-3: #17354B;
+  --gold: #C6A46A;
+  --gold-light: #DCC397;
+  --gold-pale: #F3EBDD;
+  --cream: #F5F3EE;
+  --paper: #FFFFFF;
+  --ink: #152238;
+  --muted: #526477;
+  --line: #E5E2DB;
+  --ok: #26734D;
+  --no: #B42318;
+  --radius: 18px;
+  --shadow: 0 18px 50px rgba(10,25,40,.10);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3,h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--navy);
+  margin: 0 0 .5em;
+  line-height: 1.2;
+}
+
+h1 { font-size: clamp(30px,5vw,54px); }
+h2 { font-size: clamp(22px,3vw,30px); }
+h3 { font-size: 19px; }
+
+p { margin: 0 0 12px; }
+ul { margin: 0 0 0 18px; padding: 0; }
+li { margin: 6px 0; }
+img { display: block; max-width: 100%; }
+
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  color: #fff;
+  overflow: hidden;
+  background: var(--navy);
+  min-height: 600px;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--navy);
+  opacity: .55;
+  transition: opacity .6s;
+}
+
+.hero-bg:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10,25,40,.48) 0%,
+    rgba(10,25,40,.88) 55%,
+    rgba(10,25,40,.98) 100%
+  );
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 72px 22px 170px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.brand-mark {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: linear-gradient(135deg,var(--gold),var(--gold-light));
+  display: grid;
+  place-items: center;
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 20px;
+  box-shadow: 0 10px 28px rgba(198,164,106,.25);
+}
+
+.brand-name {
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.brand-sub {
+  font-size: 12px;
+  color: var(--gold-light);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  color: #fff;
+  max-width: 820px;
+  text-shadow: 0 2px 24px rgba(0,0,0,.5);
+}
+
+.hero-lede {
+  color: #E0E7ED;
+  max-width: 640px;
+  font-size: 18px;
+  margin-top: 14px;
+}
+
+.hero-chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.chip {
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(220,195,151,.35);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  backdrop-filter: blur(6px);
+}
+
+.chip b {
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.hero-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  z-index: 1;
+}
+
+/* STRIP */
+
+.strip {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-top: -60px;
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  overflow: hidden;
+}
+
+.strip-cell {
+  padding: 22px 20px;
+  border-right: 1px solid var(--line);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.strip-cell:last-child { border-right: none; }
+
+.strip-ico {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  background: linear-gradient(135deg,var(--gold-pale),#F8F5EF);
+  display: grid;
+  place-items: center;
+  color: #8F7041;
+}
+
+.strip-cell h4 {
+  margin: 0;
+  font-family: 'Inter',sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.strip-cell p {
+  margin: 2px 0 0;
+  font-weight: 600;
+  color: var(--navy);
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+/* SECTIONS */
+
+.section { margin: 64px 0; }
+
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.section-head .num {
+  font-family: 'Playfair Display',serif;
+  font-size: 36px;
+  color: var(--gold);
+  font-weight: 700;
+  line-height: 1;
+  min-width: 70px;
+  border-right: 2px solid var(--gold-light);
+  padding-right: 16px;
+}
+
+.section-head h2 { margin: 0; }
+
+.section-head p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(10,25,40,.06);
+  border: 1px solid var(--line);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap: 22px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 18px;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(12,1fr);
+  gap: 14px;
+}
+
+.gallery figure {
+  margin: 0;
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(10,25,40,.14);
+  background: var(--navy);
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.gallery figure:hover img { transform: scale(1.05); }
+
+.gallery figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px 18px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: 'Inter',sans-serif;
+  background: linear-gradient(0deg,rgba(10,25,40,.92),transparent);
+}
+
+.g-1 { grid-column: span 7; aspect-ratio: 16/10; }
+.g-2 { grid-column: span 5; aspect-ratio: 16/10; }
+.g-3,.g-4,.g-5 { grid-column: span 4; aspect-ratio: 1/1; }
+
+/* ROUTE */
+
+.route {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: center;
+  background: linear-gradient(135deg,var(--navy),var(--navy-2) 50%,var(--navy-3));
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 38px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.route:before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle,rgba(198,164,106,.18),transparent 70%);
+}
+
+.route h2 { color: #fff; position: relative; }
+.route p { color: #C7D4E0; position: relative; }
+.route-svg { width: 100%; height: auto; position: relative; }
+
+.route-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 22px;
+  position: relative;
+}
+
+.route-stat {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(220,195,151,.25);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.route-stat b {
+  display: block;
+  color: var(--gold-light);
+  font-size: 22px;
+  font-family: 'Playfair Display',serif;
+}
+
+.route-stat span {
+  font-size: 11px;
+  color: #C7D4E0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* TIMELINE */
+
+.timeline { position: relative; padding-left: 38px; }
+
+.timeline:before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg,var(--gold),var(--gold-light),transparent);
+}
+
+.day { position: relative; margin-bottom: 20px; }
+
+.day-node {
+  position: absolute;
+  left: -38px;
+  top: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 0 0 4px var(--cream),0 6px 16px rgba(198,164,106,.35);
+  font-family: 'Inter',sans-serif;
+}
+
+.day-body {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 18px rgba(10,25,40,.05);
+  transition: .2s;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.day-body:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(10,25,40,.1);
+}
+
+.day-img {
+  width: 180px;
+  height: 130px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--navy);
+  flex: 0 0 auto;
+}
+
+.day-img img { width: 100%; height: 100%; object-fit: cover; }
+
+.day-content { min-width: 0; }
+
+.day-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.day-title h3 { margin: 0; font-size: 18px; }
+
+.day-loc {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9A7946;
+  font-weight: 700;
+  font-family: 'Inter',sans-serif;
+}
+
+.day-desc { margin: 8px 0 12px; color: #334; font-size: 15px; }
+
+.day-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tag {
+  background: var(--gold-pale);
+  color: #755C36;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-weight: 500;
+}
+
+.meals { display: flex; gap: 6px; margin-top: 10px; }
+
+.m {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: 'Inter',sans-serif;
+}
+
+.m.on {
+  background: #E7F1EA;
+  color: var(--ok);
+  border: 1px solid #BED8C5;
+}
+
+.m.off {
+  background: #F7E7E6;
+  color: var(--no);
+  border: 1px solid #F0C5C1;
+}
+
+/* INCLUSIONS */
+
+.inc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 14px;
+}
+
+.inc-item {
+  display: flex;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  align-items: flex-start;
+}
+
+.inc-item svg { flex: 0 0 auto; margin-top: 2px; }
+.inc-item p { margin: 0; font-size: 14px; }
+
+/* HOTEL AND CRUISE CARDS */
+
+.opt-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(10,25,40,.06);
+  display: flex;
+  flex-direction: column;
+  transition: .2s;
+}
+
+.opt-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(10,25,40,.12);
+}
+
+.opt-card.rec {
+  border-color: var(--gold);
+  box-shadow: 0 12px 34px rgba(198,164,106,.16);
+}
+
+.opt-photo {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.opt-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.opt-card:hover .opt-photo img { transform: scale(1.06); }
+
+.opt-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 11px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  z-index: 2;
+  box-shadow: 0 4px 14px rgba(198,164,106,.3);
+}
+
+.opt-badge.alt {
+  background: #E9EDF0;
+  color: var(--navy);
+  box-shadow: none;
+}
+
+.opt-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.opt-body h3 { margin: 0 0 6px; }
+.opt-body p { font-size: 14px; color: #334; margin: 0 0 10px; }
+.opt-body ul { margin: 0; font-size: 13.5px; color: #445; }
+.opt-body ul li { margin: 4px 0; }
+
+/* HIGHLIGHT */
+
+.highlight {
+  background: linear-gradient(135deg,#F3EBDD,#EAE0CE);
+  border: 1px solid #DCC397;
+  border-radius: var(--radius);
+  padding: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  box-shadow: 0 12px 34px rgba(10,25,40,.08);
+}
+
+.highlight-img { min-height: 380px; background: var(--navy); }
+.highlight-img img { width: 100%; height: 100%; object-fit: cover; }
+
+.highlight-content { padding: 30px; }
+.highlight h2 { color: var(--navy); }
+
+.highlight .schedule {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  margin-top: 12px;
+}
+
+.sched-row {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px dashed #D8D0C2;
+  font-size: 14px;
+}
+
+.sched-row:last-child { border: none; }
+
+.sched-row b {
+  min-width: 78px;
+  color: #947342;
+  font-family: 'Inter',sans-serif;
+  font-size: 12px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  padding-top: 2px;
+}
+
+/* PRACTICAL */
+
+.prac {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 16px;
+}
+
+.prac-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  gap: 14px;
+}
+
+.prac-ico {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: linear-gradient(135deg,var(--gold-pale),#F8F5EF);
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: #8F7041;
+}
+
+.prac-card h4 {
+  margin: 0 0 4px;
+  font-family: 'Inter',sans-serif;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.prac-card p { margin: 0; font-size: 13.5px; color: #445; }
+
+/* FOOTER */
+
+.footer {
+  margin-top: 80px;
+  background: var(--navy);
+  color: #C7D4E0;
+  padding: 48px 0 30px;
+  border-top: 4px solid var(--gold);
+}
+
+.footer h4 { color: #fff; margin-bottom: 6px; }
+.footer a { color: var(--gold-light); text-decoration: none; }
+.footer a:hover { color: #fff; }
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+}
+
+.footer small {
+  color: #9BAFC0;
+  display: block;
+  margin-top: 16px;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:860px) {
+  .strip { grid-template-columns: 1fr 1fr; }
+  .strip-cell:nth-child(2) { border-right: none; }
+  .route,.highlight { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .hero-inner { padding: 50px 22px 140px; }
+  .day-body { grid-template-columns: 1fr; }
+  .day-img { width: 100%; height: 170px; }
+  .g-1,.g-2,.g-3,.g-4,.g-5 { grid-column: span 12; aspect-ratio: 16/10; }
+}
+
+@media(max-width:520px) {
+  .strip { grid-template-columns: 1fr; }
+  .strip-cell { border-right: none; border-bottom: 1px solid var(--line); }
+  .route-stats { grid-template-columns: 1fr 1fr; }
+  .section-head .num { font-size: 26px; min-width: 46px; }
+  .route { padding: 25px; }
+  .highlight-content { padding: 22px; }
+  .hero-lede { font-size: 16px; }
+}
+
+@media print {
+  body { background: #fff; }
+  .hero-inner { padding: 30px 22px 60px; min-height: auto; }
+  .strip { margin-top: 0; box-shadow: none; border: 1px solid #ccc; }
+  .day-body,.card,.opt-card,.highlight { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; }
+  .hero-wave,.step:before { display: none; }
+  .section { page-break-inside: avoid; margin: 30px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<script>
+const IMAGES = {
+  "hero": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=1920",
+
+  "gallery-pyramids": "https://commons.wikimedia.org/wiki/Special:FilePath/Kheops-Pyramid.jpg?width=1200",
+  "gallery-giza": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Sphinx_of_Giza_-_20080716a.jpg?width=1200",
+  "gallery-karnak": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=1200&q=80",
+  "gallery-nile": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80",
+  "gallery-abusimbel": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Temple_of_Ramesses_II.jpg?width=1200",
+
+  "day1-cairo": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=600&q=80",
+  "day2-pyramids": "https://commons.wikimedia.org/wiki/Special:FilePath/Kheops-Pyramid.jpg?width=600",
+  "day3-oldcairo": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=600&q=80",
+  "day4-karnak": "https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=600&q=80",
+  "day5-valley": "https://images.unsplash.com/photo-1587647567713-6f9c2f7d4c1b?auto=format&fit=crop&w=600&q=80",
+  "day6-edfu": "https://images.unsplash.com/photo-1590073844006-33379778ae09?auto=format&fit=crop&w=600&q=80",
+  "day7-abusimbel": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Temple_of_Ramesses_II.jpg?width=600",
+  "day8-felucca": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=600&q=80",
+  "day9-departure": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=600&q=80",
+
+  "hotel-pyramids": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+  "hotel-alayoubi": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1200&q=80",
+
+  "cruise-royal": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
+  "cruise-beau": "https://images.unsplash.com/photo-1568194157720-8d8721e6f4b9?auto=format&fit=crop&w=1200&q=80",
+
+  "abusimbel-highlight": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Temple_of_Ramesses_II.jpg?width=1000"
+};
+</script>
+
+<header class="hero">
+  <div class="hero-bg" data-bg="hero"></div>
+  <div class="hero-inner">
+    <div class="brand">
+      <div class="brand-mark">TD</div>
+      <div>
+        <div class="brand-name">TripToDeal</div>
+        <div class="brand-sub">Egypt Destination Management</div>
+      </div>
+    </div>
+
+    <h1>Private Cultural &amp; Nile Journey</h1>
+    <p class="hero-lede">
+      Cairo · Luxor · Ultra Deluxe Nile Cruise · Aswan · Abu Simbel —
+      a curated nine-day private program designed around two travelers,
+      an Egyptologist, and the timeless Nile.
+    </p>
+
+    <div class="hero-chips">
+      <span class="chip"><b>9 Days / 8 Nights</b></span>
+      <span class="chip">Private — 2 Adults</span>
+      <span class="chip">4★ Cairo Hotel</span>
+      <span class="chip">5★ Nile Cruise</span>
+      <span class="chip">Vegan Friendly</span>
+    </div>
+  </div>
+
+  <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none">
+    <path d="M0,30 C360,70 720,-10 1080,30 C1260,50 1380,40 1440,35 L1440,60 L0,60 Z" fill="#F5F3EE"/>
+  </svg>
+</header>
+
+<div class="wrap">
+  <div class="strip">
+    <div class="strip-cell">
+      <div class="strip-ico">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="18" rx="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/>
+          <line x1="8" y1="2" x2="8" y2="6"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+      </div>
+      <div><h4>Duration</h4><p>9 Days / 8 Nights</p></div>
+    </div>
+
+    <div class="strip-cell">
+      <div class="strip-ico">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      </div>
+      <div><h4>Group Size</h4><p>Private — 2 Adults</p></div>
+    </div>
+
+    <div class="strip-cell">
+      <div class="strip-ico">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+        </svg>
+      </div>
+      <div><h4>Guiding</h4><p>Private Egyptologist</p></div>
+    </div>
+
+    <div class="strip-cell">
+      <div class="strip-ico">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      </div>
+      <div><h4>Meal Plan</h4><p>BB + Lunches + Full Board</p></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section class="section">
+  <div class="section-head">
+    <div class="num">00</div>
+    <div><h2>Egypt in Pictures</h2><p>A visual preview of the wonders you will experience.</p></div>
+  </div>
+
+  <div class="gallery">
+    <figure class="g-1"><img data-img="gallery-pyramids" alt="Pyramids of Giza" loading="lazy"><figcaption>Pyramids of Giza — Cairo</figcaption></figure>
+    <figure class="g-2"><img data-img="gallery-giza" alt="The Sphinx" loading="lazy"><figcaption>The Great Sphinx</figcaption></figure>
+    <figure class="g-3"><img data-img="gallery-karnak" alt="Karnak Temple" loading="lazy"><figcaption>Karnak Temple — Luxor</figcaption></figure>
+    <figure class="g-4"><img data-img="gallery-nile" alt="The Nile River" loading="lazy"><figcaption>The Nile River</figcaption></figure>
+    <figure class="g-5"><img data-img="gallery-abusimbel" alt="Abu Simbel" loading="lazy"><figcaption>Abu Simbel</figcaption></figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="route">
+    <div>
+      <h2>The Journey at a Glance</h2>
+      <p>
+        A perfectly balanced route from the Pyramids of Giza to the temples
+        of Nubia — traveling the Nile in the most comfortable season,
+        with domestic flights included and every transfer private.
+      </p>
+
+      <div class="route-stats">
+        <div class="route-stat"><b>03</b><span>Nights in Cairo</span></div>
+        <div class="route-stat"><b>04</b><span>Nights on the Nile</span></div>
+        <div class="route-stat"><b>01</b><span>Final Night Cairo</span></div>
+        <div class="route-stat"><b>02</b><span>Domestic Flights</span></div>
+      </div>
+    </div>
+
+    <div>
+      <svg class="route-svg" viewBox="0 0 360 460">
+        <defs>
+          <linearGradient id="river" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#DCC397"/>
+            <stop offset="100%" stop-color="#C6A46A"/>
+          </linearGradient>
+        </defs>
+
+        <path d="M180,40 C160,120 200,200 180,280 C160,360 200,420 180,440"
+          stroke="url(#river)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9"/>
+
+        <circle cx="180" cy="70" r="10" fill="#C6A46A"/>
+        <circle cx="180" cy="70" r="18" fill="none" stroke="#DCC397" stroke-width="1.5" opacity=".5"/>
+        <text x="205" y="76" fill="#fff" font-family="Inter" font-size="14" font-weight="600">Cairo</text>
+        <text x="205" y="93" fill="#C7D4E0" font-family="Inter" font-size="11">3 nights · Pyramids</text>
+
+        <circle cx="185" cy="240" r="10" fill="#C6A46A"/>
+        <circle cx="185" cy="240" r="18" fill="none" stroke="#DCC397" stroke-width="1.5" opacity=".5"/>
+        <text x="210" y="246" fill="#fff" font-family="Inter" font-size="14" font-weight="600">Luxor</text>
+        <text x="210" y="263" fill="#C7D4E0" font-family="Inter" font-size="11">Embark · Karnak</text>
+
+        <circle cx="180" cy="400" r="10" fill="#C6A46A"/>
+        <circle cx="180" cy="400" r="18" fill="none" stroke="#DCC397" stroke-width="1.5" opacity=".5"/>
+        <text x="205" y="406" fill="#fff" font-family="Inter" font-size="14" font-weight="600">Aswan</text>
+        <text x="205" y="423" fill="#C7D4E0" font-family="Inter" font-size="11">Philae · Abu Simbel</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="num">01</div>
+    <div>
+      <h2>Day-by-Day Itinerary</h2>
+      <p>Meal markers · <span style="color:var(--ok);font-weight:700">B L D</span> included · <span style="color:var(--no);font-weight:700">B L D</span> not included</p>
+    </div>
+  </div>
+
+  <div class="timeline">
+
+    <div class="day"><div class="day-node">1</div><div class="day-body">
+      <div class="day-img"><img data-img="day1-cairo" alt="Cairo arrival" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Cairo</span><h3>Arrival &amp; Welcome</h3></div></div>
+        <p class="day-desc">Meet &amp; assist at Cairo International Airport. Private transfer to the 4-star hotel, welcome briefing with your Egyptologist, and a free evening to settle in.</p>
+        <div class="day-meta"><span class="tag">Private transfer</span><span class="tag">Welcome briefing</span><span class="tag">Overnight Cairo</span></div>
+        <div class="meals"><span class="m off">B</span><span class="m off">L</span><span class="m off">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">2</div><div class="day-body">
+      <div class="day-img"><img data-img="day2-pyramids" alt="Pyramids" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Giza &amp; Cairo</span><h3>Pyramids &amp; Grand Egyptian Museum</h3></div></div>
+        <p class="day-desc">Private guided visit to the Giza Pyramids and Sphinx, followed by the Grand Egyptian Museum (GEM). Lunch at a selected local restaurant.</p>
+        <div class="day-meta"><span class="tag">Pyramids &amp; Sphinx</span><span class="tag">Lunch included</span><span class="tag">GEM</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m off">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">3</div><div class="day-body">
+      <div class="day-img"><img data-img="day3-oldcairo" alt="Old Cairo" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Old Cairo</span><h3>Religions Complex &amp; Lake Fustat</h3></div></div>
+        <p class="day-desc">Full visit to the Religions Complex — Hanging Church, Abu Serga, Ben Ezra Synagogue and Amr Ibn Al-Aas Mosque. Lakeside lunch at Lake Fustat. Optional afternoon at Khan el-Khalili.</p>
+        <div class="day-meta"><span class="tag">Religions Complex</span><span class="tag">Lake Fustat lunch</span><span class="tag">Optional bazaar</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m off">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">4</div><div class="day-body">
+      <div class="day-img"><img data-img="day4-karnak" alt="Karnak" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Luxor · Embark Cruise</span><h3>Fly to Luxor · Karnak &amp; Luxor Temples</h3></div></div>
+        <p class="day-desc">Domestic flight Cairo–Luxor. Embarkation on the 5-star cruise. Afternoon visit to Karnak and Luxor Temples. Full board begins.</p>
+        <div class="day-meta"><span class="tag">Domestic flight</span><span class="tag">Embarkation</span><span class="tag">Overnight onboard</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m on">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">5</div><div class="day-body">
+      <div class="day-img"><img data-img="day5-valley" alt="Valley of the Kings" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Luxor West Bank · Edfu</span><h3>Valley of the Kings · Sail to Edfu</h3></div></div>
+        <p class="day-desc">Valley of the Kings, Hatshepsut Temple and the Colossi of Memnon. Afternoon sailing to Edfu along the Nile.</p>
+        <div class="day-meta"><span class="tag">Valley of the Kings</span><span class="tag">Hatshepsut</span><span class="tag">Overnight onboard</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m on">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">6</div><div class="day-body">
+      <div class="day-img"><img data-img="day6-edfu" alt="Edfu" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Edfu · Kom Ombo · Aswan</span><h3>Temple of Horus · Kom Ombo Temple</h3></div></div>
+        <p class="day-desc">Temple of Horus in Edfu; sail to Kom Ombo; visit Kom Ombo Temple; continue sailing to Aswan.</p>
+        <div class="day-meta"><span class="tag">Edfu Temple</span><span class="tag">Kom Ombo</span><span class="tag">Overnight onboard</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m on">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">7</div><div class="day-body">
+      <div class="day-img"><img data-img="day7-abusimbel" alt="Abu Simbel" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Aswan · Abu Simbel</span><h3>Authentic Aswan &amp; Nubian Experience</h3></div></div>
+        <p class="day-desc">Optional private Abu Simbel excursion. Afternoon: Philae Temple, High Dam and Unfinished Obelisk, followed by an authentic Nubian eco-village experience.</p>
+        <div class="day-meta"><span class="tag">Abu Simbel optional</span><span class="tag">Philae &amp; High Dam</span><span class="tag">Nubian eco-village</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m on">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">8</div><div class="day-body">
+      <div class="day-img"><img data-img="day8-felucca" alt="Felucca" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Aswan · Cairo</span><h3>Felucca · Fly to Cairo</h3></div></div>
+        <p class="day-desc">Private felucca sail to Kitchener's Island (Aswan Botanical Garden). Disembarkation; domestic flight Aswan–Cairo; late lunch in Cairo upon arrival.</p>
+        <div class="day-meta"><span class="tag">Felucca sail</span><span class="tag">Domestic flight</span><span class="tag">Overnight Cairo</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m on">L</span><span class="m off">D</span></div>
+      </div>
+    </div></div>
+
+    <div class="day"><div class="day-node">9</div><div class="day-body">
+      <div class="day-img"><img data-img="day9-departure" alt="Cairo departure" loading="lazy"></div>
+      <div class="day-content">
+        <div class="day-title"><div><span class="day-loc">Cairo</span><h3>Final Departure</h3></div></div>
+        <p class="day-desc">Breakfast at the hotel, then a private transfer to Cairo International Airport. End of services.</p>
+        <div class="day-meta"><span class="tag">Breakfast</span><span class="tag">Private transfer</span><span class="tag">End of services</span></div>
+        <div class="meals"><span class="m on">B</span><span class="m off">L</span><span class="m off">D</span></div>
+      </div>
+    </div></div>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="num">03</div>
+    <div><h2>Cairo Hotel Options</h2><p>Two 4-star excellent properties, both Bed &amp; Breakfast.</p></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="opt-card rec">
+      <div class="opt-photo">
+        <span class="opt-badge">Recommended</span>
+        <img data-img="hotel-pyramids" alt="Pyramids Park Resort" loading="lazy">
+      </div>
+      <div class="opt-body">
+        <h3>Pyramids Park Resort</h3>
+        <p>Resort-style gardens, close to the Pyramids and the Grand Egyptian Museum. Ideal for the first three nights.</p>
+        <ul>
+          <li>Near Pyramids &amp; GEM</li>
+          <li>Resort-style, spacious grounds</li>
+          <li>Bed &amp; Breakfast basis</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="opt-card">
+      <div class="opt-photo">
+        <span class="opt-badge alt">Final Night</span>
+        <img data-img="hotel-alayoubi" alt="Al Ayoubi Hotel" loading="lazy">
+      </div>
+      <div class="opt-body">
+        <h3>Al Ayoubi Hotel</h3>
+        <p>Brand-new Downtown property with a prime central location — ideal for the final night before departure.</p>
+        <ul>
+          <li>Downtown Cairo</li>
+          <li>Newly opened facilities</li>
+          <li>Bed &amp; Breakfast basis</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p style="margin-top:18px;color:var(--muted);font-size:14px">
+    <strong>Recommendation:</strong> Pyramids Park Resort for the first three nights; Al Ayoubi for the final night — or a single hotel throughout, per client preference.
+  </p>
+
+  <p style="background:var(--gold-pale);border:1px solid var(--gold-light);border-radius:12px;padding:14px;color:#755C36;font-size:14px">
+    <strong>Note:</strong> Al Ayoubi Hotel has recently opened. Some services may still be settling in. The situation will be monitored and the best available option confirmed closer to the travel date.
+  </p>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="num">04</div>
+    <div><h2>Nile Cruise — Two Options</h2><p>Both 5-star, 4-night Luxor–Aswan sailing, full board, identical itinerary.</p></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="opt-card rec">
+      <div class="opt-photo">
+        <span class="opt-badge">Recommended</span>
+        <img data-img="cruise-royal" alt="Royal Liberty" loading="lazy">
+      </div>
+      <div class="opt-body">
+        <h3>Option A — Royal Liberty</h3>
+        <p><strong>5★ Ultra Deluxe.</strong> Panoramic cabins, sun deck, lounge bar, higher crew-to-guest ratio and more spacious public areas.</p>
+        <ul>
+          <li>Panoramic cabins</li>
+          <li>More spacious public areas</li>
+          <li>Higher crew-to-guest ratio</li>
+          <li>Most comfortable choice</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="opt-card">
+      <div class="opt-photo">
+        <span class="opt-badge alt">Best Value</span>
+        <img data-img="cruise-beau" alt="Beau Rivage" loading="lazy">
+      </div>
+      <div class="opt-body">
+        <h3>Option B — Beau Rivage</h3>
+        <p><strong>5★ Deluxe</strong>, fully renovated. 71 cabins, sundeck pool and spa. Excellent value on the identical itinerary.</p>
+        <ul>
+          <li>Fully renovated</li>
+          <li>Sundeck pool &amp; spa</li>
+          <li>71 cabins</li>
+          <li>Excellent value</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="num">05</div>
+    <div><h2>Optional Private Excursion — Abu Simbel</h2><p>Offered separately so the choice is entirely yours. Price on request.</p></div>
+  </div>
+
+  <div class="highlight">
+    <div class="highlight-img">
+      <img data-img="abusimbel-highlight" alt="Abu Simbel" loading="lazy">
+    </div>
+
+    <div class="highlight-content">
+      <h2>Abu Simbel with a Private Egyptologist</h2>
+      <p>An early-morning private journey south to the Great Temple of Ramses II and the Temple of Hathor — timed to beat both the heat and the crowds.</p>
+
+      <ul>
+        <li>Private air-conditioned vehicle with professional driver</li>
+        <li>Private Egyptologist guide</li>
+        <li>Entrance fees to both temples</li>
+        <li>Bottled water on board</li>
+      </ul>
+
+      <div class="schedule">
+        <div class="sched-row"><b>04:30</b><span>Wake-up call &amp; breakfast box on board</span></div>
+        <div class="sched-row"><b>05:00</b><span>Departure from Aswan by private vehicle</span></div>
+        <div class="sched-row"><b>08:00</b><span>Arrival at Abu Simbel; guided visit</span></div>
+        <div class="sched-row"><b>10:30</b><span>Free time for photographs</span></div>
+        <div class="sched-row"><b>11:00</b><span>Departure back to Aswan</span></div>
+        <div class="sched-row"><b>14:00</b><span>Arrival in Aswan; late lunch on board</span></div>
+        <div class="sched-row"><b>15:30</b><span>Afternoon programme continues</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="num">09</div>
+    <div><h2>Practical Information</h2><p>Everything you need to know before you fly.</p></div>
+  </div>
+
+  <div class="prac">
+
+    <div class="prac-card">
+      <div class="prac-ico">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+      </div>
+      <div><h4>Visas</h4><p>E-visa available online or visa on arrival for many nationalities.</p></div>
+    </div>
+
+    <div class="prac-card">
+      <div class="prac-ico">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v10M9 9h5a2 2 0 0 1 0 4H9"/>
+        </svg>
+      </div>
+      <div><h4>Currency</h4><p>Egyptian Pound (EGP). EUR and USD widely accepted for tips.</p></div>
+    </div>
+
+    <div class="prac-card">
+      <div class="prac-ico">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+      </div>
+      <div><h4>Weather</h4><p>Mild to warm; light layers and sun protection recommended.</p></div>
+    </div>
+
+    <div class="prac-card">
+      <div class="prac-ico">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 7h-9M14 17H5"/>
+          <circle cx="17" cy="17" r="3"/>
+          <circle cx="7" cy="7" r="3"/>
+        </svg>
+      </div>
+      <div><h4>What to Bring</h4><p>Comfortable shoes, hat, sunglasses, sunscreen, light scarf.</p></div>
+    </div>
+
+    <div class="prac-card">
+      <div class="prac-ico">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/>
+        </svg>
+      </div>
+      <div><h4>Dress Code</h4><p>Modest dress for religious sites — shoulders and knees covered.</p></div>
+    </div>
+
+    <div class="prac-card">
+      <div class="prac-ico">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+        </svg>
+      </div>
+      <div><h4>Emergency Contact</h4><p>The Cairo office operates 24/7 throughout the stay.</p></div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+
+      <div>
+        <h4>TripToDeal — Egypt Destination Management</h4>
+        <p style="margin:0;font-size:14px">
+          Private Cultural &amp; Nile Journey · Cairo · Luxor · Nile Cruise · Aswan · Abu Simbel
+        </p>
+        <small>Inbound Travel &amp; Destination Management — Egypt</small>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p style="margin:0;font-size:14px">
+          Your TripToDeal consultant<br>
+          <a href="https://triptodeal.com">triptodeal.com</a>
+        </p>
+      </div>
+
+      <div>
+        <h4>Program</h4>
+        <p style="margin:0;font-size:14px">
+          9 Days / 8 Nights<br>
+          Private — 2 Adults<br>
+          Rates on request
+        </p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+
+  function placeholderSVG(label,w,h) {
+    w = w || 1200;
+    h = h || 800;
+
+    var svg =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'">' +
+        '<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1">' +
+          '<stop offset="0%" stop-color="#0A1928"/>' +
+          '<stop offset="100%" stop-color="#17354B"/>' +
+        '</linearGradient></defs>' +
+        '<rect width="100%" height="100%" fill="url(#g)"/>' +
+        '<g transform="translate('+(w/2)+','+(h/2-34)+')" fill="none" stroke="#C6A46A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' +
+          '<rect x="-32" y="-22" width="64" height="44" rx="4"/>' +
+          '<circle cx="0" cy="0" r="11"/>' +
+          '<path d="M-32,22 L-12,0 L4,16 L16,4 L32,22"/>' +
+        '</g>' +
+        '<text x="50%" y="'+(h/2+46)+'" fill="#DCC397" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle">'+label+'</text>' +
+      '</svg>';
+
+    return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+  }
+
+  function fallbackURL(seed,w,h) {
+    return 'https://picsum.photos/seed/' +
+      encodeURIComponent(seed) + '/' +
+      (w||1200) + '/' + (h||800);
+  }
+
+  document.querySelectorAll('[data-img]').forEach(function(el){
+
+    var key = el.getAttribute('data-img');
+    var url = IMAGES[key];
+    var label = (el.alt || key || 'Image').toUpperCase();
+
+    var w = el.closest('.opt-photo, .highlight-img') ?
+      1200 : (el.closest('.day-img') ? 600 : 1200);
+
+    var h = w === 600 ? 400 : 800;
+
+    var tried = false;
+
+    el.onerror = function(){
+      if (!tried) {
+        tried = true;
+        this.src = fallbackURL(key,w,h);
+      } else {
+        this.onerror = null;
+        this.src = placeholderSVG(label,w,h);
+      }
+    };
+
+    el.src = (url && url.trim() !== '') ?
+      url : placeholderSVG(label,w,h);
+  });
+
+  document.querySelectorAll('[data-bg]').forEach(function(el){
+
+    var key = el.getAttribute('data-bg');
+    var url = IMAGES[key];
+
+    if (url && url.trim() !== '') {
+      el.style.backgroundImage = 'url("' + url + '")';
+    } else {
+      el.style.backgroundImage =
+        'url("' + placeholderSVG('PYRAMIDS OF GIZA',1920,1200) + '")';
+    }
+  });
+
+})();
+</script>
+
+</body>
+</html>
+
