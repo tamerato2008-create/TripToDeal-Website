@@ -1,0 +1,184 @@
+
+/* =========================================================
+   TRIPTODEAL | HERO SECTION
+   Clean image-led hero design
+   ========================================================= */
+
+.hero-clean {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #0A1928;
+}
+
+/* Hero image */
+
+.hero-clean img,
+.hero-clean .hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+}
+
+/* Dark overlay */
+
+.hero-clean::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 25, 40, 0.88) 0%,
+        rgba(10, 25, 40, 0.58) 45%,
+        rgba(10, 25, 40, 0.12) 100%
+    );
+}
+
+/* Hero content */
+
+.hero-clean .container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 30px;
+}
+
+.hero-clean .hero-content {
+    max-width: 680px;
+}
+
+.hero-clean h1 {
+    color: #ffffff;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    font-weight: 700;
+    margin: 0 0 25px;
+    letter-spacing: -1px;
+}
+
+.hero-clean p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 620px;
+    margin: 0 0 30px;
+}
+
+/* Hero buttons */
+
+.hero-clean .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-clean .btn-primary {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #C6A46A;
+    color: #0A1928;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.hero-clean .btn-primary:hover {
+    background: #DCC397;
+    transform: translateY(-2px);
+}
+
+.hero-clean .btn-secondary {
+    display: inline-block;
+    padding: 14px 28px;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.hero-clean .btn-secondary:hover {
+    background: #ffffff;
+    color: #0A1928;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+    .hero-clean {
+        min-height: 580px;
+    }
+
+    .hero-clean .container {
+        padding: 80px 25px;
+    }
+
+    .hero-clean h1 {
+        font-size: 46px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .hero-clean {
+        min-height: 580px;
+        align-items: flex-end;
+    }
+
+    .hero-clean img,
+    .hero-clean .hero-image {
+        object-position: 58% center;
+    }
+
+    .hero-clean::before {
+        background: linear-gradient(
+            0deg,
+            rgba(10, 25, 40, 0.94) 0%,
+            rgba(10, 25, 40, 0.68) 55%,
+            rgba(10, 25, 40, 0.12) 100%
+        );
+    }
+
+    .hero-clean .container {
+        padding: 70px 22px 55px;
+    }
+
+    .hero-clean h1 {
+        font-size: 36px;
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .hero-clean p {
+        font-size: 16px;
+        line-height: 1.7;
+        margin-bottom: 24px;
+    }
+
+    .hero-clean .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-clean .btn-primary,
+    .hero-clean .btn-secondary {
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
