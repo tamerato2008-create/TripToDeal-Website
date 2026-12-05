@@ -1489,3 +1489,276 @@ textarea:focus-visible {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* =====================================================
+   TRIPTODEAL — REFINED PREMIUM OVERRIDES
+   Calm Egyptian Classic | Minimal Luxury
+   ===================================================== */
+
+:root {
+    --navy: #173342;
+    --navy-deep: #102A38;
+    --gold: #B69A6B;
+    --gold-light: #D1BC98;
+    --teal: #527A78;
+
+    --ivory: #FAF8F2;
+    --cream: #F3EFE6;
+    --text: #43515A;
+    --text-soft: #788087;
+}
+
+/* PAGE BACKGROUND */
+body {
+    background: var(--ivory);
+    color: var(--text);
+}
+
+body::before {
+    display: none;
+}
+
+/* HEADER */
+.site-header,
+header.site-header {
+    background: rgba(250, 248, 242, .97);
+    border-bottom: 1px solid rgba(182, 154, 107, .20);
+    box-shadow: 0 3px 15px rgba(23, 51, 66, .045);
+}
+
+.header-inner {
+    min-height: 76px;
+    gap: 24px;
+}
+
+/* SMALLER LOGO */
+.site-logo img,
+.logo img {
+    width: auto;
+    max-width: 145px;
+    max-height: 43px;
+    object-fit: contain;
+}
+
+/* CLEAN NAVIGATION */
+.main-nav,
+.nav-links,
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.main-nav a,
+.nav-links a,
+.site-nav a {
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .25px;
+    padding: 10px 0;
+}
+
+.main-nav a::after,
+.nav-links a::after,
+.site-nav a::after {
+    height: 1px;
+    bottom: 2px;
+    background: var(--gold);
+}
+
+.main-nav a:hover,
+.nav-links a:hover,
+.site-nav a:hover {
+    color: var(--gold);
+}
+
+/* HEADER CONTACT LINK */
+.header-cta,
+.nav-cta {
+    padding: 10px 19px;
+    border-radius: 3px;
+    background: var(--navy);
+    color: white !important;
+    font-size: 10px;
+    letter-spacing: .7px;
+    box-shadow: none;
+}
+
+.header-cta:hover,
+.nav-cta:hover {
+    background: var(--gold);
+    color: white !important;
+    transform: none;
+}
+
+/* BUTTONS */
+.btn,
+.button,
+.btn-primary {
+    border-radius: 3px;
+    background: var(--navy);
+    border-color: var(--navy);
+    box-shadow: none;
+}
+
+.btn:hover,
+.button:hover,
+.btn-primary:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: none;
+}
+
+.btn-outline {
+    border-radius: 3px;
+}
+
+/* SECTION BACKGROUNDS */
+.about-section,
+.intro-section,
+.programs-section,
+.egypt-programs-section,
+.contact-section {
+    background: var(--ivory);
+}
+
+.services-section,
+.partnership-section,
+.b2b-section {
+    background: var(--cream);
+}
+
+/* REMOVE EXCESSIVE DECORATION */
+.service-card,
+.program-card {
+    box-shadow: 0 8px 24px rgba(23, 51, 66, .07);
+}
+
+.service-card {
+    border-color: rgba(182, 154, 107, .16);
+    border-radius: 5px;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+}
+
+.program-card {
+    border-radius: 5px;
+}
+
+/* ART PANELS */
+.art-panel-card {
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(16, 42, 56, .14);
+}
+
+.art-panel-content {
+    padding: 42px;
+}
+
+.art-panel-shade {
+    background: linear-gradient(
+        180deg,
+        rgba(12, 34, 46, .02) 0%,
+        rgba(12, 34, 46, .28) 40%,
+        rgba(12, 34, 46, .88) 100%
+    );
+}
+
+/* SPORTS SECTION */
+.art-sports-section {
+    background: var(--navy-deep);
+}
+
+.art-sports-section::before {
+    display: none;
+}
+
+/* PARTNERSHIP */
+.partnership-box,
+.b2b-box {
+    border-radius: 5px;
+    background: var(--navy);
+}
+
+.partnership-box::after,
+.b2b-box::after {
+    display: none;
+}
+
+/* FOOTER */
+.global-footer {
+    background: #102A38;
+}
+
+.global-footer::before {
+    display: none;
+}
+
+.global-footer-column h3 {
+    color: var(--gold-light);
+}
+
+.global-footer-column a:hover {
+    color: var(--gold-light);
+    padding-left: 2px;
+}
+
+/* SOCIAL LINKS — CONSISTENT GOLD */
+.footer-socials a {
+    width: 36px;
+    height: 36px;
+    color: var(--gold-light);
+    background: transparent;
+    border: 1px solid rgba(209, 188, 152, .45);
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+.footer-socials a:hover {
+    color: var(--navy);
+    background: var(--gold-light);
+    border-color: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+/* MOBILE HEADER */
+@media (max-width: 760px) {
+    .header-inner {
+        min-height: auto;
+        align-items: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .site-logo img,
+    .logo img {
+        max-width: 125px;
+        max-height: 38px;
+    }
+
+    .main-nav,
+    .nav-links,
+    .site-nav {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        padding-top: 8px;
+    }
+
+    .main-nav a,
+    .nav-links a,
+    .site-nav a {
+        font-size: 10px;
+    }
+
+    .header-cta,
+    .nav-cta {
+        padding: 8px 12px;
+    }
+}
