@@ -1,184 +1,239 @@
 
 /* =========================================================
    TRIPTODEAL | HERO SECTION
-   Clean image-led hero design
+   Warm Ivory + Navy + Gold
    ========================================================= */
 
-.hero-clean {
-    position: relative;
-    isolation: isolate;
+.hero-section {
     width: 100%;
-    min-height: 650px;
-    display: flex;
-    align-items: center;
     overflow: hidden;
-    background: #0A1928;
+    background: #F7F4ED;
 }
 
-/* Hero image */
+/* IMAGE */
 
-.hero-clean img,
-.hero-clean .hero-image {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
+.hero-photo {
+    width: 100%;
+    height: clamp(340px, 45vw, 590px);
+    overflow: hidden;
+    background: #E9E2D4;
+}
+
+.hero-photo img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center 55%;
 }
 
-/* Dark overlay */
+/* CONTENT */
 
-.hero-clean::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: linear-gradient(
-        90deg,
-        rgba(10, 25, 40, 0.88) 0%,
-        rgba(10, 25, 40, 0.58) 45%,
-        rgba(10, 25, 40, 0.12) 100%
-    );
+.hero-content-area {
+    background: #F7F4ED;
+    padding: 72px 24px 65px;
+    text-align: center;
+    border-bottom: 1px solid #E9E1D3;
 }
 
-/* Hero content */
-
-.hero-clean .container {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    max-width: 1200px;
+.hero-content-inner {
+    max-width: 920px;
     margin: 0 auto;
-    padding: 90px 30px;
 }
 
-.hero-clean .hero-content {
-    max-width: 680px;
-}
+/* EYEBROW */
 
-.hero-clean h1 {
-    color: #ffffff;
-    font-size: clamp(38px, 5vw, 62px);
-    line-height: 1.15;
+.hero-eyebrow {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: #A9844F;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 11px;
     font-weight: 700;
-    margin: 0 0 25px;
+    letter-spacing: 3px;
+    line-height: 1.7;
+}
+
+/* MAIN HEADING */
+
+.hero-content-area h1 {
+    margin: 0 0 20px;
+    color: #17354B;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(40px, 5vw, 66px);
+    font-weight: 600;
+    line-height: 1.17;
     letter-spacing: -1px;
 }
 
-.hero-clean p {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 18px;
-    line-height: 1.8;
-    max-width: 620px;
-    margin: 0 0 30px;
+.hero-content-area h1 span {
+    display: block;
+    color: #B18B53;
 }
 
-/* Hero buttons */
+/* SUBHEADING */
 
-.hero-clean .hero-actions {
+.hero-content-area h2 {
+    margin: 0 0 20px;
+    color: #29485D;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: clamp(17px, 2vw, 23px);
+    font-weight: 600;
+    line-height: 1.55;
+}
+
+/* DESCRIPTION */
+
+.hero-content-area p {
+    max-width: 760px;
+    margin: 0 auto 30px;
+    color: #526575;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.95;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
     display: flex;
-    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    gap: 15px;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 32px;
 }
 
-.hero-clean .btn-primary {
-    display: inline-block;
-    padding: 15px 30px;
-    background: #C6A46A;
-    color: #0A1928;
-    text-decoration: none;
+.hero-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 0 28px;
+    border-radius: 3px;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 13px;
     font-weight: 700;
-    border-radius: 4px;
-    transition: all 0.3s ease;
+    text-decoration: none;
+    transition: all 0.25s ease;
 }
 
-.hero-clean .btn-primary:hover {
+.hero-btn-primary {
+    background: #C6A46A;
+    border: 1px solid #C6A46A;
+    color: #17354B;
+}
+
+.hero-btn-primary:hover {
     background: #DCC397;
+    border-color: #DCC397;
     transform: translateY(-2px);
 }
 
-.hero-clean .btn-secondary {
-    display: inline-block;
-    padding: 14px 28px;
-    border: 1px solid rgba(255, 255, 255, 0.75);
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: 600;
-    border-radius: 4px;
-    transition: all 0.3s ease;
+.hero-btn-outline {
+    background: transparent;
+    border: 1px solid #A9844F;
+    color: #17354B;
 }
 
-.hero-clean .btn-secondary:hover {
-    background: #ffffff;
-    color: #0A1928;
+.hero-btn-outline:hover {
+    background: #17354B;
+    border-color: #17354B;
+    color: #FFFFFF;
+    transform: translateY(-2px);
 }
 
-/* Tablet */
+/* TRUST LINE */
 
-@media (max-width: 991px) {
-    .hero-clean {
-        min-height: 580px;
+.hero-trust-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #71808B;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.trust-separator {
+    color: #C6A46A;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .hero-photo {
+        height: 390px;
     }
 
-    .hero-clean .container {
-        padding: 80px 25px;
+    .hero-content-area {
+        padding: 58px 24px 52px;
     }
 
-    .hero-clean h1 {
-        font-size: 46px;
+    .hero-content-area p {
+        font-size: 14px;
     }
 }
 
-/* Mobile */
+/* MOBILE */
 
-@media (max-width: 600px) {
-    .hero-clean {
-        min-height: 580px;
-        align-items: flex-end;
+@media (max-width: 480px) {
+
+    .hero-photo {
+        height: 290px;
     }
 
-    .hero-clean img,
-    .hero-clean .hero-image {
-        object-position: 58% center;
+    .hero-photo img {
+        object-position: center center;
     }
 
-    .hero-clean::before {
-        background: linear-gradient(
-            0deg,
-            rgba(10, 25, 40, 0.94) 0%,
-            rgba(10, 25, 40, 0.68) 55%,
-            rgba(10, 25, 40, 0.12) 100%
-        );
+    .hero-content-area {
+        padding: 45px 20px 40px;
     }
 
-    .hero-clean .container {
-        padding: 70px 22px 55px;
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.8px;
+        margin-bottom: 17px;
     }
 
-    .hero-clean h1 {
-        font-size: 36px;
-        line-height: 1.2;
-        margin-bottom: 18px;
+    .hero-content-area h1 {
+        font-size: 37px;
+        line-height: 1.22;
+        margin-bottom: 17px;
     }
 
-    .hero-clean p {
-        font-size: 16px;
-        line-height: 1.7;
+    .hero-content-area h2 {
+        font-size: 17px;
+        margin-bottom: 15px;
+    }
+
+    .hero-content-area p {
+        font-size: 13px;
+        line-height: 1.85;
         margin-bottom: 24px;
     }
 
-    .hero-clean .hero-actions {
+    .hero-buttons {
         flex-direction: column;
-        align-items: stretch;
+        gap: 11px;
+        margin-bottom: 25px;
     }
 
-    .hero-clean .btn-primary,
-    .hero-clean .btn-secondary {
-        text-align: center;
+    .hero-btn {
         width: 100%;
         box-sizing: border-box;
+    }
+
+    .hero-trust-line {
+        gap: 7px;
+        font-size: 9px;
+        line-height: 1.8;
     }
 }
