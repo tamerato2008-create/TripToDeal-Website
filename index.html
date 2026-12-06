@@ -1,10 +1,96 @@
-<!-- HERO (Premium Split-Screen) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Egypt DMC for International Tour Operators | TripToDeal</title>
+<meta name="description" content="TripToDeal is an established Egypt Destination Management Company (DMC), providing inbound ground operations, tailor-made Egypt programs, Nile cruises, group travel, educational tours and sports tourism for international tour operators.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<!-- التصميم الجديد للهيرو مدمج هنا عشان يشتغل علطول -->
+<style>
+:root {
+    --navy: #173342;
+    --navy-dark: #102936;
+    --navy-mid: #244858;
+    --gold: #AD9161;
+    --gold-light: #D0B98F;
+    --ivory: #FAF8F2;
+    --cream: #F2EEE5;
+    --white: #FFFFFF;
+    --text: #40515A;
+    --muted: #788187;
+    --border: #E8E1D4;
+    --heading-font: 'Playfair Display', Georgia, serif;
+    --body-font: 'Manrope', Arial, sans-serif;
+    --radius: 5px;
+    --transition: .3s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { font-family: var(--body-font); font-size: 14px; line-height: 1.8; color: var(--text); background: var(--ivory); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; transition: var(--transition); }
+.container { width: min(1200px, calc(100% - 48px)); margin-inline: auto; }
+
+/* تنسيق الهيرو (Split Screen) */
+.hero-simple { display: flex; min-height: calc(100vh - 85px); background-color: var(--ivory); overflow: hidden; }
+.hero-photo { position: relative; flex: 1; width: 50%; min-height: 100%; }
+.hero-photo img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-content-area { flex: 1; width: 50%; display: flex; align-items: center; justify-content: center; padding: 60px 8%; background-color: var(--ivory); }
+.hero-content-inner { max-width: 580px; width: 100%; }
+.hero-eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; }
+.eyebrow-line { display: inline-block; width: 40px; height: 1px; background-color: var(--gold); }
+.hero-content-area h1 { font-family: var(--heading-font); font-size: clamp(44px, 5vw, 68px); color: var(--navy); margin-bottom: 20px; line-height: 1.1; font-weight: 600; }
+.hero-content-area h1 em { color: var(--gold); font-style: italic; font-weight: 400; }
+.hero-content-area h2 { font-size: clamp(18px, 2vw, 22px); font-family: var(--body-font); color: var(--navy-mid); font-weight: 600; margin-bottom: 24px; line-height: 1.4; }
+.hero-content-area p { font-size: 15px; color: var(--text); margin-bottom: 35px; }
+.hero-buttons { display: flex; gap: 15px; margin-bottom: 45px; flex-wrap: wrap; }
+.hero-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 28px; border: 1px solid transparent; border-radius: var(--radius); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+.hero-btn-primary { background-color: var(--navy); color: var(--white); }
+.hero-btn-primary:hover { background-color: var(--gold); border-color: var(--gold); }
+.hero-btn-outline { background-color: transparent; color: var(--navy); border-color: var(--border); }
+.hero-btn-outline:hover { border-color: var(--navy); background-color: var(--white); }
+.hero-trust-line { display: flex; align-items: center; gap: 20px; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
+.hero-trust-line strong { color: var(--navy); font-weight: 800; }
+.trust-separator { display: inline-block; width: 1px; height: 15px; background-color: var(--border); }
+
+/* تنسيقات سريعة لباقي الصفحة عشان تبان محترمة */
+.section-padding { padding: 70px 0; }
+h2 { font-family: var(--heading-font); color: var(--navy); font-size: 42px; margin-bottom: 20px; }
+.programs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 40px; }
+.program-card { position: relative; min-height: 420px; border-radius: var(--radius); overflow: hidden; display: block; }
+.program-card img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+.program-card-content { position: absolute; bottom: 0; left: 0; right: 0; padding: 30px; background: linear-gradient(transparent, rgba(10,30,42,0.9)); color: white; }
+.program-card-content h3 { font-family: var(--heading-font); color: white; font-size: 30px; margin-bottom: 10px; }
+.program-card-content p { color: rgba(255,255,255,0.8); font-size: 13px; margin-bottom: 15px; }
+
+/* ريسبونسيف للموبايل */
+@media (max-width: 1024px) {
+    .hero-simple { flex-direction: column-reverse; min-height: auto; }
+    .hero-photo, .hero-content-area { width: 100%; }
+    .hero-photo { height: 50vh; }
+}
+</style>
+</head>
+
+<body>
+
+<main>
+<!-- HERO (Split-Screen) -->
 <section class="hero-simple" id="home">
   <div class="hero-photo">
-    <!-- تأكد أن الصورة موجودة في images/hero.webp -->
-    <img src="images/hero.webp" 
+    <!-- الصورة الأصلية باسمها الطويل -->
+    <img src="images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp" 
          alt="TripToDeal - Premium Egypt Destination Management" 
-         width="1920" height="1080" fetchpriority="high" decoding="async" class="loaded">
+         fetchpriority="high">
   </div>
 
   <div class="hero-content-area">
@@ -15,13 +101,13 @@
       </div>
       <h1>Where Egypt <em>Travels Begin.</em></h1>
       <h2>A premium destination management partner for the world's leading travel brands.</h2>
-      <p>
-        For over fifteen years, TripToDeal has designed and delivered exceptional ground operations across Egypt — for international tour operators, educational institutions, and sports organizations who expect perfection.
-      </p>
+      <p>For over fifteen years, TripToDeal has designed and delivered exceptional ground operations across Egypt — for international tour operators, educational institutions, and sports organizations who expect perfection.</p>
+      
       <div class="hero-buttons">
         <a href="/egypt-programs.html" class="hero-btn hero-btn-primary">Explore Our Programs <span aria-hidden="true">→</span></a>
         <a href="/contact-us.html" class="hero-btn hero-btn-outline">Become a Partner</a>
       </div>
+      
       <div class="hero-trust-line">
         <span><strong>2009</strong> Established</span>
         <span class="trust-separator"></span>
@@ -33,177 +119,67 @@
   </div>
 </section>
 
-<!-- ABOUT -->
-<section class="intro-section section-padding" id="about">
+<!-- PROGRAMS -->
+<section class="section-padding" id="programs">
   <div class="container">
-    <div class="section-heading intro-heading">
-      <div>
-        <div class="eyebrow dark-eyebrow"><span></span> WHO WE ARE</div>
-        <h2>A Dedicated DMC. <span>Rooted in Egypt.</span></h2>
-      </div>
-      <div class="intro-description">
-        <p>Since 2009, TripToDeal has coordinated inbound travel experiences across Egypt. We partner with international professionals to deliver programs with precision, warmth, and deep local insight.</p>
-        <a href="/about-us.html" class="text-link">Discover Our Story <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-
-    <div class="intro-grid">
-      <div class="intro-image">
-        <!-- تأكد أن الصورة موجودة في images/nile-cruise.webp -->
-        <img src="images/nile-cruise.webp" 
-             alt="Luxury Nile cruise ship sailing between Luxor and Aswan" 
-             width="800" height="500" loading="lazy" decoding="async">
-        <div class="image-caption">
-          <span>UPPER EGYPT</span>
-          <strong>A destination of extraordinary depth.</strong>
-        </div>
-      </div>
-      <div class="intro-content">
-        <div class="eyebrow dark-eyebrow"><span></span> OUR APPROACH</div>
-        <h3>We turn international travel visions into Egyptian realities.</h3>
-        <p>Our role is to coordinate the ground arrangements that make an Egypt program exceptional. From accommodation and private transportation to expert guiding, Nile journeys, and complex group logistics — we help partners plan with absolute confidence.</p>
-        <div class="experience-line">
-          <div class="experience-number">2009</div>
-          <div>
-            <strong>Established in Egypt</strong>
-            <span>Focused on inbound travel and destination management</span>
-          </div>
-        </div>
-        <a href="/about-us.html" class="text-link">More About TripToDeal →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<!-- (سيب قسم الخدمات زي ما هو) -->
-<section class="services-section section-padding">
-  <div class="container">
-    <div class="section-heading centered-heading">
-      <div class="eyebrow dark-eyebrow"><span></span> WHAT WE DO</div>
-      <h2>Ground Operations. <span>Thoughtfully Coordinated.</span></h2>
-      <p>The essential destination services international partners rely on to operate seamless travel programs in Egypt.</p>
-    </div>
-    <div class="services-grid">
-      <article class="service-card">
-        <div class="service-number">01</div><div class="service-icon">✦</div>
-        <h3>Accommodation</h3>
-        <p>Hand-picked 5-star hotels and boutique stays matched to your group profile and budget.</p>
-      </article>
-      <article class="service-card">
-        <div class="service-number">02</div><div class="service-icon">⌁</div>
-        <h3>Transportation</h3>
-        <p>VIP airport transfers, private air-conditioned vehicles, and seamless intercity coordination.</p>
-      </article>
-      <article class="service-card">
-        <div class="service-number">03</div><div class="service-icon">◇</div>
-        <h3>Guided Experiences</h3>
-        <p>Cultural visits and historical tours led by our exclusive, highly-vetted Egyptologists.</p>
-      </article>
-      <article class="service-card">
-        <div class="service-number">04</div><div class="service-icon">≈</div>
-        <h3>Nile Cruises</h3>
-        <p>Ultra-deluxe and premium Nile cruise bookings connecting the iconic landmarks of Upper Egypt.</p>
-      </article>
-      <article class="service-card">
-        <div class="service-number">05</div><div class="service-icon">◎</div>
-        <h3>Group Logistics</h3>
-        <p>End-to-end coordination for educational, sports, MICE, and large special-interest groups.</p>
-      </article>
-      <article class="service-card">
-        <div class="service-number">06</div><div class="service-icon">✧</div>
-        <h3>Tailor-Made Programs</h3>
-        <p>Flexible, custom Egypt itineraries shaped precisely around your client's requirements.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- PROGRAMS (محدث بصور معبد فيلة ومسارات صح) -->
-<section class="programs-section section-padding" id="programs">
-  <div class="container">
-    <div class="section-heading programs-heading">
-      <div>
-        <div class="eyebrow"><span></span> DESTINATION EXPERIENCES</div>
-        <h2>Explore Our <span>Egypt Programs.</span></h2>
-      </div>
-      <p>From the great monuments of ancient Egypt to the timeless landscapes of the Nile Valley and the Red Sea — we design destination programs for different markets and travel styles.</p>
+    <div class="section-heading">
+      <h2>Explore Our Egypt Programs.</h2>
+      <p>From the great monuments of ancient Egypt to the timeless landscapes of the Nile Valley and the Red Sea.</p>
     </div>
 
     <div class="programs-grid">
       <!-- Card 1 -->
-      <a href="/private-egypt-nile-cruise.html" class="program-card program-large">
-        <img src="images/pyramids.webp" 
-             alt="The Great Pyramids of Giza, a must-see on a Classic Egypt tour" 
-             width="800" height="600" loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
+      <a href="/private-egypt-nile-cruise.html" class="program-card">
+        <!-- صورة الأهرامات بالمسار الأصلي -->
+        <img src="ancient-pyramid-details.webp" alt="The Great Pyramids of Giza">
         <div class="program-card-content">
-          <span>01 / CULTURAL HERITAGE</span>
           <h3>Classic Egypt</h3>
           <p>Cairo, Giza, and the timeless landmarks of ancient Egyptian civilization.</p>
-          <span class="program-link-text">View Itinerary →</span>
         </div>
       </a>
 
-      <!-- Card 2: صورة معبد فيلة -->
+      <!-- Card 2: صورة معبد فيلة بالاسم الطويل جداً -->
       <a href="/egypt-programs.html" class="program-card">
-        <img src="images/philae-1.webp" 
-             alt="Philae Temple in Aswan, Egypt" 
-             width="800" height="600" loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
+        <img src="images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2-300x200.webp" 
+             alt="Philae Temple in Aswan">
         <div class="program-card-content">
-          <span>02 / UPPER EGYPT</span>
           <h3>Luxor &amp; Aswan</h3>
           <p>Discover the monumental temples, tombs, and landscapes of the Nile Valley.</p>
-          <span class="program-link-text">View Itinerary →</span>
         </div>
       </a>
 
       <!-- Card 3 -->
       <a href="/private-egypt-nile-cruise.html" class="program-card">
-        <img src="images/nile-cruise.webp" 
-             alt="Nile River cruise tour connecting Luxor and Aswan" 
-             width="800" height="600" loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
+        <img src="images/Nile%20tour%20luxor%20and%20Aswan.webp" alt="Nile River cruise tour">
         <div class="program-card-content">
-          <span>03 / NILE EXPERIENCES</span>
           <h3>Nile Cruises</h3>
           <p>A luxurious journey through the historic landscapes of Upper Egypt.</p>
-          <span class="program-link-text">View Itinerary →</span>
         </div>
       </a>
 
       <!-- Card 4 -->
       <a href="/egypt-programs.html" class="program-card">
-        <img src="images/camel-tour.webp" 
-             alt="Camel tour in the desert landscapes of Aswan" 
-             width="800" height="600" loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
+        <img src="images/Camel%20Tour%20in%20Aswan.jpg" alt="Camel tour in the desert">
         <div class="program-card-content">
-          <span>04 / DESERT EXPERIENCES</span>
           <h3>Desert &amp; Sinai</h3>
           <p>Natural landscapes, mountain settings, and distinctive local Bedouin experiences.</p>
-          <span class="program-link-text">View Itinerary →</span>
         </div>
       </a>
 
-      <!-- Card 5: صورة تانية لمعبد فيلة -->
+      <!-- Card 5: صورة تانية لمعبد فيلة بالاسم الطويل -->
       <a href="/egypt-programs.html" class="program-card">
-        <img src="images/philae-2.webp" 
-             alt="Philae Temple historical columns" 
-             width="800" height="600" loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
+        <img src="images/philae-temple-explorer/philae-temple-isis-historic-egyptian-sacred-art-aswan-egypt-y252_hero-section-egypt-pyramids-holiday-tour2.webp" 
+             alt="Philae Temple historical columns">
         <div class="program-card-content">
-          <span>05 / RED SEA &amp; COASTAL</span>
           <h3>Red Sea Extensions</h3>
           <p>Luxurious coastal stays and leisure extensions as part of wider Egypt programs.</p>
-          <span class="program-link-text">View Itinerary →</span>
         </div>
       </a>
-    </div>
-
-    <div class="programs-more">
-      <a href="/egypt-programs.html" class="btn btn-dark">Discover All Egypt Programs →</a>
     </div>
   </div>
 </section>
+
+</main>
+
+</body>
+</html>
