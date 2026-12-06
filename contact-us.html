@@ -47,21 +47,38 @@
         padding: 40px;
         border-radius: var(--radius);
         color: white;
+        box-shadow: var(--shadow);
     }
 
-    .contact-info h2 { color: white; margin-bottom: 20px; font-size: 28px; }
-    .contact-info p { color: rgba(255,255,255,0.8); margin-bottom: 30px; }
+    .contact-info h2 { color: white; margin-bottom: 30px; font-size: 28px; font-family: var(--heading-font); border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px;}
     
     .info-item {
         display: flex;
         gap: 15px;
         margin-bottom: 25px;
-        align-items: center;
+        align-items: flex-start;
     }
     
-    .info-item strong { display: block; color: var(--gold-light); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;}
-    .info-item a { color: white; font-size: 16px; text-decoration: none; transition: color 0.3s;}
+    .info-item strong { 
+        display: block; 
+        color: var(--gold-light); 
+        font-size: 11px; 
+        text-transform: uppercase; 
+        letter-spacing: 1.5px; 
+        margin-bottom: 5px;
+    }
+    
+    .info-item a, .info-item span { 
+        color: white; 
+        font-size: 15px; 
+        text-decoration: none; 
+        transition: color 0.3s;
+        display: block;
+        line-height: 1.6;
+    }
+    
     .info-item a:hover { color: var(--gold); }
+    .whatsapp-link { color: #25D366 !important; font-weight: bold; margin-top: 5px; display: inline-block; }
 
     /* Right Form */
     .contact-form {
@@ -72,7 +89,7 @@
         box-shadow: var(--shadow);
     }
 
-    .contact-form h2 { color: var(--navy); margin-bottom: 20px; font-size: 28px; }
+    .contact-form h2 { color: var(--navy); margin-bottom: 20px; font-size: 28px; font-family: var(--heading-font); }
 
     .form-group {
         margin-bottom: 20px;
@@ -136,7 +153,6 @@
 
 <body>
 
-<!-- HEADER (يجب التأكد من مسار اللوجو الخاص بك) -->
 <header class="site-header">
     <div class="container header-inner">
         <a class="brand" href="/">
@@ -163,42 +179,56 @@
     <section class="contact-wrapper">
         <div class="container contact-layout">
             
-            <!-- بيانات التواصل -->
+            <!-- العمود الشمال: كل أرقام التليفونات والإيميلات -->
             <div class="contact-info">
-                <h2>Get in Touch</h2>
-                <p>Reach out to our team directly for immediate assistance.</p>
+                <h2>Direct Contact</h2>
                 
+                <!-- الإيميلات -->
                 <div class="info-item">
                     <div>
-                        <strong>Email</strong>
-                        <a href="mailto:triptodeal@gmail.com">triptodeal@gmail.com</a>
+                        <strong>Email Us</strong>
+                        <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
+                        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
                     </div>
                 </div>
                 
+                <!-- الموبايل والواتساب -->
                 <div class="info-item">
                     <div>
-                        <strong>WhatsApp / Phone</strong>
+                        <strong>Mobile & WhatsApp</strong>
                         <a href="tel:+201144454404">+20 114 445 4404</a>
+                        <a href="https://wa.me/201144454404" target="_blank" class="whatsapp-link">Chat on WhatsApp ↗</a>
+                        <a href="tel:+201551577131" style="margin-top: 5px;">+20 155 157 7131</a>
+                        <a href="tel:+2015551570796">+20 155 157 0796</a>
                     </div>
                 </div>
                 
+                <!-- التليفون الأرضي -->
+                <div class="info-item">
+                    <div>
+                        <strong>Office Landline</strong>
+                        <a href="tel:+20237723274">+20 2 3772 3274</a>
+                    </div>
+                </div>
+
+                <!-- الموقع -->
                 <div class="info-item">
                     <div>
                         <strong>Location</strong>
-                        <span style="color: white;">Cairo, Egypt</span>
+                        <span>Cairo, Egypt</span>
                     </div>
                 </div>
             </div>
 
-            <!-- الفورم البسيط -->
+            <!-- العمود اليمين: الفورم البسيط اللي بيبعت على الجيميل -->
             <div class="contact-form">
                 <h2>Send a Message</h2>
+                <p style="color: var(--muted); margin-bottom: 20px; font-size: 14px;">Fill out the form and we will get back to you shortly.</p>
                 
-                <!-- الكود ده هو اللي بيبعت على الإيميل -->
                 <form action="https://formsubmit.co/triptodeal@gmail.com" method="POST">
                     
-                    <!-- إعدادات إضافية للفورم -->
-                    <input type="hidden" name="_captcha" value="false"> <!-- إلغاء الكابتشا المزعجة -->
+                    <!-- إعدادات الفورم -->
+                    <input type="hidden" name="_captcha" value="false">
                     <input type="hidden" name="_subject" value="New Inquiry from TripToDeal Website">
                     
                     <div class="form-group">
