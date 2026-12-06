@@ -84,7 +84,7 @@ button { cursor: pointer; }
 
 
 /* =========================================================
-   03 — GLOBAL LAYOUT
+   03 — GLOBAL LAYOUT & SECTION GAPS FIX
    ========================================================= */
 .container,
 .header-inner,
@@ -95,6 +95,11 @@ button { cursor: pointer; }
 
 section { position: relative; }
 .section { padding: var(--section-space) 0; }
+
+/* إصلاح الفراغات الكبيرة بين الأقسام */
+.section-padding {
+    padding: 70px 0 !important;
+}
 
 h1, h2, h3, h4 {
     font-family: var(--heading-font);
@@ -142,7 +147,7 @@ p { margin-bottom: 16px; color: var(--muted); }
 
 
 /* =========================================================
-   04 — HEADER (shell + logo + desktop nav + CTA + mobile)
+   04 — HEADER (NAVIGATION GAP FIX)
    ========================================================= */
 .site-header {
     position: sticky;
@@ -157,11 +162,11 @@ p { margin-bottom: 16px; color: var(--muted); }
 }
 
 .header-inner {
-    min-height: 82px;
+    min-height: 85px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 40px; /* زيادة المسافة بين الشعار والقائمة */
 }
 
 /* Brand / Logo */
@@ -195,7 +200,7 @@ p { margin-bottom: 16px; color: var(--muted); }
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: clamp(14px, 1.8vw, 25px);
+    gap: clamp(20px, 2.5vw, 35px); /* زيادة المسافة بين الروابط */
     flex: 1;
 }
 
@@ -203,11 +208,12 @@ p { margin-bottom: 16px; color: var(--muted); }
     display: inline-flex;
     align-items: center;
     position: relative;
-    padding: 12px 0;
+    padding: 10px 0; /* مساحة داخلية مريحة */
     color: var(--navy);
     font-family: var(--body-font);
-    font-size: 11px;
+    font-size: 12px; /* تكبير الخط قليلاً */
     font-weight: 700;
+    letter-spacing: 0.5px;
     white-space: nowrap;
     text-decoration: none;
 }
@@ -433,7 +439,7 @@ p { margin-bottom: 16px; color: var(--muted); }
 
 
 /* =========================================================
-   08 — PROGRAMS
+   08 — PROGRAMS (Clickable Links Fix)
    ========================================================= */
 .programs-section,
 .egypt-programs-section {
@@ -449,6 +455,8 @@ p { margin-bottom: 16px; color: var(--muted); }
 
 .program-card {
     position: relative;
+    display: block; /* لجعل البطاقة كاملة قابلة للنقر */
+    text-decoration: none;
     min-height: 420px;
     overflow: hidden;
     isolation: isolate;
@@ -502,17 +510,22 @@ p { margin-bottom: 16px; color: var(--muted); }
     font-size: 13px;
 }
 
-.program-card-content a {
+/* تنسيق زرار اقرأ المزيد داخل البطاقة */
+.program-link-text {
     display: inline-block;
-    margin-top: 8px;
+    margin-top: 15px;
     color: var(--gold-light);
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 1.2px;
     text-transform: uppercase;
+    transition: transform 0.3s ease;
 }
 
-.program-card-content a:hover { color: var(--white); }
+.program-card:hover .program-link-text {
+    transform: translateX(5px);
+    color: var(--white);
+}
 
 
 /* =========================================================
@@ -814,7 +827,7 @@ p { margin-bottom: 16px; color: var(--muted); }
 
 
 /* =========================================================
-   14 — GLOBAL FOOTER
+   14 — GLOBAL FOOTER (ALIGNMENT FIX)
    ========================================================= */
 .global-footer {
     position: relative;
@@ -823,15 +836,16 @@ p { margin-bottom: 16px; color: var(--muted); }
     background: var(--navy-dark);
 }
 
+/* إعادة توزيع أعمدة الفوتر بشكل متناسق */
 .global-footer-main {
     position: relative;
     z-index: 1;
     display: grid;
-    grid-template-columns: 1.45fr 1fr 1fr 1.25fr;
-    gap: 38px;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr; /* توزيع أفضل */
+    gap: 50px; /* مسافة أكبر بين الأعمدة */
     width: min(1200px, calc(100% - 48px));
     margin-inline: auto;
-    padding: 68px 0 48px;
+    padding: 70px 0 50px;
 }
 
 .global-footer-brand img {
@@ -884,12 +898,18 @@ p { margin-bottom: 16px; color: var(--muted); }
     background: var(--gold);
 }
 
-.global-footer-column ul { display: grid; gap: 11px; }
+/* تحسين شكل الروابط في الفوتر لتكون مريحة للعين */
+.global-footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
 
-.global-footer-column li,
 .global-footer-column a {
+    display: inline-block;
+    padding: 2px 0;
     color: rgba(255, 255, 255, .70);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.8;
     overflow-wrap: anywhere;
 }
@@ -1078,7 +1098,7 @@ p { margin-bottom: 16px; color: var(--muted); }
 
 
 /* =========================================================
-   19 — MOBILE NAV  (≤ 900px) — mobile menu + hidden desktop
+   19 — MOBILE NAV  (≤ 900px)
    ========================================================= */
 @media (max-width: 900px) {
     .desktop-nav,
