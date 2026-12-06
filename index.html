@@ -25,25 +25,187 @@
     <meta property="og:title" content="Egypt DMC for International Tour Operators | TripToDeal">
     <meta property="og:description" content="Your local destination partner in Egypt for inbound ground operations, tailor-made programs, Nile journeys, group travel and sports tourism.">
     <meta property="og:url" content="https://triptodeal.com/">
-    <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/desert-sunset-egypt.webp">
-    <meta property="og:image:alt" content="Egyptian desert landscape at sunset">
+    <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
+    <meta property="og:image:alt" content="South African hockey team group tour in Egypt">
 
-    <!-- TWITTER -->
+    <!-- TWITTER / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Egypt DMC | TripToDeal">
     <meta name="twitter:description" content="Inbound travel and destination management services in Egypt for international partners.">
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/desert-sunset-egypt.webp">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
 
     <!-- FONTS -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
+    <!-- MAIN CSS -->
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="/hero.css">
 
     <!-- FAVICON -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="/images/triptodeal-logo.png">
+
+    <!-- FINAL LOGO AND HERO REFINEMENTS -->
+    <style>
+        /* =========================================
+           TRIPTODEAL — BRAND LOGO
+        ========================================= */
+
+        .brand {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            width: 145px;
+            height: 58px;
+            overflow: visible;
+        }
+
+        .brand-logo img {
+            display: block;
+            width: 132px;
+            height: auto;
+            max-width: 100%;
+            max-height: 46px;
+            object-fit: contain;
+            object-position: left center;
+        }
+
+        .footer-logo {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .footer-logo img {
+            display: block;
+            width: 145px;
+            height: auto;
+            max-height: 55px;
+            object-fit: contain;
+        }
+
+        /* =========================================
+           HERO — SOUTH AFRICA HOCKEY GROUP
+        ========================================= */
+
+        .hero-section {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+        }
+
+        .hero-photo {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            overflow: hidden;
+        }
+
+        .hero-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 45%;
+        }
+
+        .hero-photo::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(16, 42, 56, 0.88) 0%,
+                rgba(16, 42, 56, 0.70) 42%,
+                rgba(16, 42, 56, 0.24) 100%
+            );
+        }
+
+        .hero-content-area {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content-inner {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* =========================================
+           SPORTS TOURISM — REFINED BACKGROUND
+        ========================================= */
+
+        .art-sports-section {
+            position: relative;
+            overflow: hidden;
+            background: #173342;
+        }
+
+        .art-sports-section .sports-overlay {
+            background: linear-gradient(
+                110deg,
+                #102A38 0%,
+                #173342 65%,
+                #203E4A 100%
+            );
+            opacity: 1;
+        }
+
+        .art-sports-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* =========================================
+           MOBILE REFINEMENTS
+        ========================================= */
+
+        @media (max-width: 768px) {
+
+            .brand-logo {
+                width: 122px;
+                height: 48px;
+            }
+
+            .brand-logo img {
+                width: 112px;
+                max-height: 40px;
+            }
+
+            .footer-logo img {
+                width: 130px;
+                max-height: 48px;
+            }
+
+            .hero-photo img {
+                object-position: center center;
+            }
+
+            .hero-photo::after {
+                background: linear-gradient(
+                    90deg,
+                    rgba(16, 42, 56, 0.88) 0%,
+                    rgba(16, 42, 56, 0.68) 100%
+                );
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .brand-logo {
+                width: 116px;
+            }
+
+            .brand-logo img {
+                width: 106px;
+            }
+        }
+    </style>
 
     <!-- STRUCTURED DATA -->
     <script type="application/ld+json">
@@ -125,64 +287,46 @@
     <div class="container header-inner">
 
         <a class="brand" href="/" aria-label="TripToDeal Home">
-
             <span class="brand-logo">
-
                 <img
                     src="/images/triptodeal-logo.png"
                     alt="TripToDeal Travel Services"
                     width="500"
                     height="250"
                     fetchpriority="high">
-
             </span>
-
         </a>
 
         <nav class="desktop-nav" aria-label="Main navigation">
 
             <a href="/" class="nav-link active">Home</a>
-
             <a href="/about-us.html" class="nav-link">About Us</a>
-
             <a href="/egypt-programs.html" class="nav-link">Egypt Programs</a>
-
             <a href="/#sports" class="nav-link">Sports Tourism</a>
-
             <a href="/#partnership" class="nav-link">Partnership</a>
-
             <a href="/contact-us.html" class="nav-link">Contact</a>
 
         </nav>
 
         <a href="/contact-us.html" class="header-cta">
-
             Partner With Us <span aria-hidden="true">↗</span>
-
         </a>
 
         <details class="mobile-menu">
 
             <summary aria-label="Open navigation menu">
-
                 <span></span>
                 <span></span>
                 <span></span>
-
             </summary>
 
             <nav class="mobile-nav" aria-label="Mobile navigation">
 
                 <a href="/">Home</a>
-
                 <a href="/about-us.html">About Us</a>
-
                 <a href="/egypt-programs.html">Egypt Programs</a>
-
                 <a href="/#sports">Sports Tourism</a>
-
                 <a href="/#partnership">Partnership</a>
-
                 <a href="/contact-us.html">Contact</a>
 
                 <a href="/contact-us.html" class="mobile-nav-cta">
@@ -209,8 +353,8 @@
     <div class="hero-photo">
 
         <img
-            src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/desert-sunset-egypt.webp"
-            alt="Egyptian desert landscape at sunset"
+            src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp"
+            alt="South African hockey team group tour in Egypt"
             fetchpriority="high"
             decoding="async">
 
@@ -221,65 +365,45 @@
         <div class="hero-content-inner">
 
             <div class="hero-eyebrow">
-
                 EGYPT DESTINATION MANAGEMENT COMPANY
-
             </div>
 
             <h1>
-
                 Discover Egypt.
-
                 <span>Experience More.</span>
-
             </h1>
 
             <h2>
-
                 Your Trusted Ground Partner in Egypt
-
             </h2>
 
             <p>
-
                 TripToDeal is an Egypt-based Destination Management
                 Company specializing in inbound ground operations
                 and tailor-made travel programs for international
                 tour operators, group organizers, educational
                 institutions and sports organizations.
-
             </p>
 
             <div class="hero-buttons">
 
                 <a href="/egypt-programs.html" class="hero-btn hero-btn-primary">
-
                     Explore Our Programs
-
                     <span aria-hidden="true">→</span>
-
                 </a>
 
                 <a href="/contact-us.html" class="hero-btn hero-btn-outline">
-
                     Become a Partner
-
                 </a>
 
             </div>
 
             <div class="hero-trust-line">
-
                 <span>Established 2009</span>
-
                 <span class="trust-separator">|</span>
-
                 <span>Egypt Inbound Tourism</span>
-
                 <span class="trust-separator">|</span>
-
                 <span>B2B Travel Services</span>
-
             </div>
 
         </div>
@@ -302,17 +426,12 @@
             <div>
 
                 <div class="eyebrow dark-eyebrow">
-
                     <span></span> WHO WE ARE
-
                 </div>
 
                 <h2>
-
                     A Dedicated DMC.
-
                     <span>Rooted in Egypt.</span>
-
                 </h2>
 
             </div>
@@ -320,22 +439,17 @@
             <div class="intro-description">
 
                 <p>
-
                     Since 2009, TripToDeal has been developing
                     and coordinating inbound travel experiences
                     across Egypt. Built on more than two decades
                     of tourism experience, we work with
                     international travel professionals to
                     deliver carefully planned destination programs.
-
                 </p>
 
                 <a href="/about-us.html" class="text-link">
-
                     Discover Our Story
-
                     <span aria-hidden="true">↗</span>
-
                 </a>
 
             </div>
@@ -354,11 +468,8 @@
                     decoding="async">
 
                 <div class="image-caption">
-
                     <span>UPPER EGYPT</span>
-
                     <strong>A destination of extraordinary depth.</strong>
-
                 </div>
 
             </div>
@@ -367,36 +478,28 @@
             <div class="intro-content">
 
                 <div class="eyebrow dark-eyebrow">
-
                     <span></span> OUR APPROACH
-
                 </div>
 
                 <h3>
-
                     We connect international travel ideas
                     with local destination expertise.
-
                 </h3>
 
                 <p>
-
                     Our role is to coordinate the ground
                     arrangements that bring an Egypt program
                     together. From accommodation and transportation
                     to guided experiences, Nile journeys and
                     group logistics, we help our partners plan
                     with clarity and confidence.
-
                 </p>
 
                 <p>
-
                     We work with local suppliers and destination
                     partners to build programs around each
                     client's requirements, travel style and
                     group profile.
-
                 </p>
 
                 <div class="experience-line">
@@ -404,21 +507,16 @@
                     <div class="experience-number">2009</div>
 
                     <div>
-
                         <strong>Established in Egypt</strong>
-
                         <span>
                             Focused on inbound travel and destination management
                         </span>
-
                     </div>
 
                 </div>
 
                 <a href="/about-us.html" class="text-link">
-
                     More About TripToDeal →
-
                 </a>
 
             </div>
@@ -441,25 +539,18 @@
         <div class="section-heading centered-heading">
 
             <div class="eyebrow dark-eyebrow">
-
                 <span></span> WHAT WE DO
-
             </div>
 
             <h2>
-
                 Ground Operations.
-
                 <span>Thoughtfully Coordinated.</span>
-
             </h2>
 
             <p>
-
                 The local arrangements and destination services
                 international partners need to operate successful
                 travel programs in Egypt.
-
             </p>
 
         </div>
@@ -468,98 +559,68 @@
         <div class="services-grid">
 
             <article class="service-card">
-
                 <div class="service-number">01</div>
-
                 <div class="service-icon">✦</div>
-
                 <h3>Accommodation</h3>
-
                 <p>
                     Hotel arrangements and accommodation coordination
                     suited to the program, group profile and budget.
                 </p>
-
             </article>
 
 
             <article class="service-card">
-
                 <div class="service-number">02</div>
-
                 <div class="service-icon">⌁</div>
-
                 <h3>Transportation</h3>
-
                 <p>
                     Airport transfers, private transportation
                     and intercity ground arrangements across Egypt.
                 </p>
-
             </article>
 
 
             <article class="service-card">
-
                 <div class="service-number">03</div>
-
                 <div class="service-icon">◇</div>
-
                 <h3>Guided Experiences</h3>
-
                 <p>
                     Cultural visits, historical sites and guided
                     destination experiences coordinated locally.
                 </p>
-
             </article>
 
 
             <article class="service-card">
-
                 <div class="service-number">04</div>
-
                 <div class="service-icon">≈</div>
-
                 <h3>Nile Cruises</h3>
-
                 <p>
                     Nile cruise arrangements connecting the
                     iconic destinations of Upper Egypt.
                 </p>
-
             </article>
 
 
             <article class="service-card">
-
                 <div class="service-number">05</div>
-
                 <div class="service-icon">◎</div>
-
                 <h3>Group Logistics</h3>
-
                 <p>
                     Coordinated arrangements for educational,
                     cultural, special-interest and organized groups.
                 </p>
-
             </article>
 
 
             <article class="service-card">
-
                 <div class="service-number">06</div>
-
                 <div class="service-icon">✧</div>
-
                 <h3>Tailor-Made Programs</h3>
-
                 <p>
                     Flexible Egypt itineraries designed around
                     partner requirements and specific travel objectives.
                 </p>
-
             </article>
 
         </div>
@@ -582,36 +643,28 @@
             <div>
 
                 <div class="eyebrow">
-
                     <span></span> DESTINATION EXPERIENCES
-
                 </div>
 
                 <h2>
-
                     Explore Our
-
                     <span>Egypt Programs.</span>
-
                 </h2>
 
             </div>
 
             <p>
-
                 From the great monuments of ancient Egypt
                 to the landscapes of the Nile Valley and
                 the Red Sea, we coordinate destination
                 programs for different markets and
                 group requirements.
-
             </p>
 
         </div>
 
 
         <div class="programs-grid">
-
 
             <!-- CLASSIC EGYPT -->
 
@@ -657,7 +710,7 @@
 
                     <span>02 / UPPER EGYPT</span>
 
-                    <h3>Luxor & Aswan</h3>
+                    <h3>Luxor &amp; Aswan</h3>
 
                     <p>
                         Discover the monuments, landscapes
@@ -713,7 +766,7 @@
 
                     <span>04 / DESERT EXPERIENCES</span>
 
-                    <h3>Desert & Sinai</h3>
+                    <h3>Desert &amp; Sinai</h3>
 
                     <p>
                         Natural landscapes, mountain settings
@@ -739,7 +792,7 @@
 
                 <div class="program-card-content">
 
-                    <span>05 / RED SEA & COASTAL</span>
+                    <span>05 / RED SEA &amp; COASTAL</span>
 
                     <h3>Red Sea Extensions</h3>
 
@@ -752,65 +805,13 @@
 
             </article>
 
-
-            <!-- ARTISTIC GROUP TRAVEL PANEL -->
-
-            <article class="program-card program-wide art-panel-card">
-
-                <img
-                    src="/Group%20TriptoEgypt.webp"
-                    alt="An organized educational group discovering Egypt"
-                    loading="lazy"
-                    decoding="async">
-
-                <div class="art-panel-shade"></div>
-
-                <div class="art-panel-content">
-
-                    <span class="art-kicker">
-                        TRAVEL WITH PURPOSE · EGYPT
-                    </span>
-
-                    <div class="art-line"></div>
-
-                    <h3>
-
-                        Beyond the Journey.
-
-                        <span>Discover Egypt Together.</span>
-
-                    </h3>
-
-                    <p>
-
-                        Meaningful educational and cultural journeys,
-                        thoughtfully coordinated for schools,
-                        universities and international groups.
-
-                    </p>
-
-                    <a href="/egypt-programs.html" class="art-panel-link">
-
-                        EXPLORE GROUP PROGRAMS
-
-                        <span>↗</span>
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
         </div>
 
 
         <div class="programs-more">
 
             <a href="/egypt-programs.html" class="btn btn-dark">
-
                 Discover All Egypt Programs →
-
             </a>
 
         </div>
@@ -822,19 +823,10 @@
 
 <!-- ==========================================
      SPORTS TOURISM
+     Previous group photo removed
 ========================================== -->
 
 <section class="sports-section art-sports-section" id="sports">
-
-    <div class="sports-image">
-
-        <img
-            src="/Group%20TriptoEgypt.webp"
-            alt="Organized international group experience in Egypt"
-            loading="lazy"
-            decoding="async">
-
-    </div>
 
     <div class="sports-overlay"></div>
 
@@ -843,29 +835,22 @@
         <div class="art-sports-panel">
 
             <div class="art-kicker">
-
                 SPECIALIZED DESTINATION MANAGEMENT
-
             </div>
 
             <div class="art-line"></div>
 
             <h2>
-
                 Where Sport
-
                 <span>Meets Discovery.</span>
-
             </h2>
 
             <p>
-
                 Bringing international sports organizations,
                 clubs and teams to Egypt through carefully
                 coordinated accommodation, transportation,
                 destination logistics and complementary
                 cultural experiences.
-
             </p>
 
             <a
@@ -873,7 +858,6 @@
                 class="btn btn-gold">
 
                 DEVELOP YOUR SPORTS PROGRAM
-
                 <span>↗</span>
 
             </a>
@@ -896,17 +880,12 @@
         <div class="partnership-heading">
 
             <div class="eyebrow dark-eyebrow">
-
                 <span></span> B2B PARTNERSHIPS
-
             </div>
 
             <h2>
-
                 Your Egypt Partner.
-
                 <span>On the Ground.</span>
-
             </h2>
 
         </div>
@@ -915,22 +894,18 @@
         <div class="partnership-content">
 
             <p>
-
                 We work with international tour operators,
                 travel agencies, educational institutions
                 and group organizers seeking a dependable
                 local destination partner in Egypt.
-
             </p>
 
             <p>
-
                 Whether you are developing a new Egypt product
                 or arranging a specific group program, our
                 approach starts with understanding your
                 requirements and coordinating the right
                 local arrangements.
-
             </p>
 
             <a
@@ -949,35 +924,23 @@
     <div class="container partnership-values">
 
         <div class="value-item">
-
             <span>01</span>
-
             <strong>Local Destination Knowledge</strong>
-
         </div>
 
         <div class="value-item">
-
             <span>02</span>
-
             <strong>Flexible Program Coordination</strong>
-
         </div>
 
         <div class="value-item">
-
             <span>03</span>
-
             <strong>B2B-Focused Communication</strong>
-
         </div>
 
         <div class="value-item">
-
             <span>04</span>
-
             <strong>Partner-Oriented Approach</strong>
-
         </div>
 
     </div>
@@ -994,39 +957,28 @@
     <div class="container contact-inner">
 
         <div class="eyebrow">
-
             <span></span> LET'S WORK TOGETHER
-
         </div>
 
         <h2>
-
             Planning Egypt?
-
             <span>Let's Build It Together.</span>
-
         </h2>
 
         <p>
-
             Tell us about your market, group or travel program.
             Our team will be pleased to discuss your requirements
             and explore a suitable partnership.
-
         </p>
 
         <div class="contact-actions">
 
             <a href="/contact-us.html" class="btn btn-gold">
-
                 Contact TripToDeal →
-
             </a>
 
             <a href="mailto:tamer@triptodeal.com" class="contact-email">
-
                 tamer@triptodeal.com
-
             </a>
 
         </div>
@@ -1059,24 +1011,21 @@
                         src="/images/triptodeal-logo.png"
                         alt="TripToDeal Travel Services"
                         width="250"
+                        height="125"
                         loading="lazy">
 
                 </a>
 
                 <p>
-
                     Your destination partner in Egypt.
 
                     Inbound travel and destination management
                     solutions for international tour operators,
                     educational institutions and organizations.
-
                 </p>
 
                 <a href="/about-us.html" class="footer-more">
-
                     Discover TripToDeal →
-
                 </a>
 
 
@@ -1089,9 +1038,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Facebook">
-
                         f
-
                     </a>
 
                     <a
@@ -1099,9 +1046,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Instagram">
-
                         ig
-
                     </a>
 
                     <a
@@ -1109,9 +1054,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="LinkedIn">
-
                         in
-
                     </a>
 
                 </div>
@@ -1126,15 +1069,10 @@
                 <h3>Discover</h3>
 
                 <a href="/">Home</a>
-
                 <a href="/about-us.html">About Us</a>
-
                 <a href="/egypt-programs.html">Egypt Programs</a>
-
                 <a href="/#sports">Sports Tourism</a>
-
                 <a href="/#partnership">Partnerships</a>
-
                 <a href="/contact-us.html">Contact Us</a>
 
             </div>
@@ -1147,15 +1085,10 @@
                 <h3>Our Expertise</h3>
 
                 <a href="/egypt-programs.html">Classic Egypt</a>
-
                 <a href="/egypt-programs.html">Nile Cruises</a>
-
                 <a href="/egypt-programs.html">Group Travel</a>
-
                 <a href="/egypt-programs.html">Educational Travel</a>
-
                 <a href="/#sports">Sports Tourism</a>
-
                 <a href="/#partnership">B2B Partnerships</a>
 
             </div>
@@ -1178,7 +1111,7 @@
 
                 <div class="footer-phone-group">
 
-                    <span>Mobile & WhatsApp</span>
+                    <span>Mobile &amp; WhatsApp</span>
 
                     <a href="tel:+201144454404">
                         +20 114 445 4404
@@ -1212,9 +1145,7 @@
 
 
                 <a href="/contact-us.html" class="footer-contact-cta">
-
                     Contact Us ↗
-
                 </a>
 
             </div>
@@ -1227,22 +1158,16 @@
         <div class="global-footer-bottom">
 
             <p>
-
                 © 2026 TripToDeal Travel Services.
                 All Rights Reserved.
-
             </p>
 
             <p>
-
-                Inbound Travel & Destination Management – Egypt
-
+                Inbound Travel &amp; Destination Management – Egypt
             </p>
 
             <a href="/contact-us.html">
-
                 Business Enquiries
-
             </a>
 
         </div>
