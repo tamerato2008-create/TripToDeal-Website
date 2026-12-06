@@ -510,7 +510,7 @@ p { margin-bottom: 16px; color: var(--muted); }
     font-size: 13px;
 }
 
-/* تنسيق زرار اقرأ المزيد داخل البطاقة */
+/* تنسيق النص داخل البطاقة */
 .program-link-text {
     display: inline-block;
     margin-top: 15px;
@@ -526,7 +526,6 @@ p { margin-bottom: 16px; color: var(--muted); }
     transform: translateX(5px);
     color: var(--white);
 }
-
 
 /* =========================================================
    09 — ART PANEL CARDS
