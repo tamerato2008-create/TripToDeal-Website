@@ -1,1307 +1,328 @@
-/* =========================================================
-   TRIPTODEAL TRAVEL SERVICES
-   EGYPTIAN CONTEMPORARY CLASSIC
-   Clean Premium Design System
-   Main file: style.css
-   ---------------------------------------------------------
-   NOTES:
-   • Fonts are loaded via <link> in index.html (no @import here).
-   • All .hero* layout rules live in hero.css.
-   • Inline <style> rules from index.html have been merged here.
-   ========================================================= */
-
-
-/* =========================================================
-   01 — DESIGN TOKENS
-   ========================================================= */
-:root {
-    --navy: #173342;
-    --navy-dark: #102936;
-    --navy-mid: #244858;
-
-    --gold: #AD9161;
-    --gold-light: #D0B98F;
-
-    --ivory: #FAF8F2;
-    --cream: #F2EEE5;
-    --white: #FFFFFF;
-
-    --text: #40515A;
-    --muted: #788187;
-    --border: #E8E1D4;
-
-    --heading-font: 'Playfair Display', Georgia, serif;
-    --body-font: 'Manrope', Arial, sans-serif;
-
-    --container: 1200px;
-    --section-space: 88px;
-
-    --shadow: 0 10px 30px rgba(23, 51, 66, .075);
-    --shadow-hover: 0 18px 40px rgba(23, 51, 66, .13);
-
-    --radius: 5px;
-    --transition: .3s ease;
-}
-
-
-/* =========================================================
-   02 — RESET
-   ========================================================= */
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-}
-
-body {
-    font-family: var(--body-font);
-    font-size: 14px;
-    line-height: 1.8;
-    color: var(--text);
-    background: var(--ivory);
-    overflow-x: hidden;
-}
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-    transition: var(--transition);
-}
-
-ul { list-style: none; }
-
-button, input, textarea, select { font: inherit; }
-button { cursor: pointer; }
-
-::selection { color: var(--white); background: var(--navy); }
-
-
-/* =========================================================
-   03 — GLOBAL LAYOUT & SECTION GAPS FIX
-   ========================================================= */
-.container,
-.header-inner,
-.footer-container {
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-}
-
-section { position: relative; }
-.section { padding: var(--section-space) 0; }
-
-/* إصلاح الفراغات الكبيرة بين الأقسام */
-.section-padding {
-    padding: 70px 0 !important;
-}
-
-h1, h2, h3, h4 {
-    font-family: var(--heading-font);
-    font-weight: 600;
-    line-height: 1.08;
-    color: var(--navy);
-}
-
-h1 { font-size: clamp(48px, 6vw, 82px); }
-h2 { font-size: clamp(38px, 4.5vw, 58px); margin-bottom: 20px; }
-h3 { font-size: 30px; }
-h4 { font-size: 24px; }
-
-p { margin-bottom: 16px; color: var(--muted); }
-
-.section-heading {
-    max-width: 740px;
-    margin: 0 auto 48px;
-    text-align: center;
-}
-.section-heading p {
-    max-width: 650px;
-    margin-inline: auto;
-    font-size: 14px;
-}
-
-.section-kicker,
-.eyebrow,
-.kicker {
-    display: inline-block;
-    margin-bottom: 15px;
-    color: var(--gold);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-}
-
-.gold-line {
-    width: 55px;
-    height: 1px;
-    margin: 22px auto;
-    background: var(--gold);
-}
-
-
-/* =========================================================
-   04 — HEADER (NAVIGATION GAP FIX)
-   ========================================================= */
-.site-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    width: 100%;
-    background: rgba(250, 248, 242, .97);
-    border-bottom: 1px solid var(--border);
-    box-shadow: 0 3px 14px rgba(23, 51, 66, .04);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-}
-
-.header-inner {
-    min-height: 85px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px; /* زيادة المسافة بين الشعار والقائمة */
-}
-
-/* Brand / Logo */
-.brand {
-    display: flex;
-    align-items: center;
-    flex: 0 0 auto;
-}
-
-.brand-logo {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    width: 145px;
-    height: 58px;
-    overflow: visible;
-}
-
-.brand-logo img {
-    display: block;
-    width: 132px;
-    height: auto;
-    max-width: 100%;
-    max-height: 46px;
-    object-fit: contain;
-    object-position: left center;
-}
-
-/* Desktop Navigation */
-.desktop-nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: clamp(20px, 2.5vw, 35px); /* زيادة المسافة بين الروابط */
-    flex: 1;
-}
-
-.desktop-nav .nav-link {
-    display: inline-flex;
-    align-items: center;
-    position: relative;
-    padding: 10px 0; /* مساحة داخلية مريحة */
-    color: var(--navy);
-    font-family: var(--body-font);
-    font-size: 12px; /* تكبير الخط قليلاً */
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-.desktop-nav .nav-link::after {
-    content: "";
-    position: absolute;
-    bottom: 5px;
-    left: 0;
-    width: 0;
-    height: 1px;
-    background: var(--gold);
-    transition: width .3s ease;
-}
-
-.desktop-nav .nav-link:hover::after,
-.desktop-nav .nav-link.active::after { width: 100%; }
-
-.desktop-nav .nav-link:hover { color: var(--gold); }
-
-/* Header CTA */
-.header-cta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    flex: 0 0 auto;
-    padding: 12px 18px;
-    color: var(--white) !important;
-    background: var(--navy);
-    border: 1px solid var(--navy);
-    border-radius: 3px;
-    font-size: 10px;
-    font-weight: 800;
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-.header-cta:hover {
-    background: var(--gold);
-    border-color: var(--gold);
-}
-
-/* Mobile menu */
-.mobile-menu {
-    display: none;
-    position: relative;
-}
-
-.mobile-menu summary {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 6px;
-    width: 42px;
-    height: 42px;
-    padding: 9px;
-    cursor: pointer;
-    list-style: none;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-}
-
-.mobile-menu summary::-webkit-details-marker { display: none; }
-
-.mobile-menu summary span {
-    display: block;
-    width: 100%;
-    height: 2px;
-    background: var(--navy);
-}
-
-.mobile-nav { display: none; }
-
-
-/* =========================================================
-   05 — BUTTONS
-   ========================================================= */
-.btn,
-.button,
-.btn-primary,
-.btn-outline {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    min-height: 47px;
-    padding: 12px 24px;
-    border: 1px solid transparent;
-    border-radius: 3px;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .8px;
-    text-transform: uppercase;
-    text-decoration: none;
-    transition: all .35s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.btn,
-.button,
-.btn-primary {
-    color: var(--white);
-    background: var(--navy);
-    border-color: var(--navy);
-}
-
-.btn:hover,
-.button:hover,
-.btn-primary:hover {
-    color: var(--white);
-    background: var(--gold);
-    border-color: var(--gold);
-    transform: translateY(-2px);
-}
-
-.btn-outline {
-    color: var(--navy);
-    background: transparent;
-    border-color: rgba(23, 51, 66, .35);
-}
-
-.btn-outline:hover {
-    color: var(--white);
-    background: var(--navy);
-    border-color: var(--navy);
-}
-
-
-/* =========================================================
-   06 — ABOUT / INTRO
-   ========================================================= */
-.about-section,
-.intro-section {
-    padding: var(--section-space) 0;
-    background: var(--ivory);
-}
-
-.about-grid,
-.intro-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 65px;
-}
-
-.about-image,
-.intro-image {
-    overflow: hidden;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.about-image img,
-.intro-image img {
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-    transition: transform .7s ease;
-}
-
-.about-image:hover img,
-.intro-image:hover img { transform: scale(1.035); }
-
-.about-content h2,
-.intro-content h2 { max-width: 600px; }
-
-.about-content p,
-.intro-content p {
-    font-size: 14px;
-    line-height: 1.95;
-}
-
-.about-content .btn,
-.intro-content .btn { margin-top: 12px; }
-
-
-/* =========================================================
-   07 — SERVICES
-   ========================================================= */
-.services-section {
-    padding: var(--section-space) 0;
-    background: var(--cream);
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 23px;
-}
-
-.service-card {
-    position: relative;
-    padding: 34px 28px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    box-shadow: 0 5px 18px rgba(23, 51, 66, .035);
-    transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow .4s cubic-bezier(0.22, 1, 0.36, 1),
-                border-color .3s ease;
-}
-
-.service-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-hover);
-    border-color: rgba(173, 145, 97, .4);
-}
-
-.service-card h3 { margin-bottom: 12px; }
-.service-card p { margin-bottom: 0; font-size: 13px; }
-
-.service-icon {
-    width: 48px;
-    height: 48px;
-    display: grid;
-    place-items: center;
-    margin-bottom: 21px;
-    color: var(--gold);
-    background: var(--cream);
-    border-radius: 50%;
-    font-size: 19px;
-}
-
-
-/* =========================================================
-   08 — PROGRAMS (Clickable Links Fix)
-   ========================================================= */
-.programs-section,
-.egypt-programs-section {
-    padding: var(--section-space) 0;
-    background: var(--ivory);
-}
-
-.programs-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.program-card {
-    position: relative;
-    display: block; /* لجعل البطاقة كاملة قابلة للنقر */
-    text-decoration: none;
-    min-height: 420px;
-    overflow: hidden;
-    isolation: isolate;
-    background: var(--navy);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.program-card img {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .8s ease;
-}
-
-.program-card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: linear-gradient(
-        180deg,
-        rgba(10, 30, 42, .02) 15%,
-        rgba(10, 30, 42, .30) 48%,
-        rgba(10, 30, 42, .88) 100%
-    );
-}
-
-.program-card:hover img { transform: scale(1.045); }
-
-.program-card-content {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    padding: 30px;
-    color: var(--white);
-}
-
-.program-card-content h3 {
-    margin-bottom: 10px;
-    color: var(--white);
-    font-size: 32px;
-}
-
-.program-card-content p {
-    color: rgba(255, 255, 255, .84);
-    font-size: 13px;
-}
-
-/* تنسيق النص داخل البطاقة */
-.program-link-text {
-    display: inline-block;
-    margin-top: 15px;
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-    transition: transform 0.3s ease;
-}
-
-.program-card:hover .program-link-text {
-    transform: translateX(5px);
-    color: var(--white);
-}
-
-/* =========================================================
-   09 — ART PANEL CARDS
-   ========================================================= */
-.art-panel-card {
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-    min-height: 470px;
-    overflow: hidden;
-    isolation: isolate;
-    background: var(--navy);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.art-panel-card img,
-.art-panel-image {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .8s ease;
-}
-
-.art-panel-card:hover img,
-.art-panel-card:hover .art-panel-image { transform: scale(1.04); }
-
-.art-panel-shade {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: linear-gradient(
-        180deg,
-        rgba(10, 30, 42, .02) 0%,
-        rgba(10, 30, 42, .20) 40%,
-        rgba(10, 30, 42, .86) 100%
-    );
-}
-
-.art-panel-content {
-    width: 100%;
-    padding: 42px;
-    color: var(--white);
-}
-
-.art-kicker {
-    display: inline-block;
-    margin-bottom: 13px;
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-}
-
-.art-panel-content h2,
-.art-panel-content h3 {
-    max-width: 650px;
-    margin-bottom: 14px;
-    color: var(--white);
-    font-size: clamp(38px, 4.5vw, 58px);
-}
-
-.art-line {
-    width: 58px;
-    height: 1px;
-    margin: 20px 0;
-    background: var(--gold-light);
-}
-
-.art-panel-content p {
-    max-width: 600px;
-    color: rgba(255, 255, 255, .86);
-    font-size: 14px;
-    line-height: 1.85;
-}
-
-.art-panel-link {
-    display: inline-block;
-    margin-top: 12px;
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-}
-
-.art-panel-link:hover { color: var(--white); }
-
-
-/* =========================================================
-   10 — SPORTS TOURISM
-   ========================================================= */
-.art-sports-section {
-    position: relative;
-    padding: var(--section-space) 0;
-    overflow: hidden;
-    background: var(--navy-dark);
-}
-
-.art-sports-section::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 35%;
-    height: 100%;
-    pointer-events: none;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(255, 255, 255, .018)
-    );
-}
-
-.art-sports-section .sports-overlay {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    pointer-events: none;
-    background: linear-gradient(
-        110deg,
-        #102A38 0%,
-        #173342 65%,
-        #203E4A 100%
-    );
-}
-
-.art-sports-content {
-    position: relative;
-    z-index: 2;
-    max-width: 650px;
-    color: var(--white);
-}
-
-.art-sports-content h2 { color: var(--white); }
-.art-sports-content p { color: rgba(255, 255, 255, .78); }
-
-.art-sports-panel {
-    position: relative;
-    min-height: 420px;
-    overflow: hidden;
-    border-radius: var(--radius);
-    background: var(--navy);
-}
-
-.art-sports-panel img {
-    width: 100%;
-    height: 420px;
-    object-fit: cover;
-}
-
-
-/* =========================================================
-   11 — PARTNERSHIP / B2B
-   ========================================================= */
-.partnership-section,
-.b2b-section {
-    padding: var(--section-space) 0;
-    background: var(--cream);
-}
-
-.partnership-box,
-.b2b-box {
-    position: relative;
-    padding: 58px;
-    overflow: hidden;
-    background: var(--navy);
-    border-radius: var(--radius);
-}
-
-.partnership-box h2,
-.b2b-box h2 {
-    position: relative;
-    z-index: 1;
-    max-width: 720px;
-    color: var(--white);
-}
-
-.partnership-box p,
-.b2b-box p {
-    position: relative;
-    z-index: 1;
-    max-width: 680px;
-    color: rgba(255, 255, 255, .80);
-}
-
-.partnership-box .btn,
-.b2b-box .btn {
-    position: relative;
-    z-index: 2;
-    margin-top: 15px;
-}
-
-
-/* =========================================================
-   12 — CONTACT CTA
-   ========================================================= */
-.contact-cta {
-    padding: 85px 24px;
-    text-align: center;
-    background: var(--ivory);
-}
-
-.contact-cta h2 { max-width: 780px; margin: 0 auto 18px; }
-.contact-cta p { max-width: 650px; margin: 0 auto 25px; }
-
-
-/* =========================================================
-   13 — CONTACT PAGE
-   ========================================================= */
-.contact-section {
-    padding: var(--section-space) 0;
-    background: var(--ivory);
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: .9fr 1.1fr;
-    align-items: start;
-    gap: 42px;
-}
-
-.contact-info,
-.contact-form {
-    padding: 35px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.contact-info h2,
-.contact-form h2 {
-    margin-bottom: 24px;
-    font-size: 40px;
-}
-
-.contact-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    padding: 16px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.contact-item:last-child { border-bottom: 0; }
-
-.contact-item strong {
-    display: block;
-    margin-bottom: 4px;
-    color: var(--navy);
-    font-size: 12px;
-}
-
-.contact-item a,
-.contact-item span {
-    color: var(--muted);
-    font-size: 13px;
-    overflow-wrap: anywhere;
-}
-
-.contact-item a:hover { color: var(--gold); }
-
-.contact-form label {
-    display: block;
-    margin-bottom: 7px;
-    color: var(--navy);
-    font-size: 11px;
-    font-weight: 800;
-}
-
-.contact-form input,
-.contact-form textarea,
-.contact-form select {
-    width: 100%;
-    margin-bottom: 18px;
-    padding: 13px 15px;
-    color: var(--navy);
-    background: var(--ivory);
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    outline: none;
-    transition: var(--transition);
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus,
-.contact-form select:focus { border-color: var(--gold); }
-
-.contact-form textarea {
-    min-height: 145px;
-    resize: vertical;
-}
-
-
-/* =========================================================
-   14 — GLOBAL FOOTER (ALIGNMENT FIX)
-   ========================================================= */
-.global-footer {
-    position: relative;
-    overflow: hidden;
-    color: rgba(255, 255, 255, .78);
-    background: var(--navy-dark);
-}
-
-/* إعادة توزيع أعمدة الفوتر بشكل متناسق */
-.global-footer-main {
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1.5fr; /* توزيع أفضل */
-    gap: 50px; /* مسافة أكبر بين الأعمدة */
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-    padding: 70px 0 50px;
-}
-
-.global-footer-brand img {
-    width: auto;
-    max-width: 145px;
-    max-height: 48px;
-    object-fit: contain;
-    margin-bottom: 22px;
-}
-
-.global-footer-brand p {
-    max-width: 330px;
-    color: rgba(255, 255, 255, .67);
-    font-size: 12px;
-    line-height: 1.9;
-}
-
-.footer-logo {
-    display: inline-flex;
-    align-items: center;
-}
-
-.footer-logo img {
-    display: block;
-    width: 145px;
-    height: auto;
-    max-height: 55px;
-    object-fit: contain;
-}
-
-.global-footer-column h3 {
-    position: relative;
-    margin-bottom: 22px;
-    padding-bottom: 12px;
-    color: var(--gold-light);
-    font-family: var(--body-font);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.1px;
-    text-transform: uppercase;
-}
-
-.global-footer-column h3::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 32px;
-    height: 1px;
-    background: var(--gold);
-}
-
-/* تحسين شكل الروابط في الفوتر لتكون مريحة للعين */
-.global-footer-column {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.global-footer-column a {
-    display: inline-block;
-    padding: 2px 0;
-    color: rgba(255, 255, 255, .70);
-    font-size: 12px;
-    line-height: 1.8;
-    overflow-wrap: anywhere;
-}
-
-.global-footer-column a:hover { color: var(--gold-light); }
-
-.footer-phone-group { display: grid; gap: 11px; }
-
-.footer-phone-group a {
-    color: rgba(255, 255, 255, .82);
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.footer-phone-group a:hover { color: var(--gold-light); }
-
-.footer-socials {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 22px;
-}
-
-.footer-socials a {
-    display: grid;
-    place-items: center;
-    width: 35px;
-    height: 35px;
-    color: var(--gold-light);
-    background: transparent;
-    border: 1px solid rgba(208, 185, 143, .42);
-    border-radius: 50%;
-    font-size: 10px;
-    font-weight: 800;
-    transition: var(--transition);
-}
-
-.footer-socials a:hover {
-    color: var(--navy-dark);
-    background: var(--gold-light);
-    border-color: var(--gold-light);
-}
-
-.global-footer-bottom {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 14px;
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-    padding: 21px 0;
-    border-top: 1px solid rgba(255, 255, 255, .12);
-}
-
-.global-footer-bottom p {
-    margin: 0;
-    color: rgba(255, 255, 255, .53);
-    font-size: 10px;
-}
-
-
-/* =========================================================
-   15 — WHATSAPP FLOAT
-   ========================================================= */
-.whatsapp-float {
-    position: fixed;
-    right: 22px;
-    bottom: 22px;
-    z-index: 999;
-    display: grid;
-    place-items: center;
-    width: 49px;
-    height: 49px;
-    color: var(--white);
-    background: var(--navy);
-    border: 1px solid rgba(255, 255, 255, .7);
-    border-radius: 50%;
-    box-shadow: 0 5px 18px rgba(16, 41, 54, .18);
-    font-size: 20px;
-}
-
-.whatsapp-float:hover {
-    color: var(--navy);
-    background: var(--gold-light);
-}
-
-
-/* =========================================================
-   16 — INNER PAGE BANNER
-   ========================================================= */
-.page-banner {
-    position: relative;
-    display: flex;
-    align-items: center;
-    min-height: 340px;
-    background:
-        linear-gradient(90deg, rgba(12, 34, 46, .84), rgba(12, 34, 46, .30)),
-        var(--banner-image, var(--navy));
-    background-position: center;
-    background-size: cover;
-}
-
-.page-banner-content {
-    position: relative;
-    z-index: 1;
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-}
-
-.page-banner h1 {
-    color: var(--white);
-    font-size: clamp(46px, 6vw, 72px);
-}
-
-.page-banner p {
-    max-width: 650px;
-    color: rgba(255, 255, 255, .83);
-}
-
-
-/* =========================================================
-   17 — ABOUT STORY
-   ========================================================= */
-.about-story { padding: var(--section-space) 0; }
-
-.about-story-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-}
-
-.about-story-image {
-    overflow: hidden;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.about-story-image img {
-    width: 100%;
-    min-height: 440px;
-    object-fit: cover;
-}
-
-.about-highlight {
-    margin-top: 24px;
-    padding: 28px;
-    background: var(--cream);
-    border-left: 2px solid var(--gold);
-}
-
-.about-highlight p {
-    margin: 0;
-    color: var(--navy);
-    font-family: var(--heading-font);
-    font-size: 25px;
-    line-height: 1.4;
-}
-
-
-/* =========================================================
-   18 — TABLET  (≤ 1050px)
-   ========================================================= */
-@media (max-width: 1050px) {
-    :root { --section-space: 75px; }
-
-    .header-inner { gap: 18px; }
-
-    .brand-logo { width: 125px; }
-    .brand-logo img { width: 112px; max-height: 44px; }
-
-    .desktop-nav { gap: 15px; }
-    .desktop-nav .nav-link { font-size: 10px; }
-
-    .services-grid,
-    .programs-grid { grid-template-columns: repeat(2, 1fr); }
-
-    .global-footer-main {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 35px;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- SEO & META TAGS -->
+<title>Egypt DMC for International Tour Operators | TripToDeal</title>
+<meta name="description" content="TripToDeal is an established Egypt Destination Management Company (DMC), providing inbound ground operations, tailor-made Egypt programs, Nile cruises, group travel, educational tours and sports tourism for international tour operators.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="TripToDeal Travel Services">
+<meta name="theme-color" content="#173342">
+<link rel="canonical" href="https://triptodeal.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TripToDeal">
+<meta property="og:title" content="Egypt DMC for International Tour Operators | TripToDeal">
+<meta property="og:description" content="Your trusted local destination partner in Egypt for inbound ground operations, tailor-made programs, Nile journeys, group travel and sports tourism.">
+<meta property="og:url" content="https://triptodeal.com/">
+<meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-wonders-panorama.webp">
+<meta property="og:image:alt" content="Panoramic view of the ancient wonders of Egypt">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Egypt DMC | TripToDeal">
+<meta name="twitter:description" content="Inbound travel and destination management services in Egypt for international partners.">
+
+<!-- Preconnects & Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<!-- CSS File -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://triptodeal.com/#organization",
+      "name": "TripToDeal Travel Services",
+      "url": "https://triptodeal.com/",
+      "logo": { "@type": "ImageObject", "url": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" },
+      "email": ["info@triptodeal.com","tamer@triptodeal.com"],
+      "telephone": ["+201144454404","+201551577131","+2015551570796","+20237723274"],
+      "foundingDate": "2009",
+      "description": "Egypt-based Destination Management Company specializing in inbound ground operations.",
+      "areaServed": { "@type": "Country", "name": "Egypt" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://triptodeal.com/#website",
+      "url": "https://triptodeal.com/",
+      "name": "TripToDeal",
+      "publisher": { "@id": "https://triptodeal.com/#organization" }
     }
+  ]
 }
+</script>
+</head>
 
+<body>
 
-/* =========================================================
-   19 — MOBILE NAV  (≤ 900px)
-   ========================================================= */
-@media (max-width: 900px) {
-    .desktop-nav,
-    .site-header .header-cta { display: none; }
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="TripToDeal Home">
+      <span class="brand-logo">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" alt="TripToDeal Travel Services Logo" fetchpriority="high">
+      </span>
+    </a>
 
-    .mobile-menu {
-        display: block;
-        margin-left: auto;
-    }
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="/" class="nav-link active">Home</a>
+      <a href="/about-us.html" class="nav-link">About Us</a>
+      <a href="/egypt-programs.html" class="nav-link">Egypt Programs</a>
+      <a href="/#sports" class="nav-link">Sports Tourism</a>
+      <a href="/#partnership" class="nav-link">Partnership</a>
+      <a href="/contact-us.html" class="nav-link">Contact</a>
+    </nav>
 
-    .mobile-nav {
-        position: absolute;
-        top: calc(100% + 14px);
-        right: 0;
-        z-index: 2000;
-        display: none;
-        flex-direction: column;
-        gap: 0;
-        width: min(300px, calc(100vw - 32px));
-        padding: 12px;
-        background: var(--ivory);
-        border: 1px solid var(--border);
-        box-shadow: 0 14px 35px rgba(23, 51, 66, .14);
-    }
+    <a href="/contact-us.html" class="header-cta">Partner With Us <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
 
-    .mobile-menu[open] .mobile-nav { display: flex; }
+<main>
 
-    .mobile-nav a {
-        display: block;
-        padding: 13px 14px;
-        color: var(--navy);
-        font-size: 12px;
-        font-weight: 700;
-        border-bottom: 1px solid var(--border);
-        text-decoration: none;
-    }
+<!-- HERO (Split-Screen - No Layers) -->
+<section class="hero-section" id="home">
+  <div class="hero-photo">
+    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-wonders-panorama.webp" alt="Egypt Pyramids Panorama" fetchpriority="high">
+  </div>
+  <div class="hero-content-area">
+    <div class="hero-content-inner">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        EGYPT DESTINATION MANAGEMENT · SINCE 2009
+      </div>
+      <h1>Where Egypt <em>Travels Begin.</em></h1>
+      <h2>A premium destination management partner for the world's leading travel brands.</h2>
+      <p>For over fifteen years, TripToDeal has designed and delivered exceptional ground operations across Egypt — for international tour operators, educational institutions, and sports organizations who expect perfection.</p>
+      <div class="hero-buttons">
+        <a href="/egypt-programs.html" class="hero-btn hero-btn-primary">Explore Our Programs <span aria-hidden="true">→</span></a>
+        <a href="/contact-us.html" class="hero-btn hero-btn-outline">Become a Partner</a>
+      </div>
+      <div class="hero-trust-line">
+        <span><strong>2009</strong> Established</span>
+        <span class="trust-separator"></span>
+        <span><strong>15+</strong> Years of Ground Expertise</span>
+        <span class="trust-separator"></span>
+        <span><strong>B2B</strong> Travel Services</span>
+      </div>
+    </div>
+  </div>
+</section>
 
-    .mobile-nav a:last-child { border-bottom: 0; }
+<!-- ABOUT -->
+<section class="intro-section section-padding" id="about">
+  <div class="container">
+    <div class="section-heading intro-heading">
+      <div>
+        <div class="eyebrow dark-eyebrow"><span></span> WHO WE ARE</div>
+        <h2>A Dedicated DMC. <span>Rooted in Egypt.</span></h2>
+      </div>
+      <div class="intro-description">
+        <p>Since 2009, TripToDeal has coordinated inbound travel experiences across Egypt. We partner with international professionals to deliver programs with precision, warmth, and deep local insight.</p>
+        <a href="/about-us.html" class="text-link">Discover Our Story <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
 
-    .mobile-nav .mobile-nav-cta {
-        margin-top: 8px;
-        color: var(--white);
-        background: var(--navy);
-        text-align: center;
-    }
-}
+    <div class="intro-grid">
+      <div class="intro-image">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Temple" loading="lazy">
+      </div>
+      <div class="intro-content">
+        <div class="eyebrow dark-eyebrow"><span></span> OUR APPROACH</div>
+        <h3>We turn international travel visions into Egyptian realities.</h3>
+        <p>Our role is to coordinate the ground arrangements that make an Egypt program exceptional. From accommodation and private transportation to expert guiding, Nile journeys, and complex group logistics — we help partners plan with absolute confidence.</p>
+        <div class="experience-line">
+          <div class="experience-number">2009</div>
+          <div>
+            <strong>Established in Egypt</strong>
+            <span>Focused on inbound travel and destination management</span>
+          </div>
+        </div>
+        <a href="/about-us.html" class="text-link" style="margin-top: 20px; display: inline-block;">More About TripToDeal →</a>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- SERVICES -->
+<section class="services-section section-padding">
+  <div class="container">
+    <div class="section-heading centered-heading">
+      <div class="eyebrow dark-eyebrow"><span></span> WHAT WE DO</div>
+      <h2>Ground Operations. <span>Thoughtfully Coordinated.</span></h2>
+      <p>The essential destination services international partners rely on to operate seamless travel programs in Egypt.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card"><div class="service-number">01</div><div class="service-icon">✦</div><h3>Accommodation</h3><p>Hand-picked 5-star hotels and boutique stays matched to your group profile and budget.</p></article>
+      <article class="service-card"><div class="service-number">02</div><div class="service-icon">⌁</div><h3>Transportation</h3><p>VIP airport transfers, private air-conditioned vehicles, and seamless intercity coordination.</p></article>
+      <article class="service-card"><div class="service-number">03</div><div class="service-icon">◇</div><h3>Guided Experiences</h3><p>Cultural visits and historical tours led by our exclusive, highly-vetted Egyptologists.</p></article>
+      <article class="service-card"><div class="service-number">04</div><div class="service-icon">≈</div><h3>Nile Cruises</h3><p>Ultra-deluxe and premium Nile cruise bookings connecting the iconic landmarks of Upper Egypt.</p></article>
+      <article class="service-card"><div class="service-number">05</div><div class="service-icon">◎</div><h3>Group Logistics</h3><p>End-to-end coordination for educational, sports, MICE, and large special-interest groups.</p></article>
+      <article class="service-card"><div class="service-number">06</div><div class="service-icon">✧</div><h3>Tailor-Made Programs</h3><p>Flexible, custom Egypt itineraries shaped precisely around your client's requirements.</p></article>
+    </div>
+  </div>
+</section>
 
-/* =========================================================
-   20 — MOBILE  (≤ 760px)
-   ========================================================= */
-@media (max-width: 760px) {
-    :root { --section-space: 62px; }
+<!-- PROGRAMS -->
+<section class="programs-section section-padding" id="programs">
+  <div class="container">
+    <div class="section-heading programs-heading">
+      <div>
+        <div class="eyebrow"><span></span> DESTINATION EXPERIENCES</div>
+        <h2>Explore Our <span>Egypt Programs.</span></h2>
+      </div>
+      <p>From the great monuments of ancient Egypt to the timeless landscapes of the Nile Valley and the Red Sea — we design destination programs for different markets and travel styles.</p>
+    </div>
 
-    .container,
-    .header-inner,
-    .footer-container {
-        width: calc(100% - 32px);
-    }
+    <div class="programs-grid">
+      <a href="/private-egypt-nile-cruise.html" class="program-card program-large">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/twilight-giza-tour.webp" alt="Pyramids" loading="lazy">
+        <div class="program-card-content">
+          <span>01 / CULTURAL HERITAGE</span>
+          <h3>Classic Egypt</h3>
+          <p>Cairo, Giza, and the timeless landmarks of ancient Egyptian civilization.</p>
+          <span class="program-link-text">View Itinerary →</span>
+        </div>
+      </a>
+      <a href="/egypt-programs.html" class="program-card">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/Luxor%20Temple.webp" alt="Luxor Temple" loading="lazy">
+        <div class="program-card-content">
+          <span>02 / UPPER EGYPT</span>
+          <h3>Luxor &amp; Aswan</h3>
+          <p>Discover the monumental temples, tombs, and landscapes of the Nile Valley.</p>
+          <span class="program-link-text">View Itinerary →</span>
+        </div>
+      </a>
+      <a href="/private-egypt-nile-cruise.html" class="program-card">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/Nile%20Aswan.webp" alt="Nile Aswan" loading="lazy">
+        <div class="program-card-content">
+          <span>03 / NILE EXPERIENCES</span>
+          <h3>Nile Cruises</h3>
+          <p>A luxurious journey through the historic landscapes of Upper Egypt.</p>
+          <span class="program-link-text">View Itinerary →</span>
+        </div>
+      </a>
+      <a href="/egypt-programs.html" class="program-card">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-sacred-wall-art-aswan-egypt-b203_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Wall Art" loading="lazy">
+        <div class="program-card-content">
+          <span>04 / HISTORICAL DETAILS</span>
+          <h3>Philae Heritage</h3>
+          <p>Explore the breathtaking sacred carvings and intricate details of ancient temples.</p>
+          <span class="program-link-text">View Itinerary →</span>
+        </div>
+      </a>
+      <a href="/egypt-programs.html" class="program-card">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Carvings" loading="lazy">
+        <div class="program-card-content">
+          <span>05 / DESERT EXPERIENCES</span>
+          <h3>Desert &amp; Sinai</h3>
+          <p>Natural landscapes, mountain settings, and distinctive local Bedouin experiences.</p>
+          <span class="program-link-text">View Itinerary →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 
-    .header-inner {
-        min-height: 68px;
-        flex-wrap: wrap;
-        gap: 8px 15px;
-        padding: 10px 0;
-    }
+<!-- SPORTS -->
+<section class="sports-section art-sports-section" id="sports">
+  <div class="sports-overlay"></div>
+  <div class="container sports-content art-sports-content">
+    <div class="art-sports-panel">
+      <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
+      <div class="art-line"></div>
+      <h2>Where Sport <span>Meets Discovery.</span></h2>
+      <p>Bringing international sports organizations, clubs, and teams to Egypt through precisely coordinated accommodation, transportation, and unforgettable cultural experiences.</p>
+      <a href="/contact-us.html?subject=Sports%20Tourism%20Partnership" class="btn btn-gold">DEVELOP YOUR SPORTS PROGRAM <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
 
-    .brand-logo { width: 130px; }
-    .brand-logo img { width: 120px; max-height: 36px; }
+<!-- PARTNERSHIP -->
+<section class="partnership-section section-padding" id="partnership">
+  <div class="container partnership-grid">
+    <div class="partnership-heading">
+      <div class="eyebrow dark-eyebrow"><span></span> B2B PARTNERSHIPS</div>
+      <h2>Your Egypt Partner. <span>On the Ground.</span></h2>
+    </div>
+    <div class="partnership-content">
+      <p>We work with international tour operators, travel agencies, and educational institutions who seek a dependable, high-standard local destination partner in Egypt.</p>
+      <p>Whether you are developing a new Egypt product or arranging a specific group program — our approach begins with understanding your requirements and coordinating the perfect local arrangements.</p>
+      <a href="/contact-us.html?subject=Egypt%20DMC%20Partnership" class="btn btn-dark">Start a Business Conversation →</a>
+    </div>
+  </div>
+</section>
 
-    h1 { font-size: clamp(43px, 11vw, 62px); }
-    h2 { font-size: clamp(35px, 9vw, 47px); }
+<!-- CTA -->
+<section class="contact-section" id="contact">
+  <div class="container contact-inner">
+    <div class="eyebrow"><span></span> LET'S WORK TOGETHER</div>
+    <h2>Planning Egypt? <span>Let's Build It Together.</span></h2>
+    <p>Tell us about your market, group, or travel program. Our team will be delighted to discuss your requirements and explore a suitable partnership.</p>
+    <div class="contact-actions">
+      <a href="/contact-us.html" class="btn btn-gold">Contact TripToDeal →</a>
+      <a href="mailto:tamer@triptodeal.com" class="contact-email">tamer@triptodeal.com</a>
+    </div>
+  </div>
+</section>
 
-    .about-grid,
-    .intro-grid,
-    .about-story-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-    }
+</main>
 
-    .about-image img,
-    .intro-image img { height: 350px; }
+<!-- FOOTER -->
+<footer class="global-footer">
+  <div class="container">
+    <div class="global-footer-main">
+      <div class="global-footer-brand">
+        <a href="/" class="footer-logo">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" alt="TripToDeal" loading="lazy">
+        </a>
+        <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/in/tamer-abdelaal-25b8191a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="global-footer-column">
+        <h3>Discover</h3>
+        <a href="/">Home</a>
+        <a href="/about-us.html">About Us</a>
+        <a href="/egypt-programs.html">Egypt Programs</a>
+        <a href="/contact-us.html">Contact Us</a>
+      </div>
+      <div class="global-footer-column">
+        <h3>Our Expertise</h3>
+        <a href="/egypt-programs.html">Classic Egypt</a>
+        <a href="/egypt-programs.html">Nile Cruises</a>
+        <a href="/#sports">Sports Tourism</a>
+        <a href="/#partnership">B2B Partnerships</a>
+      </div>
+      <div class="global-footer-column global-footer-contact">
+        <h3>Contact Our Team</h3>
+        <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
+        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
+        <div class="footer-phone-group">
+          <span>Mobile &amp; WhatsApp</span>
+          <a href="tel:+201144454404">+20 114 445 4404</a>
+          <a href="tel:+201551577131">+20 155 157 7131</a>
+        </div>
+      </div>
+    </div>
+    <div class="global-footer-bottom">
+      <p>© 2026 TripToDeal Travel Services. All Rights Reserved.</p>
+      <p>Inbound Travel &amp; Destination Management – Egypt</p>
+    </div>
+  </div>
+</footer>
 
-    .services-grid,
-    .programs-grid {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .program-card { min-height: 380px; }
-
-    .art-panel-card { min-height: 410px; }
-    .art-panel-content { padding: 26px; }
-    .art-panel-content h2,
-    .art-panel-content h3 { font-size: 40px; }
-
-    .art-sports-section { padding: 65px 0; }
-    .art-sports-panel,
-    .art-sports-panel img {
-        min-height: 300px;
-        height: 300px;
-    }
-
-    .partnership-box,
-    .b2b-box { padding: 34px 24px; }
-
-    .contact-info,
-    .contact-form { padding: 25px 20px; }
-
-    .global-footer-main {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        width: calc(100% - 40px);
-        padding: 52px 0 36px;
-    }
-
-    .global-footer-bottom {
-        width: calc(100% - 40px);
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .page-banner { min-height: 270px; }
-
-    .whatsapp-float {
-        right: 15px;
-        bottom: 15px;
-        width: 46px;
-        height: 46px;
-    }
-}
-
-
-/* =========================================================
-   21 — SMALL MOBILE  (≤ 480px)
-   ========================================================= */
-@media (max-width: 480px) {
-    .header-inner { gap: 7px; }
-
-    .brand-logo { width: 116px; }
-    .brand-logo img { width: 106px; }
-
-    .footer-logo img { width: 130px; max-height: 48px; }
-
-    .program-card { min-height: 350px; }
-    .art-panel-card { min-height: 380px; }
-    .art-panel-content { padding: 22px; }
-}
-
-
-/* =========================================================
-   22 — ACCESSIBILITY
-   ========================================================= */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible {
-    outline: 2px solid var(--gold);
-    outline-offset: 3px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-    }
-}
-
-
-/* =========================================================
-   23 — GLOBAL POLISH
-   ========================================================= */
-
-/* Italic gold accent on section headings */
-.section-heading h2 span,
-.intro-heading h2 span,
-.programs-heading h2 span {
-    display: inline-block;
-    font-style: italic;
-    font-weight: 400;
-    color: var(--gold);
-}
-
-/* Scroll reveal */
-.reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity .8s cubic-bezier(0.22, 1, 0.36, 1),
-                transform .8s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* Lazy image fade-in */
-img[loading="lazy"] {
-    opacity: 0;
-    transition: opacity .6s ease;
-}
-img[loading="lazy"].loaded { opacity: 1; }
+</body>
+</html>
