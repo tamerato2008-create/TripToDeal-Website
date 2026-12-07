@@ -1,1288 +1,190 @@
 /* =========================================================
-   TRIPTODEAL TRAVEL SERVICES
-   EGYPTIAN CONTEMPORARY CLASSIC
-   Clean Premium Design System
-   Main file: style.css
-   ---------------------------------------------------------
-   NOTES:
-   • Fonts are loaded via <link> in index.html (no @import here).
-   • All .hero* layout rules live in hero.css.
-   • Inline <style> rules from index.html have been merged here.
+   HERO CSS - SPLIT SCREEN (FIXED)
    ========================================================= */
 
-
-/* =========================================================
-   01 — DESIGN TOKENS
-   ========================================================= */
-:root {
-    --navy: #173342;
-    --navy-dark: #102936;
-    --navy-mid: #244858;
-
-    --gold: #AD9161;
-    --gold-light: #D0B98F;
-
-    --ivory: #FAF8F2;
-    --cream: #F2EEE5;
-    --white: #FFFFFF;
-
-    --text: #40515A;
-    --muted: #788187;
-    --border: #E8E1D4;
-
-    --heading-font: 'Playfair Display', Georgia, serif;
-    --body-font: 'Manrope', Arial, sans-serif;
-
-    --container: 1200px;
-    --section-space: 88px;
-
-    --shadow: 0 10px 30px rgba(23, 51, 66, .075);
-    --shadow-hover: 0 18px 40px rgba(23, 51, 66, .13);
-
-    --radius: 5px;
-    --transition: .3s ease;
-}
-
-
-/* =========================================================
-   02 — RESET
-   ========================================================= */
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-}
-
-body {
-    font-family: var(--body-font);
-    font-size: 14px;
-    line-height: 1.8;
-    color: var(--text);
-    background: var(--ivory);
-    overflow-x: hidden;
-}
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-    transition: var(--transition);
-}
-
-ul { list-style: none; }
-
-button, input, textarea, select { font: inherit; }
-button { cursor: pointer; }
-
-::selection { color: var(--white); background: var(--navy); }
-
-
-/* =========================================================
-   03 — GLOBAL LAYOUT
-   ========================================================= */
-.container,
-.header-inner,
-.footer-container {
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-}
-
-section { position: relative; }
-.section { padding: var(--section-space) 0; }
-
-h1, h2, h3, h4 {
-    font-family: var(--heading-font);
-    font-weight: 600;
-    line-height: 1.08;
-    color: var(--navy);
-}
-
-h1 { font-size: clamp(48px, 6vw, 82px); }
-h2 { font-size: clamp(38px, 4.5vw, 58px); margin-bottom: 20px; }
-h3 { font-size: 30px; }
-h4 { font-size: 24px; }
-
-p { margin-bottom: 16px; color: var(--muted); }
-
-.section-heading {
-    max-width: 740px;
-    margin: 0 auto 48px;
-    text-align: center;
-}
-.section-heading p {
-    max-width: 650px;
-    margin-inline: auto;
-    font-size: 14px;
-}
-
-.section-kicker,
-.eyebrow,
-.kicker {
-    display: inline-block;
-    margin-bottom: 15px;
-    color: var(--gold);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-}
-
-.gold-line {
-    width: 55px;
-    height: 1px;
-    margin: 22px auto;
-    background: var(--gold);
-}
-
-
-/* =========================================================
-   04 — HEADER (shell + logo + desktop nav + CTA + mobile)
-   ========================================================= */
-.site-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    width: 100%;
-    background: rgba(250, 248, 242, .97);
-    border-bottom: 1px solid var(--border);
-    box-shadow: 0 3px 14px rgba(23, 51, 66, .04);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-}
-
-.header-inner {
-    min-height: 82px;
+.hero-simple {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
+    min-height: calc(100vh - 90px); /* تعديل الارتفاع حسب الهيدر الجديد */
+    background-color: var(--ivory);
+    overflow: hidden;
 }
 
-/* Brand / Logo */
-.brand {
-    display: flex;
-    align-items: center;
-    flex: 0 0 auto;
-}
-
-.brand-logo {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    width: 145px;
-    height: 58px;
-    overflow: visible;
-}
-
-.brand-logo img {
-    display: block;
-    width: 132px;
-    height: auto;
-    max-width: 100%;
-    max-height: 46px;
-    object-fit: contain;
-    object-position: left center;
-}
-
-/* Desktop Navigation */
-.desktop-nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: clamp(14px, 1.8vw, 25px);
+/* --- الجزء الخاص بالنص (يمين) --- */
+.hero-content-area {
     flex: 1;
-}
-
-.desktop-nav .nav-link {
-    display: inline-flex;
-    align-items: center;
-    position: relative;
-    padding: 12px 0;
-    color: var(--navy);
-    font-family: var(--body-font);
-    font-size: 11px;
-    font-weight: 700;
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-.desktop-nav .nav-link::after {
-    content: "";
-    position: absolute;
-    bottom: 5px;
-    left: 0;
-    width: 0;
-    height: 1px;
-    background: var(--gold);
-    transition: width .3s ease;
-}
-
-.desktop-nav .nav-link:hover::after,
-.desktop-nav .nav-link.active::after { width: 100%; }
-
-.desktop-nav .nav-link:hover { color: var(--gold); }
-
-/* Header CTA */
-.header-cta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    flex: 0 0 auto;
-    padding: 12px 18px;
-    color: var(--white) !important;
-    background: var(--navy);
-    border: 1px solid var(--navy);
-    border-radius: 3px;
-    font-size: 10px;
-    font-weight: 800;
-    white-space: nowrap;
-    text-decoration: none;
-}
-
-.header-cta:hover {
-    background: var(--gold);
-    border-color: var(--gold);
-}
-
-/* Mobile menu */
-.mobile-menu {
-    display: none;
-    position: relative;
-}
-
-.mobile-menu summary {
+    width: 50%;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 6px;
-    width: 42px;
-    height: 42px;
-    padding: 9px;
-    cursor: pointer;
-    list-style: none;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-}
-
-.mobile-menu summary::-webkit-details-marker { display: none; }
-
-.mobile-menu summary span {
-    display: block;
-    width: 100%;
-    height: 2px;
-    background: var(--navy);
-}
-
-.mobile-nav { display: none; }
-
-
-/* =========================================================
-   05 — BUTTONS
-   ========================================================= */
-.btn,
-.button,
-.btn-primary,
-.btn-outline {
-    display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 9px;
-    min-height: 47px;
-    padding: 12px 24px;
-    border: 1px solid transparent;
-    border-radius: 3px;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .8px;
-    text-transform: uppercase;
-    text-decoration: none;
-    transition: all .35s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 60px 8%;
+    background-color: var(--ivory);
 }
 
-.btn,
-.button,
-.btn-primary {
-    color: var(--white);
-    background: var(--navy);
-    border-color: var(--navy);
-}
-
-.btn:hover,
-.button:hover,
-.btn-primary:hover {
-    color: var(--white);
-    background: var(--gold);
-    border-color: var(--gold);
-    transform: translateY(-2px);
-}
-
-.btn-outline {
-    color: var(--navy);
-    background: transparent;
-    border-color: rgba(23, 51, 66, .35);
-}
-
-.btn-outline:hover {
-    color: var(--white);
-    background: var(--navy);
-    border-color: var(--navy);
-}
-
-
-/* =========================================================
-   06 — ABOUT / INTRO
-   ========================================================= */
-.about-section,
-.intro-section {
-    padding: var(--section-space) 0;
-    background: var(--ivory);
-}
-
-.about-grid,
-.intro-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 65px;
-}
-
-.about-image,
-.intro-image {
-    overflow: hidden;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.about-image img,
-.intro-image img {
+.hero-content-inner {
+    max-width: 580px;
     width: 100%;
-    height: 500px;
-    object-fit: cover;
-    transition: transform .7s ease;
 }
 
-.about-image:hover img,
-.intro-image:hover img { transform: scale(1.035); }
-
-.about-content h2,
-.intro-content h2 { max-width: 600px; }
-
-.about-content p,
-.intro-content p {
-    font-size: 14px;
-    line-height: 1.95;
-}
-
-.about-content .btn,
-.intro-content .btn { margin-top: 12px; }
-
-
-/* =========================================================
-   07 — SERVICES
-   ========================================================= */
-.services-section {
-    padding: var(--section-space) 0;
-    background: var(--cream);
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 23px;
-}
-
-.service-card {
+/* --- الجزء الخاص بالصورة (شمال) --- */
+.hero-photo {
     position: relative;
-    padding: 34px 28px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    box-shadow: 0 5px 18px rgba(23, 51, 66, .035);
-    transition: transform .4s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow .4s cubic-bezier(0.22, 1, 0.36, 1),
-                border-color .3s ease;
+    flex: 1;
+    width: 50%;
+    height: auto;
+    min-height: 100%;
+    background-color: var(--navy); /* لون خلفية احتياطي */
 }
 
-.service-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-hover);
-    border-color: rgba(173, 145, 97, .4);
+.hero-photo img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* الصورة هتملأ النص بالكامل */
 }
 
-.service-card h3 { margin-bottom: 12px; }
-.service-card p { margin-bottom: 0; font-size: 13px; }
-
-.service-icon {
-    width: 48px;
-    height: 48px;
-    display: grid;
-    place-items: center;
-    margin-bottom: 21px;
+/* --- تنسيق النصوص --- */
+.hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
     color: var(--gold);
-    background: var(--cream);
-    border-radius: 50%;
-    font-size: 19px;
-}
-
-
-/* =========================================================
-   08 — PROGRAMS
-   ========================================================= */
-.programs-section,
-.egypt-programs-section {
-    padding: var(--section-space) 0;
-    background: var(--ivory);
-}
-
-.programs-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.program-card {
-    position: relative;
-    min-height: 420px;
-    overflow: hidden;
-    isolation: isolate;
-    background: var(--navy);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.program-card img {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .8s ease;
-}
-
-.program-card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: linear-gradient(
-        180deg,
-        rgba(10, 30, 42, .02) 15%,
-        rgba(10, 30, 42, .30) 48%,
-        rgba(10, 30, 42, .88) 100%
-    );
-}
-
-.program-card:hover img { transform: scale(1.045); }
-
-.program-card-content {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    padding: 30px;
-    color: var(--white);
-}
-
-.program-card-content h3 {
-    margin-bottom: 10px;
-    color: var(--white);
-    font-size: 32px;
-}
-
-.program-card-content p {
-    color: rgba(255, 255, 255, .84);
-    font-size: 13px;
-}
-
-.program-card-content a {
-    display: inline-block;
-    margin-top: 8px;
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-}
-
-.program-card-content a:hover { color: var(--white); }
-
-
-/* =========================================================
-   09 — ART PANEL CARDS
-   ========================================================= */
-.art-panel-card {
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-    min-height: 470px;
-    overflow: hidden;
-    isolation: isolate;
-    background: var(--navy);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.art-panel-card img,
-.art-panel-image {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .8s ease;
-}
-
-.art-panel-card:hover img,
-.art-panel-card:hover .art-panel-image { transform: scale(1.04); }
-
-.art-panel-shade {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: linear-gradient(
-        180deg,
-        rgba(10, 30, 42, .02) 0%,
-        rgba(10, 30, 42, .20) 40%,
-        rgba(10, 30, 42, .86) 100%
-    );
-}
-
-.art-panel-content {
-    width: 100%;
-    padding: 42px;
-    color: var(--white);
-}
-
-.art-kicker {
-    display: inline-block;
-    margin-bottom: 13px;
-    color: var(--gold-light);
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 2.5px;
     text-transform: uppercase;
 }
 
-.art-panel-content h2,
-.art-panel-content h3 {
-    max-width: 650px;
-    margin-bottom: 14px;
-    color: var(--white);
-    font-size: clamp(38px, 4.5vw, 58px);
-}
-
-.art-line {
-    width: 58px;
-    height: 1px;
-    margin: 20px 0;
-    background: var(--gold-light);
-}
-
-.art-panel-content p {
-    max-width: 600px;
-    color: rgba(255, 255, 255, .86);
-    font-size: 14px;
-    line-height: 1.85;
-}
-
-.art-panel-link {
+.eyebrow-line {
     display: inline-block;
-    margin-top: 12px;
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-}
-
-.art-panel-link:hover { color: var(--white); }
-
-
-/* =========================================================
-   10 — SPORTS TOURISM
-   ========================================================= */
-.art-sports-section {
-    position: relative;
-    padding: var(--section-space) 0;
-    overflow: hidden;
-    background: var(--navy-dark);
-}
-
-.art-sports-section::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 35%;
-    height: 100%;
-    pointer-events: none;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(255, 255, 255, .018)
-    );
-}
-
-.art-sports-section .sports-overlay {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    pointer-events: none;
-    background: linear-gradient(
-        110deg,
-        #102A38 0%,
-        #173342 65%,
-        #203E4A 100%
-    );
-}
-
-.art-sports-content {
-    position: relative;
-    z-index: 2;
-    max-width: 650px;
-    color: var(--white);
-}
-
-.art-sports-content h2 { color: var(--white); }
-.art-sports-content p { color: rgba(255, 255, 255, .78); }
-
-.art-sports-panel {
-    position: relative;
-    min-height: 420px;
-    overflow: hidden;
-    border-radius: var(--radius);
-    background: var(--navy);
-}
-
-.art-sports-panel img {
-    width: 100%;
-    height: 420px;
-    object-fit: cover;
-}
-
-
-/* =========================================================
-   11 — PARTNERSHIP / B2B
-   ========================================================= */
-.partnership-section,
-.b2b-section {
-    padding: var(--section-space) 0;
-    background: var(--cream);
-}
-
-.partnership-box,
-.b2b-box {
-    position: relative;
-    padding: 58px;
-    overflow: hidden;
-    background: var(--navy);
-    border-radius: var(--radius);
-}
-
-.partnership-box h2,
-.b2b-box h2 {
-    position: relative;
-    z-index: 1;
-    max-width: 720px;
-    color: var(--white);
-}
-
-.partnership-box p,
-.b2b-box p {
-    position: relative;
-    z-index: 1;
-    max-width: 680px;
-    color: rgba(255, 255, 255, .80);
-}
-
-.partnership-box .btn,
-.b2b-box .btn {
-    position: relative;
-    z-index: 2;
-    margin-top: 15px;
-}
-
-
-/* =========================================================
-   12 — CONTACT CTA
-   ========================================================= */
-.contact-cta {
-    padding: 85px 24px;
-    text-align: center;
-    background: var(--ivory);
-}
-
-.contact-cta h2 { max-width: 780px; margin: 0 auto 18px; }
-.contact-cta p { max-width: 650px; margin: 0 auto 25px; }
-
-
-/* =========================================================
-   13 — CONTACT PAGE
-   ========================================================= */
-.contact-section {
-    padding: var(--section-space) 0;
-    background: var(--ivory);
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: .9fr 1.1fr;
-    align-items: start;
-    gap: 42px;
-}
-
-.contact-info,
-.contact-form {
-    padding: 35px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.contact-info h2,
-.contact-form h2 {
-    margin-bottom: 24px;
-    font-size: 40px;
-}
-
-.contact-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    padding: 16px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.contact-item:last-child { border-bottom: 0; }
-
-.contact-item strong {
-    display: block;
-    margin-bottom: 4px;
-    color: var(--navy);
-    font-size: 12px;
-}
-
-.contact-item a,
-.contact-item span {
-    color: var(--muted);
-    font-size: 13px;
-    overflow-wrap: anywhere;
-}
-
-.contact-item a:hover { color: var(--gold); }
-
-.contact-form label {
-    display: block;
-    margin-bottom: 7px;
-    color: var(--navy);
-    font-size: 11px;
-    font-weight: 800;
-}
-
-.contact-form input,
-.contact-form textarea,
-.contact-form select {
-    width: 100%;
-    margin-bottom: 18px;
-    padding: 13px 15px;
-    color: var(--navy);
-    background: var(--ivory);
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    outline: none;
-    transition: var(--transition);
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus,
-.contact-form select:focus { border-color: var(--gold); }
-
-.contact-form textarea {
-    min-height: 145px;
-    resize: vertical;
-}
-
-
-/* =========================================================
-   14 — GLOBAL FOOTER
-   ========================================================= */
-.global-footer {
-    position: relative;
-    overflow: hidden;
-    color: rgba(255, 255, 255, .78);
-    background: var(--navy-dark);
-}
-
-.global-footer-main {
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: 1.45fr 1fr 1fr 1.25fr;
-    gap: 38px;
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-    padding: 68px 0 48px;
-}
-
-.global-footer-brand img {
-    width: auto;
-    max-width: 145px;
-    max-height: 48px;
-    object-fit: contain;
-    margin-bottom: 22px;
-}
-
-.global-footer-brand p {
-    max-width: 330px;
-    color: rgba(255, 255, 255, .67);
-    font-size: 12px;
-    line-height: 1.9;
-}
-
-.footer-logo {
-    display: inline-flex;
-    align-items: center;
-}
-
-.footer-logo img {
-    display: block;
-    width: 145px;
-    height: auto;
-    max-height: 55px;
-    object-fit: contain;
-}
-
-.global-footer-column h3 {
-    position: relative;
-    margin-bottom: 22px;
-    padding-bottom: 12px;
-    color: var(--gold-light);
-    font-family: var(--body-font);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.1px;
-    text-transform: uppercase;
-}
-
-.global-footer-column h3::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 32px;
+    width: 40px;
     height: 1px;
-    background: var(--gold);
+    background-color: var(--gold);
 }
 
-.global-footer-column ul { display: grid; gap: 11px; }
-
-.global-footer-column li,
-.global-footer-column a {
-    color: rgba(255, 255, 255, .70);
-    font-size: 11px;
-    line-height: 1.8;
-    overflow-wrap: anywhere;
+.hero-content-area h1 {
+    font-size: clamp(44px, 5vw, 68px);
+    color: var(--navy);
+    margin-bottom: 20px;
+    line-height: 1.1;
 }
 
-.global-footer-column a:hover { color: var(--gold-light); }
+.hero-content-area h1 em {
+    color: var(--gold);
+    font-style: italic;
+    font-weight: 400;
+}
 
-.footer-phone-group { display: grid; gap: 11px; }
-
-.footer-phone-group a {
-    color: rgba(255, 255, 255, .82);
-    font-size: 12px;
+.hero-content-area h2 {
+    font-size: clamp(18px, 2vw, 22px);
+    font-family: var(--body-font);
+    color: var(--navy-mid);
     font-weight: 600;
-}
-
-.footer-phone-group a:hover { color: var(--gold-light); }
-
-.footer-socials {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 22px;
-}
-
-.footer-socials a {
-    display: grid;
-    place-items: center;
-    width: 35px;
-    height: 35px;
-    color: var(--gold-light);
-    background: transparent;
-    border: 1px solid rgba(208, 185, 143, .42);
-    border-radius: 50%;
-    font-size: 10px;
-    font-weight: 800;
-    transition: var(--transition);
-}
-
-.footer-socials a:hover {
-    color: var(--navy-dark);
-    background: var(--gold-light);
-    border-color: var(--gold-light);
-}
-
-.global-footer-bottom {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 14px;
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-    padding: 21px 0;
-    border-top: 1px solid rgba(255, 255, 255, .12);
-}
-
-.global-footer-bottom p {
-    margin: 0;
-    color: rgba(255, 255, 255, .53);
-    font-size: 10px;
-}
-
-
-/* =========================================================
-   15 — WHATSAPP FLOAT
-   ========================================================= */
-.whatsapp-float {
-    position: fixed;
-    right: 22px;
-    bottom: 22px;
-    z-index: 999;
-    display: grid;
-    place-items: center;
-    width: 49px;
-    height: 49px;
-    color: var(--white);
-    background: var(--navy);
-    border: 1px solid rgba(255, 255, 255, .7);
-    border-radius: 50%;
-    box-shadow: 0 5px 18px rgba(16, 41, 54, .18);
-    font-size: 20px;
-}
-
-.whatsapp-float:hover {
-    color: var(--navy);
-    background: var(--gold-light);
-}
-
-
-/* =========================================================
-   16 — INNER PAGE BANNER
-   ========================================================= */
-.page-banner {
-    position: relative;
-    display: flex;
-    align-items: center;
-    min-height: 340px;
-    background:
-        linear-gradient(90deg, rgba(12, 34, 46, .84), rgba(12, 34, 46, .30)),
-        var(--banner-image, var(--navy));
-    background-position: center;
-    background-size: cover;
-}
-
-.page-banner-content {
-    position: relative;
-    z-index: 1;
-    width: min(1200px, calc(100% - 48px));
-    margin-inline: auto;
-}
-
-.page-banner h1 {
-    color: var(--white);
-    font-size: clamp(46px, 6vw, 72px);
-}
-
-.page-banner p {
-    max-width: 650px;
-    color: rgba(255, 255, 255, .83);
-}
-
-
-/* =========================================================
-   17 — ABOUT STORY
-   ========================================================= */
-.about-story { padding: var(--section-space) 0; }
-
-.about-story-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-}
-
-.about-story-image {
-    overflow: hidden;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-.about-story-image img {
-    width: 100%;
-    min-height: 440px;
-    object-fit: cover;
-}
-
-.about-highlight {
-    margin-top: 24px;
-    padding: 28px;
-    background: var(--cream);
-    border-left: 2px solid var(--gold);
-}
-
-.about-highlight p {
-    margin: 0;
-    color: var(--navy);
-    font-family: var(--heading-font);
-    font-size: 25px;
+    margin-bottom: 24px;
     line-height: 1.4;
 }
 
-
-/* =========================================================
-   18 — TABLET  (≤ 1050px)
-   ========================================================= */
-@media (max-width: 1050px) {
-    :root { --section-space: 75px; }
-
-    .header-inner { gap: 18px; }
-
-    .brand-logo { width: 125px; }
-    .brand-logo img { width: 112px; max-height: 44px; }
-
-    .desktop-nav { gap: 15px; }
-    .desktop-nav .nav-link { font-size: 10px; }
-
-    .services-grid,
-    .programs-grid { grid-template-columns: repeat(2, 1fr); }
-
-    .global-footer-main {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 35px;
-    }
+.hero-content-area p {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 35px;
+    line-height: 1.8;
 }
 
-
-/* =========================================================
-   19 — MOBILE NAV  (≤ 900px) — mobile menu + hidden desktop
-   ========================================================= */
-@media (max-width: 900px) {
-    .desktop-nav,
-    .site-header .header-cta { display: none; }
-
-    .mobile-menu {
-        display: block;
-        margin-left: auto;
-    }
-
-    .mobile-nav {
-        position: absolute;
-        top: calc(100% + 14px);
-        right: 0;
-        z-index: 2000;
-        display: none;
-        flex-direction: column;
-        gap: 0;
-        width: min(300px, calc(100vw - 32px));
-        padding: 12px;
-        background: var(--ivory);
-        border: 1px solid var(--border);
-        box-shadow: 0 14px 35px rgba(23, 51, 66, .14);
-    }
-
-    .mobile-menu[open] .mobile-nav { display: flex; }
-
-    .mobile-nav a {
-        display: block;
-        padding: 13px 14px;
-        color: var(--navy);
-        font-size: 12px;
-        font-weight: 700;
-        border-bottom: 1px solid var(--border);
-        text-decoration: none;
-    }
-
-    .mobile-nav a:last-child { border-bottom: 0; }
-
-    .mobile-nav .mobile-nav-cta {
-        margin-top: 8px;
-        color: var(--white);
-        background: var(--navy);
-        text-align: center;
-    }
+/* --- الأزرار --- */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
 }
 
-
-/* =========================================================
-   20 — MOBILE  (≤ 760px)
-   ========================================================= */
-@media (max-width: 760px) {
-    :root { --section-space: 62px; }
-
-    .container,
-    .header-inner,
-    .footer-container {
-        width: calc(100% - 32px);
-    }
-
-    .header-inner {
-        min-height: 68px;
-        flex-wrap: wrap;
-        gap: 8px 15px;
-        padding: 10px 0;
-    }
-
-    .brand-logo { width: 130px; }
-    .brand-logo img { width: 120px; max-height: 36px; }
-
-    h1 { font-size: clamp(43px, 11vw, 62px); }
-    h2 { font-size: clamp(35px, 9vw, 47px); }
-
-    .about-grid,
-    .intro-grid,
-    .about-story-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-    }
-
-    .about-image img,
-    .intro-image img { height: 350px; }
-
-    .services-grid,
-    .programs-grid {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .program-card { min-height: 380px; }
-
-    .art-panel-card { min-height: 410px; }
-    .art-panel-content { padding: 26px; }
-    .art-panel-content h2,
-    .art-panel-content h3 { font-size: 40px; }
-
-    .art-sports-section { padding: 65px 0; }
-    .art-sports-panel,
-    .art-sports-panel img {
-        min-height: 300px;
-        height: 300px;
-    }
-
-    .partnership-box,
-    .b2b-box { padding: 34px 24px; }
-
-    .contact-info,
-    .contact-form { padding: 25px 20px; }
-
-    .global-footer-main {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        width: calc(100% - 40px);
-        padding: 52px 0 36px;
-    }
-
-    .global-footer-bottom {
-        width: calc(100% - 40px);
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .page-banner { min-height: 270px; }
-
-    .whatsapp-float {
-        right: 15px;
-        bottom: 15px;
-        width: 46px;
-        height: 46px;
-    }
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 0 28px;
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+    text-decoration: none;
 }
 
-
-/* =========================================================
-   21 — SMALL MOBILE  (≤ 480px)
-   ========================================================= */
-@media (max-width: 480px) {
-    .header-inner { gap: 7px; }
-
-    .brand-logo { width: 116px; }
-    .brand-logo img { width: 106px; }
-
-    .footer-logo img { width: 130px; max-height: 48px; }
-
-    .program-card { min-height: 350px; }
-    .art-panel-card { min-height: 380px; }
-    .art-panel-content { padding: 22px; }
+.hero-btn-primary {
+    background-color: var(--navy);
+    color: var(--white);
 }
 
-
-/* =========================================================
-   22 — ACCESSIBILITY
-   ========================================================= */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible {
-    outline: 2px solid var(--gold);
-    outline-offset: 3px;
+.hero-btn-primary:hover {
+    background-color: var(--gold);
+    border-color: var(--gold);
 }
 
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-    }
+.hero-btn-outline {
+    background-color: transparent;
+    color: var(--navy);
+    border-color: var(--border);
 }
 
+.hero-btn-outline:hover {
+    border-color: var(--navy);
+    background-color: var(--white);
+}
 
-/* =========================================================
-   23 — GLOBAL POLISH
-   ========================================================= */
+/* --- شريط الثقة --- */
+.hero-trust-line {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+}
 
-/* Italic gold accent on section headings */
-.section-heading h2 span,
-.intro-heading h2 span,
-.programs-heading h2 span {
+.hero-trust-line strong {
+    color: var(--navy);
+    font-weight: 800;
+}
+
+.trust-separator {
     display: inline-block;
-    font-style: italic;
-    font-weight: 400;
-    color: var(--gold);
+    width: 1px;
+    height: 15px;
+    background-color: var(--border);
 }
 
-/* Scroll reveal */
-.reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity .8s cubic-bezier(0.22, 1, 0.36, 1),
-                transform .8s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 1024px) {
+    .hero-simple {
+        flex-direction: column-reverse;
+        min-height: auto;
+    }
+    .hero-photo, .hero-content-area {
+        width: 100%;
+    }
+    .hero-photo {
+        height: 50vh; /* الصورة فوق في الموبايل */
+    }
+    .hero-content-area {
+        padding: 60px 24px;
+    }
 }
 
-/* Lazy image fade-in */
-img[loading="lazy"] {
-    opacity: 0;
-    transition: opacity .6s ease;
+@media (max-width: 760px) {
+    .hero-content-area h1 { font-size: 38px; }
+    .hero-buttons { flex-direction: column; width: 100%; gap: 12px; }
+    .hero-btn { width: 100%; }
+    .hero-trust-line { justify-content: center; text-align: center; gap: 10px; flex-direction: column; }
+    .trust-separator { display: none; }
 }
-img[loading="lazy"].loaded { opacity: 1; }
