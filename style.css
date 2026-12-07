@@ -8,270 +8,185 @@
 <title>Egypt DMC for International Tour Operators | TripToDeal</title>
 <meta name="description" content="TripToDeal is an established Egypt Destination Management Company (DMC), providing inbound ground operations, tailor-made Egypt programs, Nile cruises, group travel, educational tours and sports tourism for international tour operators.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="author" content="TripToDeal Travel Services">
 <meta name="theme-color" content="#173342">
-<link rel="canonical" href="https://triptodeal.com/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="TripToDeal">
 <meta property="og:title" content="Egypt DMC for International Tour Operators | TripToDeal">
-<meta property="og:description" content="Your trusted local destination partner in Egypt for inbound ground operations, tailor-made programs, Nile journeys, group travel and sports tourism.">
-<meta property="og:url" content="https://triptodeal.com/">
 <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-wonders-panorama.webp">
-<meta property="og:image:alt" content="Panoramic view of the ancient wonders of Egypt">
 
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Egypt DMC | TripToDeal">
-<meta name="twitter:description" content="Inbound travel and destination management services in Egypt for international partners.">
-
-<!-- Preconnects & Fonts -->
+<!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 
-<!-- CSS File -->
+<!-- CSS -->
 <link rel="stylesheet" href="style.css">
-
-<!-- Schema.org JSON-LD -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://triptodeal.com/#organization",
-      "name": "TripToDeal Travel Services",
-      "url": "https://triptodeal.com/",
-      "logo": { "@type": "ImageObject", "url": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" },
-      "email": ["info@triptodeal.com","tamer@triptodeal.com"],
-      "telephone": ["+201144454404","+201551577131","+2015551570796","+20237723274"],
-      "foundingDate": "2009",
-      "description": "Egypt-based Destination Management Company specializing in inbound ground operations.",
-      "areaServed": { "@type": "Country", "name": "Egypt" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://triptodeal.com/#website",
-      "url": "https://triptodeal.com/",
-      "name": "TripToDeal",
-      "publisher": { "@id": "https://triptodeal.com/#organization" }
-    }
-  ]
-}
-</script>
 </head>
 
 <body>
 
-<!-- HEADER -->
+<!-- HEADER & NAVIGATION -->
 <header class="site-header">
   <div class="container header-inner">
+    
+    <!-- اللوجو في مكانه الصح بالمسار المباشر -->
     <a class="brand" href="/" aria-label="TripToDeal Home">
-      <span class="brand-logo">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" alt="TripToDeal Travel Services Logo" fetchpriority="high">
-      </span>
+      <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" alt="TripToDeal Logo" class="brand-logo">
     </a>
 
+    <!-- المنيو للديسكتوب -->
     <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="/" class="nav-link active">Home</a>
-      <a href="/about-us.html" class="nav-link">About Us</a>
-      <a href="/egypt-programs.html" class="nav-link">Egypt Programs</a>
-      <a href="/#sports" class="nav-link">Sports Tourism</a>
-      <a href="/#partnership" class="nav-link">Partnership</a>
-      <a href="/contact-us.html" class="nav-link">Contact</a>
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About Us</a>
+      <a href="#programs" class="nav-link">Egypt Programs</a>
+      <a href="#sports" class="nav-link">Sports Tourism</a>
+      <a href="#partnership" class="nav-link">Partnership</a>
+      <a href="#contact" class="nav-link">Contact</a>
     </nav>
 
-    <a href="/contact-us.html" class="header-cta">Partner With Us <span aria-hidden="true">↗</span></a>
+    <a href="#contact" class="header-cta">Partner With Us ↗</a>
+
+    <!-- المنيو المطبوط للموبايل -->
+    <details class="mobile-menu">
+      <summary aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </summary>
+      <nav class="mobile-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#programs">Egypt Programs</a>
+        <a href="#sports">Sports Tourism</a>
+        <a href="#partnership">Partnership</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="mobile-nav-cta">Partner With Us ↗</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 <main>
 
-<!-- HERO (Split-Screen - No Layers) -->
-<section class="hero-section" id="home">
-  <div class="hero-photo">
-    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-wonders-panorama.webp" alt="Egypt Pyramids Panorama" fetchpriority="high">
+<!-- HERO (بدون أي طبقات - صورة نقية ونص نقي) -->
+<section class="hero-split" id="home">
+  <div class="hero-img">
+    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-wonders-panorama.webp" alt="Egypt Pyramids" fetchpriority="high">
   </div>
-  <div class="hero-content-area">
-    <div class="hero-content-inner">
-      <div class="hero-eyebrow">
-        <span class="eyebrow-line"></span>
-        EGYPT DESTINATION MANAGEMENT · SINCE 2009
-      </div>
+  <div class="hero-text">
+    <div class="hero-inner">
+      <div class="eyebrow">EGYPT DESTINATION MANAGEMENT · SINCE 2009</div>
       <h1>Where Egypt <em>Travels Begin.</em></h1>
       <h2>A premium destination management partner for the world's leading travel brands.</h2>
       <p>For over fifteen years, TripToDeal has designed and delivered exceptional ground operations across Egypt — for international tour operators, educational institutions, and sports organizations who expect perfection.</p>
-      <div class="hero-buttons">
-        <a href="/egypt-programs.html" class="hero-btn hero-btn-primary">Explore Our Programs <span aria-hidden="true">→</span></a>
-        <a href="/contact-us.html" class="hero-btn hero-btn-outline">Become a Partner</a>
+      <div class="hero-btns">
+        <a href="#programs" class="btn btn-primary">Explore Programs →</a>
+        <a href="#contact" class="btn btn-outline">Become a Partner</a>
       </div>
-      <div class="hero-trust-line">
+      <div class="hero-trust">
         <span><strong>2009</strong> Established</span>
-        <span class="trust-separator"></span>
-        <span><strong>15+</strong> Years of Ground Expertise</span>
-        <span class="trust-separator"></span>
-        <span><strong>B2B</strong> Travel Services</span>
+        <span class="sep"></span>
+        <span><strong>15+</strong> Years Experience</span>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="intro-section section-padding" id="about">
+<section class="section-padding bg-ivory" id="about">
   <div class="container">
-    <div class="section-heading intro-heading">
-      <div>
-        <div class="eyebrow dark-eyebrow"><span></span> WHO WE ARE</div>
-        <h2>A Dedicated DMC. <span>Rooted in Egypt.</span></h2>
-      </div>
-      <div class="intro-description">
-        <p>Since 2009, TripToDeal has coordinated inbound travel experiences across Egypt. We partner with international professionals to deliver programs with precision, warmth, and deep local insight.</p>
-        <a href="/about-us.html" class="text-link">Discover Our Story <span aria-hidden="true">↗</span></a>
-      </div>
+    <div class="section-heading">
+      <div class="eyebrow">WHO WE ARE</div>
+      <h2>A Dedicated DMC. Rooted in Egypt.</h2>
+      <p>We partner with international professionals to deliver programs with precision, warmth, and deep local insight.</p>
     </div>
-
-    <div class="intro-grid">
-      <div class="intro-image">
+    <div class="grid-2">
+      <div class="img-box">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Temple" loading="lazy">
       </div>
-      <div class="intro-content">
-        <div class="eyebrow dark-eyebrow"><span></span> OUR APPROACH</div>
+      <div class="text-box">
         <h3>We turn international travel visions into Egyptian realities.</h3>
         <p>Our role is to coordinate the ground arrangements that make an Egypt program exceptional. From accommodation and private transportation to expert guiding, Nile journeys, and complex group logistics — we help partners plan with absolute confidence.</p>
-        <div class="experience-line">
-          <div class="experience-number">2009</div>
-          <div>
-            <strong>Established in Egypt</strong>
-            <span>Focused on inbound travel and destination management</span>
-          </div>
-        </div>
-        <a href="/about-us.html" class="text-link" style="margin-top: 20px; display: inline-block;">More About TripToDeal →</a>
+        <a href="#" class="text-link">More About TripToDeal →</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- SERVICES -->
-<section class="services-section section-padding">
+<section class="section-padding bg-cream">
   <div class="container">
-    <div class="section-heading centered-heading">
-      <div class="eyebrow dark-eyebrow"><span></span> WHAT WE DO</div>
-      <h2>Ground Operations. <span>Thoughtfully Coordinated.</span></h2>
-      <p>The essential destination services international partners rely on to operate seamless travel programs in Egypt.</p>
+    <div class="section-heading">
+      <div class="eyebrow">WHAT WE DO</div>
+      <h2>Ground Operations. Thoughtfully Coordinated.</h2>
     </div>
-    <div class="services-grid">
-      <article class="service-card"><div class="service-number">01</div><div class="service-icon">✦</div><h3>Accommodation</h3><p>Hand-picked 5-star hotels and boutique stays matched to your group profile and budget.</p></article>
-      <article class="service-card"><div class="service-number">02</div><div class="service-icon">⌁</div><h3>Transportation</h3><p>VIP airport transfers, private air-conditioned vehicles, and seamless intercity coordination.</p></article>
-      <article class="service-card"><div class="service-number">03</div><div class="service-icon">◇</div><h3>Guided Experiences</h3><p>Cultural visits and historical tours led by our exclusive, highly-vetted Egyptologists.</p></article>
-      <article class="service-card"><div class="service-number">04</div><div class="service-icon">≈</div><h3>Nile Cruises</h3><p>Ultra-deluxe and premium Nile cruise bookings connecting the iconic landmarks of Upper Egypt.</p></article>
-      <article class="service-card"><div class="service-number">05</div><div class="service-icon">◎</div><h3>Group Logistics</h3><p>End-to-end coordination for educational, sports, MICE, and large special-interest groups.</p></article>
-      <article class="service-card"><div class="service-number">06</div><div class="service-icon">✧</div><h3>Tailor-Made Programs</h3><p>Flexible, custom Egypt itineraries shaped precisely around your client's requirements.</p></article>
+    <div class="grid-3">
+      <div class="service-card"><div class="icon">✦</div><h3>Accommodation</h3><p>Hand-picked 5-star hotels and boutique stays matched to your group profile.</p></div>
+      <div class="service-card"><div class="icon">⌁</div><h3>Transportation</h3><p>VIP airport transfers, private air-conditioned vehicles, and seamless intercity coordination.</p></div>
+      <div class="service-card"><div class="icon">◇</div><h3>Guided Experiences</h3><p>Cultural visits and historical tours led by our exclusive, highly-vetted Egyptologists.</p></div>
+      <div class="service-card"><div class="icon">≈</div><h3>Nile Cruises</h3><p>Ultra-deluxe and premium Nile cruise bookings connecting the iconic landmarks.</p></div>
+      <div class="service-card"><div class="icon">◎</div><h3>Group Logistics</h3><p>End-to-end coordination for educational, sports, MICE, and large groups.</p></div>
+      <div class="service-card"><div class="icon">✧</div><h3>Tailor-Made Programs</h3><p>Flexible, custom Egypt itineraries shaped precisely around your client's requirements.</p></div>
     </div>
   </div>
 </section>
 
 <!-- PROGRAMS -->
-<section class="programs-section section-padding" id="programs">
+<section class="section-padding bg-ivory" id="programs">
   <div class="container">
-    <div class="section-heading programs-heading">
-      <div>
-        <div class="eyebrow"><span></span> DESTINATION EXPERIENCES</div>
-        <h2>Explore Our <span>Egypt Programs.</span></h2>
-      </div>
-      <p>From the great monuments of ancient Egypt to the timeless landscapes of the Nile Valley and the Red Sea — we design destination programs for different markets and travel styles.</p>
+    <div class="section-heading">
+      <div class="eyebrow">DESTINATION EXPERIENCES</div>
+      <h2>Explore Our Egypt Programs.</h2>
     </div>
-
-    <div class="programs-grid">
-      <a href="/private-egypt-nile-cruise.html" class="program-card program-large">
+    <div class="grid-3">
+      <a href="#" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/twilight-giza-tour.webp" alt="Pyramids" loading="lazy">
-        <div class="program-card-content">
-          <span>01 / CULTURAL HERITAGE</span>
-          <h3>Classic Egypt</h3>
-          <p>Cairo, Giza, and the timeless landmarks of ancient Egyptian civilization.</p>
-          <span class="program-link-text">View Itinerary →</span>
-        </div>
+        <div class="program-content"><span>01 / CULTURAL</span><h3>Classic Egypt</h3></div>
       </a>
-      <a href="/egypt-programs.html" class="program-card">
+      <a href="#" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/Luxor%20Temple.webp" alt="Luxor Temple" loading="lazy">
-        <div class="program-card-content">
-          <span>02 / UPPER EGYPT</span>
-          <h3>Luxor &amp; Aswan</h3>
-          <p>Discover the monumental temples, tombs, and landscapes of the Nile Valley.</p>
-          <span class="program-link-text">View Itinerary →</span>
-        </div>
+        <div class="program-content"><span>02 / UPPER EGYPT</span><h3>Luxor & Aswan</h3></div>
       </a>
-      <a href="/private-egypt-nile-cruise.html" class="program-card">
+      <a href="#" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/Nile%20Aswan.webp" alt="Nile Aswan" loading="lazy">
-        <div class="program-card-content">
-          <span>03 / NILE EXPERIENCES</span>
-          <h3>Nile Cruises</h3>
-          <p>A luxurious journey through the historic landscapes of Upper Egypt.</p>
-          <span class="program-link-text">View Itinerary →</span>
-        </div>
-      </a>
-      <a href="/egypt-programs.html" class="program-card">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-sacred-wall-art-aswan-egypt-b203_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Wall Art" loading="lazy">
-        <div class="program-card-content">
-          <span>04 / HISTORICAL DETAILS</span>
-          <h3>Philae Heritage</h3>
-          <p>Explore the breathtaking sacred carvings and intricate details of ancient temples.</p>
-          <span class="program-link-text">View Itinerary →</span>
-        </div>
-      </a>
-      <a href="/egypt-programs.html" class="program-card">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Carvings" loading="lazy">
-        <div class="program-card-content">
-          <span>05 / DESERT EXPERIENCES</span>
-          <h3>Desert &amp; Sinai</h3>
-          <p>Natural landscapes, mountain settings, and distinctive local Bedouin experiences.</p>
-          <span class="program-link-text">View Itinerary →</span>
-        </div>
+        <div class="program-content"><span>03 / NILE EXPERIENCES</span><h3>Nile Cruises</h3></div>
       </a>
     </div>
   </div>
 </section>
 
 <!-- SPORTS -->
-<section class="sports-section art-sports-section" id="sports">
-  <div class="sports-overlay"></div>
-  <div class="container sports-content art-sports-content">
-    <div class="art-sports-panel">
-      <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
-      <div class="art-line"></div>
-      <h2>Where Sport <span>Meets Discovery.</span></h2>
+<section class="sports-section" id="sports">
+  <div class="container">
+    <div class="sports-box">
+      <div class="eyebrow">SPECIALIZED MANAGEMENT</div>
+      <h2>Where Sport <em>Meets Discovery.</em></h2>
       <p>Bringing international sports organizations, clubs, and teams to Egypt through precisely coordinated accommodation, transportation, and unforgettable cultural experiences.</p>
-      <a href="/contact-us.html?subject=Sports%20Tourism%20Partnership" class="btn btn-gold">DEVELOP YOUR SPORTS PROGRAM <span aria-hidden="true">↗</span></a>
+      <a href="#contact" class="btn btn-gold">DEVELOP YOUR SPORTS PROGRAM ↗</a>
     </div>
   </div>
 </section>
 
 <!-- PARTNERSHIP -->
-<section class="partnership-section section-padding" id="partnership">
-  <div class="container partnership-grid">
-    <div class="partnership-heading">
-      <div class="eyebrow dark-eyebrow"><span></span> B2B PARTNERSHIPS</div>
-      <h2>Your Egypt Partner. <span>On the Ground.</span></h2>
+<section class="section-padding bg-cream" id="partnership">
+  <div class="container grid-2">
+    <div>
+      <div class="eyebrow">B2B PARTNERSHIPS</div>
+      <h2>Your Egypt Partner. On the Ground.</h2>
     </div>
-    <div class="partnership-content">
+    <div>
       <p>We work with international tour operators, travel agencies, and educational institutions who seek a dependable, high-standard local destination partner in Egypt.</p>
-      <p>Whether you are developing a new Egypt product or arranging a specific group program — our approach begins with understanding your requirements and coordinating the perfect local arrangements.</p>
-      <a href="/contact-us.html?subject=Egypt%20DMC%20Partnership" class="btn btn-dark">Start a Business Conversation →</a>
+      <p>Whether you are developing a new Egypt product or arranging a specific group program — our approach begins with understanding your requirements.</p>
+      <a href="#contact" class="btn btn-primary">Start a Business Conversation →</a>
     </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="contact-section" id="contact">
-  <div class="container contact-inner">
-    <div class="eyebrow"><span></span> LET'S WORK TOGETHER</div>
-    <h2>Planning Egypt? <span>Let's Build It Together.</span></h2>
-    <p>Tell us about your market, group, or travel program. Our team will be delighted to discuss your requirements and explore a suitable partnership.</p>
-    <div class="contact-actions">
-      <a href="/contact-us.html" class="btn btn-gold">Contact TripToDeal →</a>
-      <a href="mailto:tamer@triptodeal.com" class="contact-email">tamer@triptodeal.com</a>
-    </div>
+<section class="cta-section" id="contact">
+  <div class="container">
+    <h2>Planning Egypt? <em>Let's Build It Together.</em></h2>
+    <p>Tell us about your market, group, or travel program. Our team will be delighted to discuss your requirements.</p>
+    <a href="mailto:tamer@triptodeal.com" class="btn btn-gold">Contact TripToDeal →</a>
   </div>
 </section>
 
@@ -280,46 +195,32 @@
 <!-- FOOTER -->
 <footer class="global-footer">
   <div class="container">
-    <div class="global-footer-main">
-      <div class="global-footer-brand">
-        <a href="/" class="footer-logo">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" alt="TripToDeal" loading="lazy">
-        </a>
-        <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
-        <div class="footer-socials">
-          <a href="https://www.facebook.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
-          <a href="https://www.instagram.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
-          <a href="https://www.linkedin.com/in/tamer-abdelaal-25b8191a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
-        </div>
+    <div class="footer-grid">
+      <div>
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/logo.png.webp" alt="TripToDeal" class="footer-logo">
+        <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators.</p>
       </div>
-      <div class="global-footer-column">
-        <h3>Discover</h3>
-        <a href="/">Home</a>
-        <a href="/about-us.html">About Us</a>
-        <a href="/egypt-programs.html">Egypt Programs</a>
-        <a href="/contact-us.html">Contact Us</a>
+      <div>
+        <h4>Discover</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#programs">Programs</a>
+        <a href="#contact">Contact</a>
       </div>
-      <div class="global-footer-column">
-        <h3>Our Expertise</h3>
-        <a href="/egypt-programs.html">Classic Egypt</a>
-        <a href="/egypt-programs.html">Nile Cruises</a>
-        <a href="/#sports">Sports Tourism</a>
-        <a href="/#partnership">B2B Partnerships</a>
+      <div>
+        <h4>Expertise</h4>
+        <a href="#programs">Classic Egypt</a>
+        <a href="#programs">Nile Cruises</a>
+        <a href="#sports">Sports Tourism</a>
       </div>
-      <div class="global-footer-column global-footer-contact">
-        <h3>Contact Our Team</h3>
+      <div>
+        <h4>Contact</h4>
         <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
-        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
-        <div class="footer-phone-group">
-          <span>Mobile &amp; WhatsApp</span>
-          <a href="tel:+201144454404">+20 114 445 4404</a>
-          <a href="tel:+201551577131">+20 155 157 7131</a>
-        </div>
+        <a href="tel:+201144454404">+20 114 445 4404</a>
       </div>
     </div>
-    <div class="global-footer-bottom">
+    <div class="footer-bottom">
       <p>© 2026 TripToDeal Travel Services. All Rights Reserved.</p>
-      <p>Inbound Travel &amp; Destination Management – Egypt</p>
     </div>
   </div>
 </footer>
