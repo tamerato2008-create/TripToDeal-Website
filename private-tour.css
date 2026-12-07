@@ -17,10 +17,22 @@
 
 * { box-sizing:border-box; margin:0; padding:0; }
 html { scroll-behavior:smooth; scroll-padding-top: 80px; }
-body { font-family:'DM Sans',Arial,sans-serif; color:var(--ink); background:var(--white); line-height:1.7; -webkit-font-smoothing: antialiased;}
+body { font-family:'DM Sans',Arial,sans-serif; color:var(--ink); background:var(--white); line-height:1.7; -webkit-font-smoothing: antialiased; }
 a { text-decoration:none; color:inherit; }
-img { display:block; max-width:100%; }
+
+/* ✅ FIX: height:auto يحمي من أي تشويه + يمنع CLS */
+img { display:block; max-width:100%; height:auto; }
+
 .container { width:min(1160px,calc(100% - 44px)); margin:auto; }
+
+/* ✅ NEW: Skip Link (Accessibility) */
+.skip-link {
+  position:absolute; left:-9999px; top:0; z-index:1000;
+  background:var(--navy); color:var(--gold-light);
+  padding:12px 20px; border-radius:0 0 8px 0;
+  font-weight:700;
+}
+.skip-link:focus { left:0; }
 
 /* TOP BAR & HEADER */
 .topbar { background:var(--navy); color:rgba(255,255,255,.8); font-size:11px; letter-spacing:1.3px; padding:10px 0; text-align:center; }
@@ -28,7 +40,26 @@ img { display:block; max-width:100%; }
 .topbar a { color: var(--gold-light); }
 header { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:100; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
 .nav { min-height:85px; display:flex; justify-content:space-between; align-items:center; gap:25px; }
-.logo img { width:150px; height:auto; max-height:60px; object-fit:contain; }
+
+/* ✅ FIX: ارتفاع ثابت + عرض تلقائي = مفيش تشويه + hover ناعم */
+.logo img {
+  width:auto;
+  height:52px;
+  max-width:150px;
+  object-fit:contain;
+  transition: transform .35s cubic-bezier(.22,1,.36,1), filter .35s ease;
+}
+.logo:hover img,
+.logo:focus-visible img {
+  transform: scale(1.04);
+  filter: drop-shadow(0 4px 12px rgba(198,164,106,.45));
+}
+.logo:focus-visible {
+  outline:2px solid var(--gold);
+  outline-offset:6px;
+  border-radius:4px;
+}
+
 .nav-links { display:flex; align-items:center; gap:27px; }
 .nav-links a { font-size:12px; font-weight:700; color:var(--navy); transition: color 0.3s; }
 .nav-links a:hover { color:var(--gold-dark); }
@@ -105,8 +136,20 @@ header { background:#fff; border-bottom:1px solid var(--line); position:sticky; 
 .inc-box li::before { content: "✓"; color: #28a745; font-weight: bold; font-size: 20px; line-height: 1.2; }
 .inc-box.excl li::before { content: "✕"; color: #dc3545; }
 
-/* CTA */
-.cta { padding:100px 0; text-align:center; color:white; background: linear-gradient(rgba(10,25,40,.92),rgba(10,25,40,.92)), url("https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/Nile%20Aswan.webp") center/cover; background-attachment: fixed; }
+/* CTA — ✅ INP FIX: scroll بدل fixed على الموبايل */
+.cta {
+  padding:100px 0;
+  text-align:center;
+  color:white;
+  background:
+    linear-gradient(rgba(10,25,40,.92), rgba(10,25,40,.92)),
+    url("../images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp") center/cover no-repeat;
+  background-attachment: scroll;
+}
+/* ✅ نحافظ على الـ parallax على الديسكتوب فقط (لو المستخدم مش طالب reduce motion) */
+@media (min-width: 981px) and (prefers-reduced-motion: no-preference) {
+  .cta { background-attachment: fixed; }
+}
 .cta h2 { font-family:'Playfair Display',Georgia,serif; font-size:clamp(34px,4vw,52px); font-weight:500; max-width:800px; margin:15px auto 20px; }
 .cta p { max-width:680px; color:rgba(255,255,255,.85); margin:0 auto 35px; font-size: 16px;}
 .button { display:inline-block; background:var(--gold); color:var(--navy); padding:18px 35px; font-size:12px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; border-radius: 4px; transition: all 0.3s; box-shadow: 0 10px 25px rgba(198,164,106,0.3); }
@@ -116,7 +159,7 @@ header { background:#fff; border-bottom:1px solid var(--line); position:sticky; 
 footer { background:#071521; color:rgba(255,255,255,.65); padding:50px 0 30px; }
 .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap: wrap; }
 .footer-brand { display:flex; align-items:center; gap:20px; }
-.footer-brand img { width:130px; object-fit:contain; background:white; padding:8px; border-radius: 4px; }
+.footer-brand img { width:130px; height:auto; object-fit:contain; background:white; padding:8px; border-radius: 4px; }
 .footer-brand p { font-size:13px; line-height: 1.6; }
 .footer-links { display:flex; flex-wrap:wrap; gap:25px; }
 .footer-links a { color:var(--gold-light); font-size:13px; font-weight: 600;}
@@ -135,7 +178,7 @@ footer { background:#071521; color:rgba(255,255,255,.65); padding:50px 0 30px; }
   .container { width:calc(100% - 30px); }
   .topbar-inner { justify-content:center; text-align:center; }
   .topbar-inner span:last-child { display:none; }
-  .logo img { width:130px; }
+  .logo img { height:44px; max-width:130px; }
   .hero h1 { font-size:40px; }
   .hero-description { font-size:16px; }
   .hero-tags span { font-size:10px; padding:8px 12px; }
@@ -146,4 +189,25 @@ footer { background:#071521; color:rgba(255,255,255,.65); padding:50px 0 30px; }
   .day-content h3 { font-size:20px; }
   .safety-grid { grid-template-columns: 1fr; }
   .footer-inner, .footer-brand { flex-direction:column; text-align:center; justify-content:center; }
+}
+
+/* ✅ ACCESSIBILITY: احترام prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ✅ PRINT: نظافة عند الطباعة (مهم لعروض السفر) */
+@media print {
+  .topbar, header, .cta, footer, .skip-link, .hero-tags, .logo { display:none !important; }
+  body { color:#000; background:#fff; }
+  .hero { min-height:auto; padding:20px 0; background:#fff; color:#000; }
+  .hero::after { display:none; }
+  .hero h1 { color:#000; text-shadow:none; font-size:32px; }
+  .day { page-break-inside: avoid; break-inside: avoid; }
+  a[href]::after { content:" (" attr(href) ")"; font-size:85%; color:#555; }
 }
