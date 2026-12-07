@@ -13,25 +13,14 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="TripToDeal">
 <meta property="og:title" content="Egypt DMC for International Tour Operators | TripToDeal">
 <meta property="og:description" content="Your trusted local destination partner in Egypt for inbound ground operations, tailor-made programs, Nile journeys, group travel and sports tourism.">
-<meta property="og:url" content="https://triptodeal.com/">
 <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
-<meta property="og:image:alt" content="International hockey team on a group tour in Egypt">
 
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Egypt DMC | TripToDeal">
-<meta name="twitter:description" content="Inbound travel and destination management services in Egypt for international partners.">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
-
-<!-- Preconnects (Crucial for Speed) -->
+<!-- Fonts & Preconnects -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://raw.githubusercontent.com">
-
-<!-- Fonts (Display=swap ensures text loads instantly) -->
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 
 <!-- Preload LCP Hero Image -->
@@ -42,50 +31,18 @@
 <link rel="stylesheet" href="/hero.css">
 
 <!-- Favicon -->
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/images/triptodeal-logo.png">
-
-<!-- Schema.org JSON-LD -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://triptodeal.com/#organization",
-      "name": "TripToDeal Travel Services",
-      "url": "https://triptodeal.com/",
-      "logo": { "@type": "ImageObject", "url": "https://triptodeal.com/images/triptodeal-logo.png" },
-      "email": ["info@triptodeal.com","tamer@triptodeal.com"],
-      "telephone": ["+201144454404","+201551577131","+2015551570796","+20237723274"],
-      "foundingDate": "2009",
-      "description": "Egypt-based Destination Management Company specializing in inbound ground operations, tailor-made Egypt programs, group travel, educational travel and sports tourism.",
-      "areaServed": { "@type": "Country", "name": "Egypt" },
-      "sameAs": [
-        "https://www.facebook.com/triptodeal/",
-        "https://www.instagram.com/triptodeal/",
-        "https://www.linkedin.com/in/tamer-abdelaal-25b8191a/"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://triptodeal.com/#website",
-      "url": "https://triptodeal.com/",
-      "name": "TripToDeal",
-      "publisher": { "@id": "https://triptodeal.com/#organization" }
-    }
-  ]
-}
-</script>
+<link rel="icon" href="/images/triptodeal-logo.png" sizes="any">
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/" aria-label="TripToDeal Home">
       <span class="brand-logo">
-        <img src="/images/triptodeal-logo.png" alt="TripToDeal Travel Services Logo" width="132" height="46" fetchpriority="high">
+        <!-- تم تصحيح مسار اللوجو وتكبير المقاس في CSS -->
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png" alt="TripToDeal Travel Services Logo" fetchpriority="high">
       </span>
     </a>
 
@@ -119,16 +76,9 @@
 
 <main>
 
-<!-- HERO -->
-<section class="hero-section hero-premium" id="home">
-  <div class="hero-photo">
-    <!-- صورة الهيرو: محملة مسبقاً للسرعة القصوى -->
-    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp" 
-         alt="South African hockey team group tour organized by TripToDeal in Egypt" 
-         width="1920" height="1080" fetchpriority="high" decoding="async">
-    <div class="hero-vignette"></div>
-  </div>
-
+<!-- HERO SECTION -->
+<section class="hero-simple" id="home">
+  <!-- النص على اليمين -->
   <div class="hero-content-area">
     <div class="hero-content-inner">
       <div class="hero-eyebrow">
@@ -153,9 +103,12 @@
       </div>
     </div>
   </div>
-  <div class="hero-bottom">
-    <span>CAIRO · LUXOR · ASWAN · RED SEA</span>
-    <span>SCROLL ↓</span>
+
+  <!-- الصورة على الشمال (المسار الصحيح) -->
+  <div class="hero-photo">
+    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp" 
+         alt="South African hockey team group tour organized by TripToDeal in Egypt" 
+         fetchpriority="high" decoding="async">
   </div>
 </section>
 
@@ -177,7 +130,7 @@
       <div class="intro-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp" 
              alt="Luxury Nile cruise ship sailing between Luxor and Aswan" 
-             width="800" height="500" loading="lazy" decoding="async">
+             loading="lazy" decoding="async">
         <div class="image-caption">
           <span>UPPER EGYPT</span>
           <strong>A destination of extraordinary depth.</strong>
@@ -243,7 +196,7 @@
   </div>
 </section>
 
-<!-- PROGRAMS (Fixed Image Paths and Alt Tags) -->
+<!-- PROGRAMS (تم تصحيح كافة مسارات الصور هنا) -->
 <section class="programs-section section-padding" id="programs">
   <div class="container">
     <div class="section-heading programs-heading">
@@ -259,7 +212,7 @@
       <a href="/private-egypt-nile-cruise.html" class="program-card program-large">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-pyramid-details.webp" 
              alt="The Great Pyramids of Giza, a must-see on a Classic Egypt tour" 
-             width="800" height="600" loading="lazy" decoding="async">
+             loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
           <span>01 / CULTURAL HERITAGE</span>
@@ -273,7 +226,7 @@
       <a href="/egypt-programs.html" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Camel%20Tour%20in%20Aswan%20and%20luxor.webp" 
              alt="Camel trekking experience in the desert near Luxor and Aswan" 
-             width="800" height="600" loading="lazy" decoding="async">
+             loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
           <span>02 / UPPER EGYPT</span>
@@ -287,7 +240,7 @@
       <a href="/private-egypt-nile-cruise.html" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp" 
              alt="Nile River cruise tour connecting Luxor and Aswan" 
-             width="800" height="600" loading="lazy" decoding="async">
+             loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
           <span>03 / NILE EXPERIENCES</span>
@@ -301,7 +254,7 @@
       <a href="/egypt-programs.html" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Camel%20Tour%20in%20Aswan.jpg" 
              alt="Camel tour in the desert landscapes of Aswan" 
-             width="800" height="600" loading="lazy" decoding="async">
+             loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
           <span>04 / DESERT EXPERIENCES</span>
@@ -311,11 +264,11 @@
         </div>
       </a>
 
-      <!-- Card 5 (Fixed the broken /images/camel-path-giza.webp path) -->
+      <!-- Card 5 -->
       <a href="/egypt-programs.html" class="program-card">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/camel-path-giza.webp" 
              alt="Camel path near Giza pyramids, Red Sea and coastal extensions" 
-             width="800" height="600" loading="lazy" decoding="async">
+             loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
           <span>05 / RED SEA &amp; COASTAL</span>
@@ -388,7 +341,7 @@
     <div class="global-footer-main">
       <div class="global-footer-brand">
         <a href="/" class="footer-logo">
-          <img src="/images/triptodeal-logo.png" alt="TripToDeal Travel Services" width="145" height="55" loading="lazy">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png" alt="TripToDeal Travel Services" loading="lazy">
         </a>
         <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
         <a href="/about-us.html" class="footer-more">Discover TripToDeal →</a>
