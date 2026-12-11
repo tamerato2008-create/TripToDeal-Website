@@ -159,7 +159,18 @@ header { background:#fff; border-bottom:1px solid var(--line); position:sticky; 
 footer { background:#071521; color:rgba(255,255,255,.65); padding:50px 0 30px; }
 .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap: wrap; }
 .footer-brand { display:flex; align-items:center; gap:20px; }
-.footer-brand img { width:130px; height:auto; object-fit:contain; background:white; padding:8px; border-radius: 4px; }
+
+/* ✅ FIX: توحيد مقاس لوجو الفوتر مع الهيدر (52px) */
+.footer-brand img {
+  height:52px;
+  width:auto;
+  max-width:150px;
+  object-fit:contain;
+  background:white;
+  padding:8px;
+  border-radius: 4px;
+}
+
 .footer-brand p { font-size:13px; line-height: 1.6; }
 .footer-links { display:flex; flex-wrap:wrap; gap:25px; }
 .footer-links a { color:var(--gold-light); font-size:13px; font-weight: 600;}
@@ -189,6 +200,8 @@ footer { background:#071521; color:rgba(255,255,255,.65); padding:50px 0 30px; }
   .day-content h3 { font-size:20px; }
   .safety-grid { grid-template-columns: 1fr; }
   .footer-inner, .footer-brand { flex-direction:column; text-align:center; justify-content:center; }
+  /* ✅ FIX: توحيد مقاس لوجو الفوتر في الموبايل مع الهيدر */
+  .footer-brand img { height:44px; max-width:130px; padding:6px; }
 }
 
 /* ✅ ACCESSIBILITY: احترام prefers-reduced-motion */
