@@ -1,18 +1,19 @@
 /* =========================================================
-   HERO CSS - SPLIT SCREEN (FIXED)
+   HERO CSS - SPLIT SCREEN (FIXED & RESPONSIVE)
    ========================================================= */
 
 .hero-simple {
     display: flex;
-    min-height: calc(100vh - 90px); /* تعديل الارتفاع حسب الهيدر الجديد */
+    min-height: calc(100vh - 124px);
     background-color: var(--ivory);
     overflow: hidden;
 }
 
-/* --- الجزء الخاص بالنص (يمين) --- */
+/* --- الجزء الخاص بالنص --- */
 .hero-content-area {
-    flex: 1;
+    flex: 1 1 50%;
     width: 50%;
+    min-width: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -25,23 +26,24 @@
     width: 100%;
 }
 
-/* --- الجزء الخاص بالصورة (شمال) --- */
+/* --- الجزء الخاص بالصورة --- */
 .hero-photo {
     position: relative;
-    flex: 1;
+    flex: 1 1 50%;
     width: 50%;
-    height: auto;
-    min-height: 100%;
-    background-color: var(--navy); /* لون خلفية احتياطي */
+    min-width: 0;
+    min-height: 520px;
+    background-color: var(--navy);
+    overflow: hidden;
 }
 
 .hero-photo img {
     position: absolute;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* الصورة هتملأ النص بالكامل */
+    object-fit: cover;
+    object-position: center;
 }
 
 /* --- تنسيق النصوص --- */
@@ -49,7 +51,7 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
     color: var(--gold);
     font-size: 11px;
     font-weight: 800;
@@ -62,13 +64,14 @@
     width: 40px;
     height: 1px;
     background-color: var(--gold);
+    flex-shrink: 0;
 }
 
 .hero-content-area h1 {
-    font-size: clamp(44px, 5vw, 68px);
+    font-size: clamp(42px, 4.8vw, 66px);
     color: var(--navy);
-    margin-bottom: 20px;
-    line-height: 1.1;
+    margin-bottom: 18px;
+    line-height: 1.08;
 }
 
 .hero-content-area h1 em {
@@ -78,18 +81,18 @@
 }
 
 .hero-content-area h2 {
-    font-size: clamp(18px, 2vw, 22px);
+    font-size: clamp(18px, 1.9vw, 22px);
     font-family: var(--body-font);
     color: var(--navy-mid);
     font-weight: 600;
-    margin-bottom: 24px;
-    line-height: 1.4;
+    margin-bottom: 22px;
+    line-height: 1.45;
 }
 
 .hero-content-area p {
     font-size: 15px;
     color: var(--text);
-    margin-bottom: 35px;
+    margin-bottom: 34px;
     line-height: 1.8;
 }
 
@@ -98,7 +101,7 @@
     display: flex;
     align-items: center;
     gap: 15px;
-    margin-bottom: 45px;
+    margin-bottom: 42px;
     flex-wrap: wrap;
 }
 
@@ -117,6 +120,7 @@
     letter-spacing: 1px;
     transition: var(--transition);
     text-decoration: none;
+    cursor: pointer;
 }
 
 .hero-btn-primary {
@@ -124,9 +128,11 @@
     color: var(--white);
 }
 
-.hero-btn-primary:hover {
+.hero-btn-primary:hover,
+.hero-btn-primary:focus-visible {
     background-color: var(--gold);
     border-color: var(--gold);
+    transform: translateY(-2px);
 }
 
 .hero-btn-outline {
@@ -135,7 +141,8 @@
     border-color: var(--border);
 }
 
-.hero-btn-outline:hover {
+.hero-btn-outline:hover,
+.hero-btn-outline:focus-visible {
     border-color: var(--navy);
     background-color: var(--white);
 }
@@ -170,21 +177,46 @@
         flex-direction: column-reverse;
         min-height: auto;
     }
-    .hero-photo, .hero-content-area {
+
+    .hero-photo,
+    .hero-content-area {
+        flex: none;
         width: 100%;
     }
+
     .hero-photo {
-        height: 50vh; /* الصورة فوق في الموبايل */
+        height: 46vh;
+        min-height: 320px;
     }
+
     .hero-content-area {
-        padding: 60px 24px;
+        padding: 52px 24px;
     }
 }
 
 @media (max-width: 760px) {
-    .hero-content-area h1 { font-size: 38px; }
-    .hero-buttons { flex-direction: column; width: 100%; gap: 12px; }
-    .hero-btn { width: 100%; }
-    .hero-trust-line { justify-content: center; text-align: center; gap: 10px; flex-direction: column; }
-    .trust-separator { display: none; }
+    .hero-content-area h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .hero-btn {
+        width: 100%;
+    }
+
+    .hero-trust-line {
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .trust-separator {
+        display: none;
+    }
 }
