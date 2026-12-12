@@ -1,0 +1,901 @@
+
+/* =========================================================
+   TRIPTODEAL | TOUR PAGE DESIGN SYSTEM
+   Cairo & Alexandria Tour Package – 7 Days
+   File: tour.css
+   ========================================================= */
+
+/* 01. DESIGN TOKENS
+--------------------------------------------------------- */
+
+:root {
+    --tour-navy: #102c46;
+    --tour-navy-deep: #0a2035;
+    --tour-teal: #087f83;
+    --tour-teal-light: #e8f4f3;
+    --tour-gold: #c5a46d;
+
+    --tour-text: #263746;
+    --tour-muted: #6d7b87;
+    --tour-light: #f5f7f8;
+    --tour-white: #ffffff;
+    --tour-border: #e5e9ec;
+
+    --tour-radius-sm: 8px;
+    --tour-radius-md: 14px;
+    --tour-radius-lg: 22px;
+
+    --tour-shadow:
+        0 12px 35px rgba(16, 44, 70, 0.08);
+
+    --tour-container: 1180px;
+}
+
+/* 02. GLOBAL TOUR PAGE
+--------------------------------------------------------- */
+
+.tour-page {
+    width: 100%;
+    overflow: hidden;
+    color: var(--tour-text);
+    background: var(--tour-white);
+    font-family: inherit;
+    line-height: 1.75;
+}
+
+.tour-page *,
+.tour-page *::before,
+.tour-page *::after {
+    box-sizing: border-box;
+}
+
+.tour-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.tour-page a {
+    color: var(--tour-teal);
+    text-decoration: none;
+    transition: color .25s ease;
+}
+
+.tour-page a:hover {
+    color: var(--tour-navy);
+}
+
+.tour-container {
+    width: min(var(--tour-container), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.tour-section {
+    padding: 76px 0;
+}
+
+.tour-section--light {
+    background: var(--tour-light);
+}
+
+.tour-section--white {
+    background: var(--tour-white);
+}
+
+/* 03. TYPOGRAPHY
+--------------------------------------------------------- */
+
+.tour-page h1,
+.tour-page h2,
+.tour-page h3,
+.tour-page h4 {
+    color: var(--tour-navy);
+    font-weight: 700;
+    line-height: 1.25;
+    margin-top: 0;
+}
+
+.tour-page h1 {
+    font-size: clamp(2.2rem, 5vw, 4.1rem);
+    letter-spacing: -1.5px;
+}
+
+.tour-page h2 {
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    letter-spacing: -.6px;
+}
+
+.tour-page h3 {
+    font-size: 1.3rem;
+}
+
+.tour-page p {
+    margin-top: 0;
+    color: var(--tour-muted);
+}
+
+.tour-eyebrow {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--tour-teal);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.tour-section-heading {
+    max-width: 760px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.tour-section-heading p {
+    max-width: 650px;
+    margin: 15px auto 0;
+    font-size: 1.02rem;
+}
+
+/* 04. BREADCRUMB
+--------------------------------------------------------- */
+
+.tour-breadcrumb {
+    padding: 16px 0;
+    background: #f8fafb;
+    border-bottom: 1px solid var(--tour-border);
+}
+
+.tour-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: .85rem;
+}
+
+.tour-breadcrumb li {
+    color: var(--tour-muted);
+}
+
+.tour-breadcrumb li:not(:last-child)::after {
+    content: "/";
+    margin-left: 8px;
+    color: #aab4bc;
+}
+
+.tour-breadcrumb li:last-child {
+    color: var(--tour-navy);
+    font-weight: 600;
+}
+
+/* 05. HERO SECTION
+--------------------------------------------------------- */
+
+.tour-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 510px;
+    padding: 90px 0;
+    color: var(--tour-white);
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 29, 48, .94) 0%,
+            rgba(7, 29, 48, .78) 48%,
+            rgba(7, 29, 48, .30) 100%
+        ),
+        url("/images/Giza-Cairo/pyramids.webp")
+        center 45% / cover no-repeat;
+}
+
+.tour-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+}
+
+.tour-hero .tour-eyebrow {
+    color: #e2c58e;
+}
+
+.tour-hero h1 {
+    max-width: 760px;
+    margin-bottom: 22px;
+    color: var(--tour-white);
+}
+
+.tour-hero-description {
+    max-width: 660px;
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, .88) !important;
+    font-size: 1.12rem;
+    line-height: 1.8;
+}
+
+.tour-hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.tour-hero-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 50px;
+    color: var(--tour-white);
+    background: rgba(255, 255, 255, .10);
+    font-size: .9rem;
+    backdrop-filter: blur(5px);
+}
+
+/* 06. BUTTONS
+--------------------------------------------------------- */
+
+.tour-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 13px 25px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    font-size: .94rem;
+    font-weight: 700;
+    text-align: center;
+    transition: all .25s ease;
+}
+
+.tour-btn-primary {
+    color: var(--tour-white) !important;
+    background: var(--tour-teal);
+}
+
+.tour-btn-primary:hover {
+    color: var(--tour-white) !important;
+    background: var(--tour-navy);
+    transform: translateY(-2px);
+}
+
+.tour-btn-outline {
+    color: var(--tour-white) !important;
+    border-color: rgba(255, 255, 255, .65);
+    background: transparent;
+}
+
+.tour-btn-outline:hover {
+    color: var(--tour-navy) !important;
+    background: var(--tour-white);
+}
+
+/* 07. OVERVIEW
+--------------------------------------------------------- */
+
+.tour-overview {
+    position: relative;
+    z-index: 3;
+    margin-top: -35px;
+}
+
+.tour-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: hidden;
+    border: 1px solid var(--tour-border);
+    border-radius: var(--tour-radius-md);
+    background: var(--tour-white);
+    box-shadow: var(--tour-shadow);
+}
+
+.tour-overview-item {
+    padding: 25px 22px;
+    border-right: 1px solid var(--tour-border);
+}
+
+.tour-overview-item:last-child {
+    border-right: 0;
+}
+
+.tour-overview-item strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--tour-navy);
+    font-size: 1.05rem;
+}
+
+.tour-overview-item span {
+    color: var(--tour-muted);
+    font-size: .88rem;
+}
+
+/* 08. INTRODUCTION
+--------------------------------------------------------- */
+
+.tour-intro {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.tour-intro-content p {
+    font-size: 1.02rem;
+    line-height: 1.9;
+}
+
+.tour-intro-image {
+    overflow: hidden;
+    border-radius: var(--tour-radius-lg);
+    box-shadow: var(--tour-shadow);
+}
+
+.tour-intro-image img {
+    width: 100%;
+    min-height: 350px;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.tour-intro-image:hover img {
+    transform: scale(1.04);
+}
+
+/* 09. HIGHLIGHTS
+--------------------------------------------------------- */
+
+.tour-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.tour-highlight-card {
+    padding: 30px;
+    border: 1px solid var(--tour-border);
+    border-radius: var(--tour-radius-md);
+    background: var(--tour-white);
+    transition: all .3s ease;
+}
+
+.tour-highlight-card:hover {
+    border-color: var(--tour-teal);
+    box-shadow: var(--tour-shadow);
+    transform: translateY(-5px);
+}
+
+.tour-highlight-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    color: var(--tour-teal);
+    background: var(--tour-teal-light);
+    font-size: 1.3rem;
+}
+
+.tour-highlight-card h3 {
+    margin-bottom: 10px;
+}
+
+.tour-highlight-card p {
+    margin-bottom: 0;
+    font-size: .94rem;
+}
+
+/* 10. ITINERARY
+--------------------------------------------------------- */
+
+.tour-itinerary {
+    position: relative;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.tour-day {
+    position: relative;
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 28px;
+    padding-bottom: 38px;
+}
+
+.tour-day:not(:last-child)::before {
+    position: absolute;
+    top: 65px;
+    bottom: 0;
+    left: 51px;
+    width: 1px;
+    background: #d8e3e6;
+    content: "";
+}
+
+.tour-day-number {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 68px;
+    height: 68px;
+    border: 5px solid var(--tour-teal-light);
+    border-radius: 50%;
+    color: var(--tour-white);
+    background: var(--tour-teal);
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.tour-day-content {
+    padding: 27px 30px;
+    border: 1px solid var(--tour-border);
+    border-radius: var(--tour-radius-md);
+    background: var(--tour-white);
+    box-shadow: 0 5px 20px rgba(16, 44, 70, .035);
+}
+
+.tour-day-content h3 {
+    margin-bottom: 12px;
+}
+
+.tour-day-content p {
+    margin-bottom: 14px;
+}
+
+.tour-day-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.tour-day-details span {
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: var(--tour-teal);
+    background: var(--tour-teal-light);
+    font-size: .82rem;
+    font-weight: 600;
+}
+
+.tour-day-image {
+    overflow: hidden;
+    margin-top: 20px;
+    border-radius: var(--tour-radius-sm);
+}
+
+.tour-day-image img {
+    width: 100%;
+    max-height: 310px;
+    object-fit: cover;
+}
+
+/* 11. DESTINATION IMAGE GRID
+--------------------------------------------------------- */
+
+.tour-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tour-gallery-item {
+    position: relative;
+    overflow: hidden;
+    min-height: 280px;
+    border-radius: var(--tour-radius-md);
+    background: var(--tour-navy);
+}
+
+.tour-gallery-item img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.tour-gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+.tour-gallery-caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 35px 22px 20px;
+    color: var(--tour-white);
+    background: linear-gradient(transparent, rgba(5, 25, 42, .88));
+}
+
+.tour-gallery-caption h3 {
+    margin: 0;
+    color: var(--tour-white);
+}
+
+/* 12. INCLUSIONS & EXCLUSIONS
+--------------------------------------------------------- */
+
+.tour-inclusions-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.tour-inclusion-card {
+    padding: 32px;
+    border: 1px solid var(--tour-border);
+    border-radius: var(--tour-radius-md);
+    background: var(--tour-white);
+}
+
+.tour-inclusion-card h3 {
+    margin-bottom: 22px;
+}
+
+.tour-inclusion-card ul {
+    display: grid;
+    gap: 13px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tour-inclusion-card li {
+    position: relative;
+    padding-left: 28px;
+    color: var(--tour-muted);
+    font-size: .94rem;
+}
+
+.tour-inclusion-card--included li::before {
+    position: absolute;
+    left: 0;
+    color: var(--tour-teal);
+    content: "✓";
+    font-weight: 800;
+}
+
+.tour-inclusion-card--excluded li::before {
+    position: absolute;
+    left: 0;
+    color: #b36b57;
+    content: "×";
+    font-weight: 800;
+}
+
+/* 13. FAQ
+--------------------------------------------------------- */
+
+.tour-faq {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.tour-faq details {
+    margin-bottom: 13px;
+    border: 1px solid var(--tour-border);
+    border-radius: var(--tour-radius-sm);
+    background: var(--tour-white);
+}
+
+.tour-faq summary {
+    position: relative;
+    padding: 20px 55px 20px 22px;
+    color: var(--tour-navy);
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.tour-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.tour-faq summary::after {
+    position: absolute;
+    top: 50%;
+    right: 22px;
+    color: var(--tour-teal);
+    content: "+";
+    font-size: 1.5rem;
+    transform: translateY(-50%);
+}
+
+.tour-faq details[open] summary::after {
+    content: "−";
+}
+
+.tour-faq-answer {
+    padding: 0 22px 20px;
+}
+
+.tour-faq-answer p {
+    margin-bottom: 0;
+}
+
+/* 14. B2B CTA
+--------------------------------------------------------- */
+
+.tour-cta {
+    padding: 75px 0;
+    color: var(--tour-white);
+    background:
+        linear-gradient(
+            110deg,
+            var(--tour-navy-deep),
+            var(--tour-teal)
+        );
+}
+
+.tour-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.tour-cta h2 {
+    max-width: 650px;
+    margin-bottom: 12px;
+    color: var(--tour-white);
+}
+
+.tour-cta p {
+    max-width: 650px;
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, .82);
+}
+
+.tour-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* 15. CONTACT INFORMATION
+--------------------------------------------------------- */
+
+.tour-contact {
+    padding: 40px 0;
+    border-top: 1px solid var(--tour-border);
+    background: #f8fafb;
+}
+
+.tour-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tour-contact-item strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--tour-navy);
+}
+
+.tour-contact-item a,
+.tour-contact-item span {
+    color: var(--tour-muted);
+    font-size: .92rem;
+}
+
+/* 16. RESPONSIVE: TABLET
+--------------------------------------------------------- */
+
+@media (max-width: 900px) {
+
+    .tour-hero {
+        min-height: 450px;
+        padding: 75px 0;
+    }
+
+    .tour-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tour-overview-item:nth-child(2) {
+        border-right: 0;
+    }
+
+    .tour-overview-item:nth-child(-n+2) {
+        border-bottom: 1px solid var(--tour-border);
+    }
+
+    .tour-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .tour-highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tour-cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* 17. RESPONSIVE: MOBILE
+--------------------------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .tour-container {
+        width: min(100% - 32px, var(--tour-container));
+    }
+
+    .tour-section {
+        padding: 52px 0;
+    }
+
+    .tour-hero {
+        min-height: 480px;
+        padding: 65px 0;
+        background-position: 58% center;
+    }
+
+    .tour-hero h1 {
+        font-size: 2.35rem;
+        letter-spacing: -.8px;
+    }
+
+    .tour-hero-description {
+        font-size: 1rem;
+    }
+
+    .tour-hero-meta {
+        gap: 8px;
+    }
+
+    .tour-hero-meta span {
+        padding: 7px 11px;
+        font-size: .8rem;
+    }
+
+    .tour-overview {
+        margin-top: -20px;
+    }
+
+    .tour-overview-item {
+        padding: 18px 14px;
+    }
+
+    .tour-overview-item strong {
+        font-size: .94rem;
+    }
+
+    .tour-overview-item span {
+        font-size: .78rem;
+    }
+
+    .tour-highlights-grid,
+    .tour-gallery-grid,
+    .tour-inclusions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tour-highlight-card {
+        padding: 24px;
+    }
+
+    .tour-day {
+        grid-template-columns: 55px 1fr;
+        gap: 12px;
+        padding-bottom: 25px;
+    }
+
+    .tour-day:not(:last-child)::before {
+        top: 52px;
+        left: 25px;
+    }
+
+    .tour-day-number {
+        width: 48px;
+        height: 48px;
+        border-width: 3px;
+        font-size: .9rem;
+    }
+
+    .tour-day-content {
+        padding: 20px 17px;
+    }
+
+    .tour-day-content h3 {
+        font-size: 1.08rem;
+    }
+
+    .tour-gallery-item,
+    .tour-gallery-item img {
+        min-height: 230px;
+    }
+
+    .tour-inclusion-card {
+        padding: 25px 20px;
+    }
+
+    .tour-cta {
+        padding: 55px 0;
+    }
+
+    .tour-cta-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .tour-cta-actions .tour-btn {
+        width: 100%;
+    }
+
+    .tour-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .tour-breadcrumb ol {
+        font-size: .76rem;
+    }
+}
+
+/* 18. ACCESSIBILITY & MOTION
+--------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tour-page *,
+    .tour-page *::before,
+    .tour-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+.tour-page a:focus-visible,
+.tour-page summary:focus-visible,
+.tour-page button:focus-visible {
+    outline: 3px solid var(--tour-gold);
+    outline-offset: 4px;
+}
+
+/* 19. PRINT
+--------------------------------------------------------- */
+
+@media print {
+
+    .tour-hero {
+        min-height: auto;
+        color: #000;
+        background: none;
+    }
+
+    .tour-hero h1,
+    .tour-hero-description {
+        color: #000 !important;
+    }
+
+    .tour-btn,
+    .tour-cta-actions {
+        display: none;
+    }
+
+    .tour-day-content,
+    .tour-highlight-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+}
