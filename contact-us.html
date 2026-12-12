@@ -62,7 +62,7 @@
 
     .contact-info h2 {
         color: var(--white);
-        margin-bottom: 30px;
+        margin-bottom: 28px;
         font-size: 28px;
         font-family: var(--heading-font);
         border-bottom: 1px solid rgba(255, 255, 255, 0.12);
@@ -70,69 +70,167 @@
     }
 
     .info-item {
-        display: flex;
-        gap: 15px;
-        margin-bottom: 25px;
-        align-items: flex-start;
+        margin-bottom: 24px;
     }
 
     .info-item:last-child {
         margin-bottom: 0;
     }
 
-    .info-item strong {
+    .info-item > strong {
         display: block;
         color: var(--gold-light);
         font-size: 11px;
         text-transform: uppercase;
         letter-spacing: 1.5px;
-        margin-bottom: 6px;
+        margin-bottom: 8px;
     }
 
-    .info-item a,
-    .info-item span {
+    .info-item a.contact-text-link,
+    .info-item span.contact-text-value {
         color: var(--white);
         font-size: 15px;
         text-decoration: none;
         transition: color var(--transition);
         display: block;
-        line-height: 1.65;
+        line-height: 1.7;
     }
 
-    .info-item a:hover,
-    .info-item a:focus-visible {
+    .info-item a.contact-text-link:hover,
+    .info-item a.contact-text-link:focus-visible {
         color: var(--gold-light);
     }
 
-    .whatsapp-link {
-        color: #25D366 !important;
-        font-weight: 700;
-        margin-top: 4px;
+    /* Featured WhatsApp Card */
+    .whatsapp-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 16px 18px;
+        margin-bottom: 12px;
+        background: rgba(37, 211, 102, 0.12);
+        border: 1px solid rgba(37, 211, 102, 0.45);
+        border-radius: 6px;
+        transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
     }
 
-    .channel-links {
+    .whatsapp-card:hover,
+    .whatsapp-card:focus-visible {
+        background: rgba(37, 211, 102, 0.2);
+        border-color: #25D366;
+        transform: translateY(-2px);
+    }
+
+    .whatsapp-card-left {
         display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .whatsapp-icon-badge {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background-color: #25D366;
+        color: #0b2416;
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+    }
+
+    .whatsapp-card-title {
+        display: block;
+        color: #6ef29f;
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+    }
+
+    .whatsapp-card-number {
+        display: block;
+        color: var(--white);
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: 0.4px;
+    }
+
+    .whatsapp-card-cta {
+        color: #6ef29f;
+        font-size: 12px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        white-space: nowrap;
+    }
+
+    /* Large Attractive Social & Channel Cards */
+    .social-cards-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
         margin-top: 8px;
     }
 
-    .channel-pill {
-        display: inline-flex !important;
+    .social-card {
+        display: flex;
         align-items: center;
-        padding: 6px 12px;
-        border: 1px solid rgba(208, 185, 143, 0.45);
-        border-radius: 3px;
-        font-size: 12px !important;
-        font-weight: 700;
-        color: var(--gold-light) !important;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 15px 18px;
+        background-color: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(208, 185, 143, 0.35);
+        border-radius: 6px;
+        transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
     }
 
-    .channel-pill:hover,
-    .channel-pill:focus-visible {
+    .social-card:hover,
+    .social-card:focus-visible {
+        background-color: rgba(173, 145, 97, 0.16);
+        border-color: var(--gold-light);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    }
+
+    .social-card-main {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .social-icon-box {
+        width: 44px;
+        height: 44px;
+        border-radius: 5px;
         background-color: var(--gold);
-        border-color: var(--gold);
-        color: var(--navy) !important;
+        color: var(--navy-dark);
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+    }
+
+    .social-card-label {
+        display: block;
+        color: var(--gold-light);
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+    }
+
+    .social-card-url {
+        display: block;
+        color: var(--white);
+        font-size: 15px;
+        font-weight: 700;
+    }
+
+    .social-card-arrow {
+        color: var(--gold-light);
+        font-size: 16px;
+        font-weight: 800;
+        flex-shrink: 0;
     }
 
     /* Right Form */
@@ -237,6 +335,19 @@
             padding: 28px 22px;
         }
     }
+
+    @media (max-width: 520px) {
+        .whatsapp-card,
+        .social-card {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .whatsapp-card-cta,
+        .social-card-arrow {
+            align-self: flex-end;
+        }
+    }
 </style>
 </head>
 
@@ -268,56 +379,101 @@
     <section class="contact-wrapper">
         <div class="container contact-layout">
 
-            <!-- العمود الشمال: كل أرقام التليفونات والإيميلات والروابط -->
+            <!-- العمود الشمال: التواصل المباشر، واتساب، وروابط السوشيال -->
             <div class="contact-info">
                 <h2>Direct Contact</h2>
 
+                <!-- واتساب بالرقم والعلامة -->
+                <div class="info-item">
+                    <strong>WhatsApp Business</strong>
+                    <a href="https://wa.me/201144454404" target="_blank" rel="noopener noreferrer" class="whatsapp-card" aria-label="Chat on WhatsApp +20 114 445 4404">
+                        <span class="whatsapp-card-left">
+                            <span class="whatsapp-icon-badge" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.86 11.86 0 0 0 5.77 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.24-8.43zm-8.45 18.33h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                                </svg>
+                            </span>
+                            <span>
+                                <span class="whatsapp-card-title">WhatsApp Direct</span>
+                                <span class="whatsapp-card-number">+20 114 445 4404</span>
+                            </span>
+                        </span>
+                        <span class="whatsapp-card-cta">Chat Now ↗</span>
+                    </a>
+                </div>
+
                 <!-- الإيميلات -->
                 <div class="info-item">
-                    <div>
-                        <strong>Email Us</strong>
-                        <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
-                        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
-                    </div>
+                    <strong>Email Us</strong>
+                    <a href="mailto:info@triptodeal.com" class="contact-text-link">info@triptodeal.com</a>
+                    <a href="mailto:tamer@triptodeal.com" class="contact-text-link">tamer@triptodeal.com</a>
                 </div>
 
-                <!-- الموبايل والواتساب -->
+                <!-- أرقام إضافية والتليفون الأرضي -->
                 <div class="info-item">
-                    <div>
-                        <strong>Mobile & WhatsApp</strong>
-                        <a href="tel:+201144454404">+20 114 445 4404</a>
-                        <a href="https://wa.me/201144454404" target="_blank" rel="noopener noreferrer" class="whatsapp-link">Chat on WhatsApp ↗</a>
-                        <a href="tel:+201551577131" style="margin-top: 5px;">+20 155 157 7131</a>
-                        <a href="tel:+2015551570796">+20 155 157 0796</a>
-                    </div>
-                </div>
-
-                <!-- التليفون الأرضي -->
-                <div class="info-item">
-                    <div>
-                        <strong>Office Landline</strong>
-                        <a href="tel:+20237723274">+20 2 3772 3274</a>
-                    </div>
+                    <strong>Additional Phones & Landline</strong>
+                    <a href="tel:+201551577131" class="contact-text-link">+20 155 157 7131</a>
+                    <a href="tel:+2015551570796" class="contact-text-link">+20 155 157 0796</a>
+                    <a href="tel:+20237723274" class="contact-text-link">Landline: +20 2 3772 3274</a>
                 </div>
 
                 <!-- الموقع -->
                 <div class="info-item">
-                    <div>
-                        <strong>Location</strong>
-                        <span>Cairo, Egypt</span>
-                    </div>
+                    <strong>Location</strong>
+                    <span class="contact-text-value">Cairo, Egypt</span>
                 </div>
 
-                <!-- الروابط والقنوات المؤكدة -->
+                <!-- لينكات السوشيال والموقع بشكل كبير وجذاب -->
                 <div class="info-item">
-                    <div>
-                        <strong>Official Channels</strong>
-                        <div class="channel-links">
-                            <a href="https://triptodeal.com" target="_blank" rel="noopener noreferrer" class="channel-pill">triptodeal.com ↗</a>
-                            <a href="https://www.facebook.com/triptodeal" target="_blank" rel="noopener noreferrer" class="channel-pill">Facebook ↗</a>
-                            <!-- ضع رابط LinkedIn الخاص بتامر عبدالعال مكان # عند جاهزيته -->
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="channel-pill">LinkedIn – Tamer Abdelaal ↗</a>
-                        </div>
+                    <strong>Official Website & Social Links</strong>
+                    <div class="social-cards-grid">
+                        <a href="https://triptodeal.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                            <span class="social-card-main">
+                                <span class="social-icon-box" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                    </svg>
+                                </span>
+                                <span>
+                                    <span class="social-card-label">Official Website</span>
+                                    <span class="social-card-url">triptodeal.com</span>
+                                </span>
+                            </span>
+                            <span class="social-card-arrow">↗</span>
+                        </a>
+
+                        <a href="https://www.facebook.com/triptodeal" target="_blank" rel="noopener noreferrer" class="social-card">
+                            <span class="social-card-main">
+                                <span class="social-icon-box" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.8V22h3.2z"/>
+                                    </svg>
+                                </span>
+                                <span>
+                                    <span class="social-card-label">Facebook – TripToDeal</span>
+                                    <span class="social-card-url">facebook.com/triptodeal</span>
+                                </span>
+                            </span>
+                            <span class="social-card-arrow">↗</span>
+                        </a>
+
+                        <!-- ضع رابط LinkedIn الخاص بتامر عبدالعال مكان # عند جاهزيته -->
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-card">
+                            <span class="social-card-main">
+                                <span class="social-icon-box" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92zM20.44 13.02c0-2.74-1.46-4.01-3.41-4.01-1.57 0-2.27.86-2.66 1.47V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.27-.66.87-1.35 1.89-1.35 1.33 0 1.86 1.02 1.86 2.51V19.5h3.38v-6.48h-.18z"/>
+                                    </svg>
+                                </span>
+                                <span>
+                                    <span class="social-card-label">LinkedIn – Tamer Abdelaal</span>
+                                    <span class="social-card-url">LinkedIn Profile</span>
+                                </span>
+                            </span>
+                            <span class="social-card-arrow">↗</span>
+                        </a>
                     </div>
                 </div>
             </div>
