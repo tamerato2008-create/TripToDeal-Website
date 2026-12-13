@@ -180,7 +180,7 @@
       --st-radius-sm: 8px;
       --st-shadow: 0 10px 30px rgba(16, 42, 58, 0.07);
       --st-shadow-hover: 0 18px 42px rgba(16, 42, 58, 0.14);
-      --st-transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      --st-transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     *, *::before, *::after {
@@ -211,12 +211,14 @@
       padding: 0 24px;
     }
 
-    /* Header */
+    /* =========================================
+       HEADER & SUBMENU NAVIGATION
+    ========================================= */
     .site-header {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.97);
+      z-index: 200;
+      background: rgba(255, 255, 255, 0.98);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--st-border);
     }
@@ -249,20 +251,97 @@
     .desktop-nav {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
     }
 
-    .desktop-nav a {
+    .desktop-nav > a,
+    .nav-dropdown-trigger {
       text-decoration: none;
       font-size: 0.9rem;
       font-weight: 600;
       color: var(--st-navy);
       transition: var(--st-transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 0;
     }
 
-    .desktop-nav a:hover,
-    .desktop-nav a[aria-current="page"] {
+    .desktop-nav > a:hover,
+    .desktop-nav > a[aria-current="page"],
+    .nav-dropdown:hover .nav-dropdown-trigger,
+    .nav-dropdown-trigger.is-active {
       color: var(--st-gold);
+    }
+
+    .nav-dropdown {
+      position: relative;
+    }
+
+    .nav-caret {
+      font-size: 0.72rem;
+      transition: transform 0.25s ease;
+    }
+
+    .nav-dropdown:hover .nav-caret,
+    .nav-dropdown:focus-within .nav-caret {
+      transform: rotate(180deg);
+    }
+
+    .nav-submenu {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 265px;
+      background: var(--st-white);
+      border: 1px solid var(--st-border);
+      border-top: 3px solid var(--st-gold);
+      border-radius: var(--st-radius-sm);
+      box-shadow: var(--st-shadow-hover);
+      padding: 8px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: var(--st-transition);
+      z-index: 250;
+    }
+
+    .nav-dropdown:hover .nav-submenu,
+    .nav-dropdown:focus-within .nav-submenu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .nav-submenu a {
+      display: flex;
+      flex-direction: column;
+      padding: 10px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: var(--st-transition);
+    }
+
+    .nav-submenu a:hover,
+    .nav-submenu a[aria-current="page"] {
+      background: var(--st-bg-light);
+    }
+
+    .submenu-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--st-navy);
+    }
+
+    .nav-submenu a:hover .submenu-title,
+    .nav-submenu a[aria-current="page"] .submenu-title {
+      color: var(--st-gold);
+    }
+
+    .submenu-desc {
+      font-size: 0.76rem;
+      color: var(--st-muted);
+      margin-top: 2px;
     }
 
     .header-cta {
@@ -285,12 +364,13 @@
       color: var(--st-navy-dark);
     }
 
+    /* Mobile Menu with Submenu */
     .mobile-menu {
       display: none;
       position: relative;
     }
 
-    .mobile-menu summary {
+    .mobile-menu > summary {
       list-style: none;
       cursor: pointer;
       padding: 8px;
@@ -299,7 +379,11 @@
       gap: 5px;
     }
 
-    .mobile-menu summary span {
+    .mobile-menu > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .mobile-menu > summary span {
       width: 24px;
       height: 2.5px;
       background: var(--st-navy);
@@ -307,11 +391,11 @@
       border-radius: 2px;
     }
 
-    .mobile-menu nav {
+    .mobile-nav-panel {
       position: absolute;
       right: 0;
-      top: 100%;
-      min-width: 230px;
+      top: calc(100% + 8px);
+      width: 265px;
       background: var(--st-white);
       border: 1px solid var(--st-border);
       border-radius: var(--st-radius-sm);
@@ -319,18 +403,69 @@
       padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 6px;
+      z-index: 260;
     }
 
-    .mobile-menu nav a {
+    .mobile-nav-panel > a {
       text-decoration: none;
       color: var(--st-navy);
       font-weight: 600;
       font-size: 0.9rem;
-      padding: 6px 8px;
+      padding: 8px 10px;
+      border-radius: 6px;
     }
 
-    /* Hero */
+    .mobile-nav-panel > a:hover,
+    .mobile-nav-panel > a[aria-current="page"] {
+      background: var(--st-bg-light);
+      color: var(--st-gold);
+    }
+
+    .mobile-submenu summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--st-navy);
+      border-radius: 6px;
+    }
+
+    .mobile-submenu summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .mobile-submenu-links {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 4px 0 6px 14px;
+      border-left: 2px solid var(--st-gold);
+      margin-left: 10px;
+    }
+
+    .mobile-submenu-links a {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--st-muted);
+      padding: 6px 8px;
+      border-radius: 6px;
+    }
+
+    .mobile-submenu-links a:hover,
+    .mobile-submenu-links a[aria-current="page"] {
+      color: var(--st-navy);
+      background: var(--st-bg-light);
+    }
+
+    /* =========================================
+       HERO SECTION
+    ========================================= */
     .hockey-hero {
       position: relative;
       width: 100%;
@@ -476,7 +611,9 @@
       border-top: 1px solid rgba(255, 255, 255, 0.2);
     }
 
-    /* Sections */
+    /* =========================================
+       CONTENT SECTIONS & CARDS
+    ========================================= */
     .section-padding {
       padding: 88px 0;
     }
@@ -859,6 +996,7 @@
       gap: 14px;
     }
 
+    /* Footer */
     .site-footer {
       background: var(--st-navy-dark);
       color: rgba(255, 255, 255, 0.82);
@@ -927,7 +1065,7 @@
       margin: 0;
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       .desktop-nav,
       .header-cta {
         display: none;
@@ -981,7 +1119,23 @@
       <a href="/">Home</a>
       <a href="/about/">About Us</a>
       <a href="/egypt-programs/">Egypt Programs</a>
-      <a href="/sports-tourism/" aria-current="page">Sports Tourism</a>
+
+      <div class="nav-dropdown">
+        <a href="/sports-tourism/" class="nav-dropdown-trigger is-active" aria-expanded="false">
+          Sports Tourism <span class="nav-caret" aria-hidden="true">▾</span>
+        </a>
+        <div class="nav-submenu" role="menu" aria-label="Sports Tourism Submenu">
+          <a href="/sports-tourism/" role="menuitem">
+            <span class="submenu-title">All Sports Tourism</span>
+            <span class="submenu-desc">Overview of sports travel & DMC operations</span>
+          </a>
+          <a href="/sports-tourism/field-hockey-tours-egypt/" role="menuitem" aria-current="page">
+            <span class="submenu-title">Field Hockey Tours in Egypt</span>
+            <span class="submenu-desc">Training camps, tournaments & team delegations</span>
+          </a>
+        </div>
+      </div>
+
       <a href="/partnership/">B2B Partnership</a>
       <a href="/contact/">Contact</a>
     </nav>
@@ -994,11 +1148,22 @@
         <span></span>
         <span></span>
       </summary>
-      <nav aria-label="Mobile Navigation">
+      <nav class="mobile-nav-panel" aria-label="Mobile Navigation">
         <a href="/">Home</a>
         <a href="/about/">About Us</a>
         <a href="/egypt-programs/">Egypt Programs</a>
-        <a href="/sports-tourism/">Sports Tourism</a>
+
+        <details class="mobile-submenu" open>
+          <summary>
+            <span>Sports Tourism</span>
+            <span aria-hidden="true">▾</span>
+          </summary>
+          <div class="mobile-submenu-links">
+            <a href="/sports-tourism/">All Sports Tourism</a>
+            <a href="/sports-tourism/field-hockey-tours-egypt/" aria-current="page">Field Hockey Tours in Egypt</a>
+          </div>
+        </details>
+
         <a href="/partnership/">B2B Partnership</a>
         <a href="/contact/">Contact</a>
       </nav>
@@ -1397,16 +1562,4 @@
         <a href="https://wa.me/201144454404">WhatsApp: +20 114 445 4404</a>
         <a href="tel:+201551577131">+20 155 157 7131</a>
         <a href="tel:+201551570796">+20 155 157 0796</a>
-        <a href="tel:+20237723274">+20 2 3772 3274</a>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <p>© 2026 TripToDeal Travel Services. Established in 2009. All Rights Reserved.</p>
-      <p>Egypt Destination Management Company</p>
-    </div>
-  </div>
-</footer>
-
-</body>
-</html>
+        <a href="tel:+20237723274">+20
