@@ -65,180 +65,6 @@
   ]
 }
 </script>
-
-<style>
-  .reveal {
-    opacity: 1;
-    transform: translateY(0);
-    transition: opacity .55s ease, transform .55s ease;
-  }
-  .program-card-content span {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 1.6px;
-    text-transform: uppercase;
-    color: var(--gold-light);
-    margin-bottom: 8px;
-  }
-  .program-card-content p {
-    color: rgba(255, 255, 255, 0.88);
-    font-size: 13px;
-    margin-bottom: 0;
-  }
-  .intro-heading,
-  .programs-heading {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 32px;
-    align-items: end;
-    text-align: left;
-    max-width: none;
-  }
-  .programs-heading p {
-    margin-bottom: 0;
-  }
-
-  /* Submenu under Sports Tourism */
-  .nav-dropdown {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-  }
-  .nav-dropdown-caret {
-    font-size: 11px;
-    margin-left: 4px;
-    transition: transform 0.25s ease;
-  }
-  .nav-dropdown:hover .nav-dropdown-caret,
-  .nav-dropdown:focus-within .nav-dropdown-caret {
-    transform: rotate(180deg);
-  }
-  .nav-submenu {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 255px;
-    background: #ffffff;
-    border: 1px solid rgba(23, 51, 66, 0.14);
-    border-top: 2px solid var(--gold, #c69c46);
-    border-radius: 10px;
-    box-shadow: 0 16px 36px rgba(16, 42, 58, 0.16);
-    padding: 8px;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(8px);
-    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
-    z-index: 120;
-  }
-  .nav-dropdown:hover .nav-submenu,
-  .nav-dropdown:focus-within .nav-submenu {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-  .nav-submenu a {
-    display: block;
-    padding: 9px 12px;
-    border-radius: 7px;
-    text-decoration: none;
-    color: #173342;
-    font-size: 13.5px;
-    font-weight: 700;
-    line-height: 1.35;
-    transition: background 0.2s ease, color 0.2s ease;
-  }
-  .nav-submenu a:hover {
-    background: rgba(23, 51, 66, 0.06);
-  }
-  .nav-submenu a span {
-    display: block;
-    font-size: 11.5px;
-    font-weight: 500;
-    color: #5b6d78;
-    margin-top: 2px;
-  }
-
-  .mobile-submenu summary {
-    list-style: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-weight: 600;
-  }
-  .mobile-submenu summary::-webkit-details-marker {
-    display: none;
-  }
-  .mobile-submenu-list {
-    display: flex;
-    flex-direction: column;
-    padding-left: 14px;
-    margin: 4px 0 6px;
-    gap: 4px;
-  }
-
-  /* Sports Section Showcase with Hockey Team Image */
-  .sports-showcase-wrap {
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 36px;
-    align-items: center;
-  }
-  .sports-team-frame {
-    position: relative;
-    border-radius: 16px;
-    overflow: hidden;
-    border: 1px solid rgba(226, 190, 114, 0.42);
-    box-shadow: 0 24px 52px rgba(0, 0, 0, 0.42);
-    background: rgba(16, 42, 58, 0.75);
-    transition: transform 0.35s ease, border-color 0.35s ease;
-    text-decoration: none;
-  }
-  .sports-team-frame:hover {
-    transform: translateY(-4px);
-    border-color: rgba(226, 190, 114, 0.75);
-  }
-  .sports-team-frame img {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    object-position: center 22%;
-    display: block;
-    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  .sports-team-frame:hover img {
-    transform: scale(1.05);
-  }
-  .sports-team-caption {
-    padding: 15px 20px;
-    background: rgba(10, 24, 34, 0.94);
-    color: #ffffff;
-  }
-  .sports-team-caption strong {
-    display: block;
-    font-size: 13.5px;
-    color: var(--gold-light, #e2be72);
-    margin-bottom: 3px;
-  }
-  .sports-team-caption span {
-    display: block;
-    font-size: 12px;
-    color: rgba(255, 255, 255, 0.85);
-  }
-
-  @media (max-width: 900px) {
-    .intro-heading,
-    .programs-heading,
-    .sports-showcase-wrap {
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
-    .sports-team-frame img {
-      height: 245px;
-    }
-  }
-</style>
 </head>
 
 <body>
@@ -260,23 +86,13 @@
       <a href="/" class="nav-link active" aria-current="page">Home</a>
       <a href="/about-us.html" class="nav-link">About Us</a>
       <a href="/egypt-programs.html" class="nav-link">Egypt Programs</a>
-
-      <div class="nav-dropdown">
-        <a href="/#sports" class="nav-link">
-          Sports Tourism <span class="nav-dropdown-caret" aria-hidden="true">▾</span>
-        </a>
-        <div class="nav-submenu" role="menu" aria-label="Sports Tourism menu">
-          <a href="https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/" role="menuitem">
-            Field Hockey Tours in Egypt
-            <span>Team tours, training camps & fixtures</span>
-          </a>
-          <a href="/#sports" role="menuitem">
-            Sports Tourism Overview
-            <span>Ground operations & team logistics</span>
-          </a>
+      <details class="nav-dropdown">
+        <summary class="nav-link">Sports Tourism</summary>
+        <div class="nav-submenu">
+          <a href="/sports-tourism/field-hockey-tours-egypt/" class="nav-link">Field Hockey Tours in Egypt</a>
+          <a href="/#sports" class="nav-link">Sports Tourism Overview</a>
         </div>
-      </div>
-
+      </details>
       <a href="/#partnership" class="nav-link">Partnership</a>
       <a href="/contact-us.html" class="nav-link">Contact</a>
     </nav>
@@ -291,18 +107,11 @@
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
         <a href="/egypt-programs.html">Egypt Programs</a>
-
         <details class="mobile-submenu">
-          <summary>
-            <span>Sports Tourism</span>
-            <span aria-hidden="true">▾</span>
-          </summary>
-          <div class="mobile-submenu-list">
-            <a href="https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours in Egypt</a>
-            <a href="/#sports">Sports Tourism Overview</a>
-          </div>
+          <summary>Sports Tourism</summary>
+          <a href="/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours in Egypt</a>
+          <a href="/#sports">Sports Tourism Overview</a>
         </details>
-
         <a href="/#partnership">Partnership</a>
         <a href="/contact-us.html">Contact</a>
         <a href="/contact-us.html" class="mobile-nav-cta">Partner With Us</a>
@@ -342,7 +151,7 @@
 
   <div class="hero-photo">
     <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp"
-         onerror="this.onerror=null;this.src='https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/egypt-sports-tour-womens-hockey-lineup.webp'"
+         onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1600&q=80'"
          alt="South African hockey team group tour organized by TripToDeal in Egypt"
          width="1400" height="900"
          fetchpriority="high" decoding="async">
@@ -533,25 +342,21 @@
 <section class="sports-section art-sports-section" id="sports">
   <div class="sports-overlay"></div>
   <div class="container sports-content art-sports-content">
-    <div class="sports-showcase-wrap">
-      <div class="art-sports-panel">
-        <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
-        <div class="art-line"></div>
-        <h2>Where Sport <span>Meets Discovery.</span></h2>
-        <p>Bringing international sports organizations, clubs, and teams to Egypt through precisely coordinated accommodation, transportation, training camps, and unforgettable cultural experiences.</p>
-        <a href="/contact-us.html?subject=Sports%20Tourism%20Partnership" class="btn btn-gold">DEVELOP YOUR SPORTS PROGRAM <span aria-hidden="true">↗</span></a>
-      </div>
-
-      <a href="https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/" class="sports-team-frame" aria-label="Field Hockey Tours in Egypt">
-        <img src="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/egypt-sports-tour-womens-hockey-lineup.webp"
-             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp'"
-             alt="International field hockey squad in Egypt organized by TripToDeal"
-             width="700" height="420"
+    <div class="art-sports-panel">
+      <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
+      <div class="art-line"></div>
+      <h2>Where Sport <span>Meets Discovery.</span></h2>
+      <p>Bringing international sports organizations, clubs, and teams to Egypt through precisely coordinated accommodation, transportation, training camps, and unforgettable cultural experiences.</p>
+      <a href="/sports-tourism/field-hockey-tours-egypt/" class="btn btn-gold">FIELD HOCKEY TOURS IN EGYPT <span aria-hidden="true">↗</span></a>
+      <a href="/contact-us.html?subject=Sports%20Tourism%20Partnership" class="btn btn-dark">DEVELOP YOUR SPORTS PROGRAM <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="sports-photo">
+      <a href="/sports-tourism/field-hockey-tours-egypt/">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp"
+             onerror="this.onerror=null;this.src='https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/egypt-sports-tour-womens-hockey-lineup.webp'"
+             alt="International field hockey tour in Egypt with TripToDeal"
+             width="800" height="500"
              loading="lazy" decoding="async">
-        <div class="sports-team-caption">
-          <strong>FIELD HOCKEY TOURS IN EGYPT</strong>
-          <span>Training camps, team travel & match coordination →</span>
-        </div>
       </a>
     </div>
   </div>
