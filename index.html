@@ -98,11 +98,140 @@
   .programs-heading p {
     margin-bottom: 0;
   }
+
+  /* Dropdown Submenu in Desktop & Mobile Nav */
+  .nav-dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+  .nav-dropdown-caret {
+    font-size: 11px;
+    margin-left: 4px;
+    transition: transform 0.2s ease;
+  }
+  .nav-dropdown:hover .nav-dropdown-caret,
+  .nav-dropdown:focus-within .nav-dropdown-caret {
+    transform: rotate(180deg);
+  }
+  .nav-submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 245px;
+    background: #ffffff;
+    border: 1px solid rgba(23, 51, 66, 0.12);
+    border-radius: 10px;
+    box-shadow: 0 14px 30px rgba(23, 51, 66, 0.14);
+    padding: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    z-index: 120;
+  }
+  .nav-dropdown:hover .nav-submenu,
+  .nav-dropdown:focus-within .nav-submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .nav-submenu a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 7px;
+    text-decoration: none;
+    color: #173342;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .nav-submenu a:hover {
+    background: rgba(23, 51, 66, 0.06);
+  }
+  .nav-submenu a span {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #5b6d78;
+    margin-top: 2px;
+  }
+
+  .mobile-submenu summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+  }
+  .mobile-submenu summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-submenu-list {
+    display: flex;
+    flex-direction: column;
+    padding-left: 14px;
+    margin: 4px 0 6px;
+    gap: 4px;
+  }
+  .mobile-submenu-list a {
+    font-size: 14px;
+    opacity: 0.92;
+  }
+
+  /* Sports Section Showcase Image Layout */
+  .art-sports-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 36px;
+    align-items: center;
+  }
+  .sports-showcase-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(16, 42, 58, 0.7);
+  }
+  .sports-showcase-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+    transition: transform 0.6s ease;
+  }
+  .sports-showcase-card:hover img {
+    transform: scale(1.04);
+  }
+  .sports-showcase-caption {
+    padding: 16px 20px;
+    background: rgba(12, 28, 38, 0.92);
+    color: #ffffff;
+  }
+  .sports-showcase-caption strong {
+    display: block;
+    font-size: 14px;
+    color: var(--gold-light, #e2be72);
+    margin-bottom: 4px;
+  }
+  .sports-showcase-caption span {
+    display: block;
+    font-size: 12.5px;
+    color: rgba(255, 255, 255, 0.84);
+  }
+
   @media (max-width: 900px) {
     .intro-heading,
-    .programs-heading {
+    .programs-heading,
+    .art-sports-layout {
       grid-template-columns: 1fr;
-      gap: 16px;
+      gap: 24px;
+    }
+    .sports-showcase-card img {
+      height: 250px;
     }
   }
 </style>
@@ -127,7 +256,23 @@
       <a href="/" class="nav-link active" aria-current="page">Home</a>
       <a href="/about-us.html" class="nav-link">About Us</a>
       <a href="/egypt-programs.html" class="nav-link">Egypt Programs</a>
-      <a href="/#sports" class="nav-link">Sports Tourism</a>
+
+      <div class="nav-dropdown">
+        <a href="/#sports" class="nav-link">
+          Sports Tourism <span class="nav-dropdown-caret" aria-hidden="true">▾</span>
+        </a>
+        <div class="nav-submenu" role="menu" aria-label="Sports Tourism menu">
+          <a href="/#sports" role="menuitem">
+            Sports Tourism Overview
+            <span>Team travel, accommodation & ground ops</span>
+          </a>
+          <a href="/sports-tourism/field-hockey-tours-egypt/" role="menuitem">
+            Field Hockey Tours in Egypt
+            <span>Training camps, matches & delegations</span>
+          </a>
+        </div>
+      </div>
+
       <a href="/#partnership" class="nav-link">Partnership</a>
       <a href="/contact-us.html" class="nav-link">Contact</a>
     </nav>
@@ -142,7 +287,18 @@
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
         <a href="/egypt-programs.html">Egypt Programs</a>
-        <a href="/#sports">Sports Tourism</a>
+
+        <details class="mobile-submenu">
+          <summary>
+            <span>Sports Tourism</span>
+            <span aria-hidden="true">▾</span>
+          </summary>
+          <div class="mobile-submenu-list">
+            <a href="/#sports">Sports Tourism Overview</a>
+            <a href="/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours in Egypt</a>
+          </div>
+        </details>
+
         <a href="/#partnership">Partnership</a>
         <a href="/contact-us.html">Contact</a>
         <a href="/contact-us.html" class="mobile-nav-cta">Partner With Us</a>
@@ -295,7 +451,7 @@
              loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
-          <span>01 / 7 DAYS · CAIRO &amp; ALEXANDRIA</span>
+          <span>01 / 7 DAYS · CAIRO & ALEXANDRIA</span>
           <h3>Classic Egypt (7 Days)</h3>
           <p>Giza Pyramids, Grand Egyptian Museum, historic Cairo, and coastal highlights in Alexandria.</p>
           <span class="program-link-text">View 7-Day Itinerary →</span>
@@ -310,8 +466,8 @@
              loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
-          <span>02 / 8 DAYS · CAIRO, NILE &amp; ALEX</span>
-          <h3>Cairo, Nile &amp; Alexandria</h3>
+          <span>02 / 8 DAYS · CAIRO, NILE & ALEX</span>
+          <h3>Cairo, Nile & Alexandria</h3>
           <p>3 nights in Cairo, 3 nights aboard a Nile Cruise, and 1 night along Alexandria's coast.</p>
           <span class="program-link-text">View 8-Day Itinerary →</span>
         </div>
@@ -325,8 +481,8 @@
              loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
-          <span>03 / 9 DAYS · NILE, LUXOR &amp; HURGHADA</span>
-          <h3>Nile, Luxor &amp; Hurghada</h3>
+          <span>03 / 9 DAYS · NILE, LUXOR & HURGHADA</span>
+          <h3>Nile, Luxor & Hurghada</h3>
           <p>Nile cruising and Luxor's ancient monuments paired with Red Sea relaxation in Hurghada.</p>
           <span class="program-link-text">View 9-Day Itinerary →</span>
         </div>
@@ -355,7 +511,7 @@
              loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
-          <span>05 / CUSTOM &amp; B2B ROUTES</span>
+          <span>05 / CUSTOM & B2B ROUTES</span>
           <h3>All Egypt Programs</h3>
           <p>Full portfolio of cultural, group, desert, and coastal extensions across Egypt.</p>
           <span class="program-link-text">Discover All Programs →</span>
@@ -373,12 +529,29 @@
 <section class="sports-section art-sports-section" id="sports">
   <div class="sports-overlay"></div>
   <div class="container sports-content art-sports-content">
-    <div class="art-sports-panel">
-      <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
-      <div class="art-line"></div>
-      <h2>Where Sport <span>Meets Discovery.</span></h2>
-      <p>Bringing international sports organizations, clubs, and teams to Egypt through precisely coordinated accommodation, transportation, and unforgettable cultural experiences.</p>
-      <a href="/contact-us.html?subject=Sports%20Tourism%20Partnership" class="btn btn-gold">DEVELOP YOUR SPORTS PROGRAM <span aria-hidden="true">↗</span></a>
+    <div class="art-sports-layout">
+      <div class="art-sports-panel">
+        <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
+        <div class="art-line"></div>
+        <h2>Where Sport <span>Meets Discovery.</span></h2>
+        <p>Bringing international sports organizations, clubs, and teams to Egypt through precisely coordinated accommodation, transportation, training camps, and unforgettable cultural experiences.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="/sports-tourism/field-hockey-tours-egypt/" class="btn btn-gold">FIELD HOCKEY TOURS IN EGYPT <span aria-hidden="true">↗</span></a>
+          <a href="/contact-us.html?subject=Sports%20Tourism%20Partnership" class="btn btn-dark">DEVELOP YOUR SPORTS PROGRAM</a>
+        </div>
+      </div>
+
+      <a href="/sports-tourism/field-hockey-tours-egypt/" class="sports-showcase-card" aria-label="Field Hockey Tours in Egypt">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp"
+             onerror="this.onerror=null;this.src='/images/sports-tourism/field-hockey/egypt-sports-tour-womens-hockey-lineup.webp'"
+             alt="International field hockey team group tour in Egypt organized by TripToDeal"
+             width="700" height="420"
+             loading="lazy" decoding="async">
+        <div class="sports-showcase-caption">
+          <strong>INTERNATIONAL FIELD HOCKEY TOURS</strong>
+          <span>Team travel, training camps, friendly fixtures & full ground operations in Egypt →</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
@@ -446,15 +619,16 @@
         <a href="/about-us.html">About Us</a>
         <a href="/egypt-programs.html">Egypt Programs</a>
         <a href="/#sports">Sports Tourism</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
         <a href="/#partnership">Partnerships</a>
         <a href="/contact-us.html">Contact Us</a>
       </div>
 
       <div class="global-footer-column">
         <h3>Egypt Tours</h3>
-        <a href="https://triptodeal.com/tours/egypt/cairo-alexandria-tour-package-7-days/">7-Day Cairo &amp; Alexandria</a>
-        <a href="https://triptodeal.com/tours/egypt/cairo-nile-cruise-alexandria-8-days">8-Day Cairo, Nile &amp; Alex</a>
-        <a href="https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/tour">9-Day Nile, Luxor &amp; Hurghada</a>
+        <a href="https://triptodeal.com/tours/egypt/cairo-alexandria-tour-package-7-days/">7-Day Cairo & Alexandria</a>
+        <a href="https://triptodeal.com/tours/egypt/cairo-nile-cruise-alexandria-8-days">8-Day Cairo, Nile & Alex</a>
+        <a href="https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/tour">9-Day Nile, Luxor & Hurghada</a>
         <a href="https://triptodeal.com/private-egypt-nile-cruise">Private Egypt Nile Cruise</a>
         <a href="/egypt-programs.html">All Egypt Programs</a>
         <a href="/#partnership">B2B Partnerships</a>
@@ -465,7 +639,7 @@
         <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
         <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
         <div class="footer-phone-group">
-          <span>Mobile &amp; WhatsApp</span>
+          <span>Mobile & WhatsApp</span>
           <a href="tel:+201144454404">+20 114 445 4404</a>
           <a href="https://wa.me/201144454404" target="_blank" rel="noopener noreferrer">WhatsApp Business ↗</a>
           <a href="tel:+201551577131">+20 155 157 7131</a>
@@ -479,7 +653,7 @@
 
     <div class="global-footer-bottom">
       <p>© 2026 TripToDeal Travel Services. All Rights Reserved.</p>
-      <p>Inbound Travel &amp; Destination Management – Egypt</p>
+      <p>Inbound Travel & Destination Management – Egypt</p>
       <a href="/contact-us.html">Business Enquiries</a>
     </div>
   </div>
