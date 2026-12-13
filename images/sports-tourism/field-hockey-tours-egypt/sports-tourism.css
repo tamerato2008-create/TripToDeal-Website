@@ -1,0 +1,588 @@
+/* ==========================================================================
+   TripToDeal — Sports Tourism & Field Hockey Page Styles
+   File path: /sports-tourism.css
+   ========================================================================== */
+
+:root {
+  --st-navy: #102A3A;
+  --st-navy-dark: #091923;
+  --st-navy-soft: #1B3E54;
+  --st-gold: #C69C46;
+  --st-gold-hover: #B18733;
+  --st-bg-light: #F7F8FA;
+  --st-bg-warm: #F4F1EA;
+  --st-white: #FFFFFF;
+  --st-text: #1E293B;
+  --st-muted: #5A6877;
+  --st-border: #E2E8F0;
+  --st-radius: 14px;
+  --st-radius-sm: 8px;
+  --st-shadow: 0 10px 30px rgba(16, 42, 58, 0.07);
+  --st-shadow-lg: 0 20px 45px rgba(9, 25, 35, 0.16);
+  --st-transition: all 0.28s ease;
+}
+
+/* Base Helpers */
+.section-padding {
+  padding: 84px 0;
+}
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: 44px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--st-gold);
+  margin-bottom: 10px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+  line-height: 1.2;
+  color: var(--st-navy);
+  margin: 0 0 14px;
+}
+
+.section-heading p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--st-muted);
+  margin: 0;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  border-radius: var(--st-radius-sm);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--st-transition);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--st-gold);
+  color: var(--st-navy-dark);
+  border: 2px solid var(--st-gold);
+}
+
+.btn-primary:hover {
+  background-color: var(--st-gold-hover);
+  border-color: var(--st-gold-hover);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--st-white);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+}
+
+.btn-secondary:hover {
+  background-color: var(--st-white);
+  color: var(--st-navy);
+  border-color: var(--st-white);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hockey-hero {
+  position: relative;
+  min-height: 78vh;
+  max-height: 820px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--st-navy-dark);
+  color: var(--st-white);
+}
+
+.hockey-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  z-index: 1;
+}
+
+.hockey-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 25, 35, 0.90) 0%,
+    rgba(16, 42, 58, 0.72) 52%,
+    rgba(9, 25, 35, 0.38) 100%
+  );
+  z-index: 2;
+}
+
+.hockey-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 740px;
+  padding: 72px 0;
+}
+
+.hockey-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.35rem, 4.8vw, 3.85rem);
+  line-height: 1.12;
+  font-weight: 700;
+  color: var(--st-white);
+  margin: 0 0 18px;
+}
+
+.hockey-hero h1 span {
+  display: block;
+  color: var(--st-gold);
+}
+
+.hero-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0 0 28px;
+  max-width: 640px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.hero-caption {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ==========================================================================
+   INTRODUCTION & GALLERY
+   ========================================================================== */
+.hockey-intro {
+  background-color: var(--st-white);
+}
+
+.intro-content {
+  max-width: 860px;
+}
+
+.intro-content p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: var(--st-text);
+  margin: 0 0 18px;
+}
+
+.hockey-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.gallery-card {
+  margin: 0;
+  background: var(--st-bg-light);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius);
+  overflow: hidden;
+  box-shadow: var(--st-shadow);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.gallery-card figcaption {
+  padding: 14px 18px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--st-muted);
+}
+
+/* ==========================================================================
+   PROGRAMMES GRID
+   ========================================================================== */
+.hockey-programmes {
+  background-color: var(--st-bg-light);
+}
+
+.programme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.programme-card {
+  background: var(--st-white);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius);
+  padding: 28px 24px;
+  box-shadow: var(--st-shadow);
+  transition: var(--st-transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.programme-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--st-shadow-lg);
+  border-color: rgba(198, 156, 70, 0.55);
+}
+
+.programme-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--st-gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+
+.programme-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  line-height: 1.3;
+  color: var(--st-navy);
+  margin: 0 0 12px;
+}
+
+.programme-card > p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--st-muted);
+  margin: 0 0 18px;
+}
+
+.programme-card ul {
+  list-style: none;
+  padding: 0;
+  margin: auto 0 0;
+  border-top: 1px solid var(--st-border);
+  padding-top: 16px;
+}
+
+.programme-card ul li {
+  position: relative;
+  padding-left: 18px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--st-text);
+  margin-bottom: 8px;
+}
+
+.programme-card ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--st-gold);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   DESTINATION SERVICES
+   ========================================================================== */
+.hockey-services {
+  background-color: var(--st-white);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.service-item {
+  background: var(--st-bg-light);
+  border-left: 4px solid var(--st-navy);
+  border-radius: var(--st-radius-sm);
+  padding: 24px 22px;
+  transition: var(--st-transition);
+}
+
+.service-item:hover {
+  border-left-color: var(--st-gold);
+  background: var(--st-white);
+  box-shadow: var(--st-shadow);
+}
+
+.service-item h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--st-navy);
+  margin: 0 0 10px;
+}
+
+.service-item p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--st-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   EGYPT DESTINATIONS
+   ========================================================================== */
+.hockey-destination {
+  background-color: var(--st-bg-warm);
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.destination-card {
+  background: var(--st-white);
+  border: 1px solid rgba(16, 42, 58, 0.09);
+  border-radius: var(--st-radius);
+  padding: 26px 22px;
+  box-shadow: var(--st-shadow);
+  transition: var(--st-transition);
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+}
+
+.destination-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  color: var(--st-navy);
+  margin: 0 0 10px;
+}
+
+.destination-card p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.68;
+  color: var(--st-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   PARTNERSHIP & ADVANTAGE
+   ========================================================================== */
+.hockey-partnership {
+  background-color: var(--st-white);
+}
+
+.partner-types {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.partner-types > div {
+  background: var(--st-bg-light);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-sm);
+  padding: 15px 18px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--st-navy);
+}
+
+.partnership-statement {
+  background: var(--st-navy);
+  color: var(--st-white);
+  border-radius: var(--st-radius);
+  padding: 34px 30px;
+}
+
+.partnership-statement h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: var(--st-gold);
+  margin: 0 0 12px;
+}
+
+.partnership-statement p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.96rem;
+  line-height: 1.78;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 12px;
+}
+
+.partnership-statement p:last-child {
+  margin-bottom: 0;
+}
+
+.hockey-advantage {
+  background-color: var(--st-bg-light);
+}
+
+.advantage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.advantage-grid article {
+  background: var(--st-white);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius);
+  padding: 24px 22px;
+  box-shadow: var(--st-shadow);
+}
+
+.advantage-grid h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--st-navy);
+  margin: 0 0 8px;
+}
+
+.advantage-grid p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.91rem;
+  line-height: 1.68;
+  color: var(--st-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   FAQ
+   ========================================================================== */
+.hockey-faq {
+  background-color: var(--st-white);
+}
+
+.faq-list {
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-list details {
+  background: var(--st-bg-light);
+  border: 1px solid var(--st-border);
+  border-radius: var(--st-radius-sm);
+  padding: 18px 22px;
+}
+
+.faq-list details[open] {
+  background: var(--st-white);
+  border-color: var(--st-gold);
+  box-shadow: var(--st-shadow);
+}
+
+.faq-list summary {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--st-navy);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-list p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.93rem;
+  line-height: 1.75;
+  color: var(--st-text);
+  margin: 12px 0 0;
+}
+
+/* ==========================================================================
+   FINAL CALL TO ACTION
+   ========================================================================== */
+.hockey-cta {
+  background: linear-gradient(135deg, var(--st-navy-dark) 0%, var(--st-navy-soft) 100%);
+  color: var(--st-white);
+  padding: 84px 0;
+  text-align: center;
+}
+
+.hockey-cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  color: var(--st-white);
+  margin: 0 0 14px;
+}
+
+.hockey-cta p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 680px;
+  margin: 0 auto 28px;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* ==========================================================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================================================== */
+@media (max-width: 768px) {
+  .section-padding,
+  .hockey-cta {
+    padding: 60px 0;
+  }
+
+  .hockey-hero {
+    min-height: 70vh;
+  }
+
+  .hockey-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(9, 25, 35, 0.78) 0%,
+      rgba(9, 25, 35, 0.90) 100%
+    );
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary,
+  .cta-actions .btn-primary,
+  .cta-actions .btn-secondary {
+    width: 100%;
+  }
+}
