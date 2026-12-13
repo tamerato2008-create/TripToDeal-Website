@@ -1,0 +1,13 @@
+{
+  "name": "TripToDeal Travel Services",
+  "description": "Egypt-based Destination Management Company (DMC) established in 2009 in Cairo, specializing in B2B inbound ground operations, tailor-made Egypt tours, Nile cruises, educational travel, and sports tourism including field hockey tours.",
+  "url": "https://triptodeal.com/",
+  "sitemap": "https://triptodeal.com/sitemap.xml",
+  "llms": "https://triptodeal.com/llms.txt",
+  "llms_full": "https://triptodeal.com/llms-full.txt",
+  "contact": {
+    "email": "info@triptodeal.com",
+    "b2b_email": "tamer@triptodeal.com",
+    "website": "https://triptodeal.com/contact-us.html"
+  }
+}
