@@ -211,9 +211,7 @@
       padding: 0 24px;
     }
 
-    /* =========================================
-       HEADER
-    ========================================= */
+    /* Header */
     .site-header {
       position: sticky;
       top: 0;
@@ -234,14 +232,28 @@
     .brand {
       display: inline-flex;
       align-items: center;
+      gap: 10px;
       text-decoration: none;
       flex-shrink: 0;
     }
 
-    .logo-img {
-      height: 50px;
-      width: auto;
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--st-navy);
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-mark span {
       display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--st-gold);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
     }
 
     .desktop-nav {
@@ -328,9 +340,7 @@
       padding: 6px 8px;
     }
 
-    /* =========================================
-       HERO: OVERLAY ON IMAGE + SMOOTH HOVER ZOOM
-    ========================================= */
+    /* Hero */
     .hockey-hero {
       position: relative;
       width: 100%;
@@ -369,7 +379,6 @@
         rgba(16, 42, 58, 0.78) 48%,
         rgba(8, 22, 32, 0.32) 100%
       );
-      transition: background 0.4s ease;
     }
 
     .hockey-hero-content {
@@ -477,9 +486,7 @@
       border-top: 1px solid rgba(255, 255, 255, 0.2);
     }
 
-    /* =========================================
-       CONTENT SECTIONS
-    ========================================= */
+    /* Sections */
     .section-padding {
       padding: 88px 0;
     }
@@ -503,7 +510,6 @@
       margin: 0;
     }
 
-    /* Intro & Image Cards with Hover Overlay */
     .hockey-intro {
       background-color: var(--st-white);
     }
@@ -560,7 +566,6 @@
       line-height: 1.55;
     }
 
-    /* Programmes */
     .hockey-programmes {
       background-color: var(--st-bg-light);
     }
@@ -633,7 +638,6 @@
       font-weight: 700;
     }
 
-    /* Services */
     .hockey-services {
       background-color: var(--st-white);
     }
@@ -672,7 +676,6 @@
       margin: 0;
     }
 
-    /* Destinations */
     .hockey-destination {
       background-color: var(--st-bg-warm);
     }
@@ -711,7 +714,6 @@
       margin: 0;
     }
 
-    /* Partnership & Advantage */
     .hockey-partnership {
       background-color: var(--st-white);
     }
@@ -801,7 +803,6 @@
       margin: 0;
     }
 
-    /* FAQ */
     .hockey-faq {
       background-color: var(--st-white);
     }
@@ -840,7 +841,6 @@
       margin: 12px 0 0;
     }
 
-    /* CTA */
     .hockey-cta {
       background: linear-gradient(135deg, var(--st-navy-dark) 0%, var(--st-navy-soft) 100%);
       color: var(--st-white);
@@ -869,7 +869,6 @@
       gap: 14px;
     }
 
-    /* Footer */
     .site-footer {
       background: var(--st-navy-dark);
       color: rgba(255, 255, 255, 0.82);
@@ -882,6 +881,10 @@
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 32px;
       margin-bottom: 40px;
+    }
+
+    .footer-brand .brand-mark {
+      color: var(--st-white);
     }
 
     .footer-brand p {
@@ -973,12 +976,16 @@
 <header class="site-header">
   <div class="container header-inner">
     <a href="/" class="brand" aria-label="TripToDeal Home">
-      <img
-        src="/logo.png.webp"
-        alt="TripToDeal Travel Services"
-        class="logo-img"
-        width="190"
-        height="65">
+      <div class="brand-mark">
+        <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#102A3A"/>
+          <path d="M9 12H27M18 12V25M12 25H24" stroke="#C69C46" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <div>
+          TripToDeal
+          <span>Egypt DMC</span>
+        </div>
+      </div>
     </a>
 
     <nav class="desktop-nav" aria-label="Main Navigation">
@@ -1012,7 +1019,6 @@
 
 <main>
 
-  <!-- HERO: OVERLAY ON IMAGE -->
   <section class="hockey-hero">
     <img
       src="/images/sports-tourism/field-hockey/egypt-sports-tour-womens-hockey-lineup.webp"
@@ -1039,7 +1045,6 @@
     </div>
   </section>
 
-  <!-- CONTENT STARTS HERE -->
   <section class="hockey-intro section-padding">
     <div class="container">
       <div class="section-heading">
@@ -1368,13 +1373,17 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="/" aria-label="TripToDeal Home">
-          <img
-            src="/logo.png.webp"
-            alt="TripToDeal Travel Services"
-            width="180"
-            height="62"
-            loading="lazy">
+        <a href="/" class="brand" aria-label="TripToDeal Home">
+          <div class="brand-mark">
+            <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="8" fill="#1B3E54"/>
+              <path d="M9 12H27M18 12V25M12 25H24" stroke="#C69C46" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <div>
+              TripToDeal
+              <span>Egypt DMC</span>
+            </div>
+          </div>
         </a>
         <p>
           TripToDeal Travel Services is an Egypt-based Destination Management Company specialising in inbound ground operations and tailor-made programmes for international travel partners and organised groups.
