@@ -166,21 +166,21 @@
   <style>
     :root {
       --st-navy: #102A3A;
-      --st-navy-dark: #091923;
+      --st-navy-dark: #081620;
       --st-navy-soft: #1B3E54;
       --st-gold: #C69C46;
-      --st-gold-hover: #B18733;
+      --st-gold-hover: #D4AC57;
       --st-bg-light: #F7F8FA;
       --st-bg-warm: #F4F1EA;
       --st-white: #FFFFFF;
       --st-text: #1E293B;
       --st-muted: #5A6877;
       --st-border: #E2E8F0;
-      --st-radius: 14px;
+      --st-radius: 16px;
       --st-radius-sm: 8px;
       --st-shadow: 0 10px 30px rgba(16, 42, 58, 0.07);
-      --st-shadow-lg: 0 20px 45px rgba(9, 25, 35, 0.16);
-      --st-transition: all 0.25s ease;
+      --st-shadow-hover: 0 18px 42px rgba(16, 42, 58, 0.14);
+      --st-transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     *, *::before, *::after {
@@ -197,6 +197,7 @@
       color: var(--st-text);
       background-color: var(--st-white);
       line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
 
     a {
@@ -205,23 +206,25 @@
 
     .container {
       width: 100%;
-      max-width: 1200px;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 24px;
     }
 
-    /* Header */
+    /* =========================================
+       HEADER
+    ========================================= */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--st-border);
     }
 
     .header-inner {
-      min-height: 76px;
+      min-height: 78px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -236,7 +239,7 @@
     }
 
     .logo-img {
-      height: 48px;
+      height: 50px;
       width: auto;
       display: block;
     }
@@ -244,7 +247,7 @@
     .desktop-nav {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 24px;
     }
 
     .desktop-nav a {
@@ -257,14 +260,14 @@
 
     .desktop-nav a:hover,
     .desktop-nav a[aria-current="page"] {
-      color: var(--st-gold-hover);
+      color: var(--st-gold);
     }
 
     .header-cta {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 10px 18px;
+      padding: 11px 20px;
       background: var(--st-navy);
       color: var(--st-white);
       text-decoration: none;
@@ -276,7 +279,8 @@
     }
 
     .header-cta:hover {
-      background: var(--st-navy-soft);
+      background: var(--st-gold);
+      color: var(--st-navy-dark);
     }
 
     .mobile-menu {
@@ -305,11 +309,11 @@
       position: absolute;
       right: 0;
       top: 100%;
-      min-width: 220px;
+      min-width: 230px;
       background: var(--st-white);
       border: 1px solid var(--st-border);
       border-radius: var(--st-radius-sm);
-      box-shadow: var(--st-shadow-lg);
+      box-shadow: var(--st-shadow-hover);
       padding: 12px;
       display: flex;
       flex-direction: column;
@@ -324,82 +328,14 @@
       padding: 6px 8px;
     }
 
-    /* Sections & Typography */
-    .section-padding {
-      padding: 80px 0;
-    }
-
-    .section-heading {
-      max-width: 760px;
-      margin-bottom: 42px;
-    }
-
-    .section-eyebrow {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--st-gold);
-      margin-bottom: 10px;
-    }
-
-    .section-heading h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 3.2vw, 2.6rem);
-      line-height: 1.2;
-      color: var(--st-navy);
-      margin: 0 0 14px;
-    }
-
-    .section-heading p {
-      font-size: 0.98rem;
-      color: var(--st-muted);
-      margin: 0;
-    }
-
-    /* Buttons */
-    .btn-primary,
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 14px 24px;
-      border-radius: var(--st-radius-sm);
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: var(--st-transition);
-    }
-
-    .btn-primary {
-      background-color: var(--st-gold);
-      color: var(--st-navy-dark);
-      border: 2px solid var(--st-gold);
-    }
-
-    .btn-primary:hover {
-      background-color: var(--st-gold-hover);
-      border-color: var(--st-gold-hover);
-    }
-
-    .btn-secondary {
-      background-color: rgba(255, 255, 255, 0.1);
-      color: var(--st-white);
-      border: 2px solid rgba(255, 255, 255, 0.4);
-    }
-
-    .btn-secondary:hover {
-      background-color: var(--st-white);
-      color: var(--st-navy);
-      border-color: var(--st-white);
-    }
-
-    /* Hero */
+    /* =========================================
+       HERO: OVERLAY ON IMAGE + SMOOTH HOVER ZOOM
+    ========================================= */
     .hockey-hero {
       position: relative;
-      min-height: 76vh;
-      max-height: 780px;
+      width: 100%;
+      min-height: 82vh;
+      max-height: 820px;
       display: flex;
       align-items: center;
       overflow: hidden;
@@ -415,34 +351,58 @@
       object-fit: cover;
       object-position: center 25%;
       z-index: 1;
+      transform: scale(1);
+      transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hockey-hero:hover .hockey-hero-img {
+      transform: scale(1.04);
     }
 
     .hockey-hero-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        90deg,
-        rgba(9, 25, 35, 0.92) 0%,
-        rgba(16, 42, 58, 0.76) 55%,
-        rgba(9, 25, 35, 0.42) 100%
-      );
       z-index: 2;
+      background: linear-gradient(
+        95deg,
+        rgba(8, 22, 32, 0.92) 0%,
+        rgba(16, 42, 58, 0.78) 48%,
+        rgba(8, 22, 32, 0.32) 100%
+      );
+      transition: background 0.4s ease;
     }
 
     .hockey-hero-content {
       position: relative;
       z-index: 3;
-      max-width: 740px;
-      padding: 68px 20px;
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+
+    .hockey-hero-inner {
+      max-width: 700px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--st-gold);
+      margin-bottom: 12px;
     }
 
     .hockey-hero h1 {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(2.25rem, 4.6vw, 3.7rem);
+      font-size: clamp(2.4rem, 4.8vw, 3.9rem);
       line-height: 1.12;
       font-weight: 700;
       color: var(--st-white);
-      margin: 0 0 18px;
+      margin: 0 0 20px;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
     }
 
     .hockey-hero h1 span {
@@ -451,36 +411,109 @@
     }
 
     .hero-description {
-      font-size: clamp(0.98rem, 1.4vw, 1.12rem);
+      font-size: clamp(1rem, 1.4vw, 1.14rem);
       line-height: 1.75;
-      color: rgba(255, 255, 255, 0.92);
-      margin: 0 0 26px;
-      max-width: 640px;
+      color: rgba(255, 255, 255, 0.93);
+      margin: 0 0 30px;
+      max-width: 620px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 22px;
+      margin-bottom: 26px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 28px;
+      border-radius: var(--st-radius-sm);
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: var(--st-transition);
+    }
+
+    .btn-primary {
+      background-color: var(--st-gold);
+      color: var(--st-navy-dark);
+      border: 2px solid var(--st-gold);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--st-gold-hover);
+      border-color: var(--st-gold-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(198, 156, 70, 0.35);
+    }
+
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(6px);
+      color: var(--st-white);
+      border: 2px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--st-white);
+      color: var(--st-navy);
+      border-color: var(--st-white);
+      transform: translateY(-2px);
     }
 
     .hero-caption {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.75);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.8);
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
     }
 
-    /* Intro & Gallery */
+    /* =========================================
+       CONTENT SECTIONS
+    ========================================= */
+    .section-padding {
+      padding: 88px 0;
+    }
+
+    .section-heading {
+      max-width: 780px;
+      margin-bottom: 46px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+      line-height: 1.2;
+      color: var(--st-navy);
+      margin: 0 0 14px;
+    }
+
+    .section-heading p {
+      font-size: 1rem;
+      color: var(--st-muted);
+      margin: 0;
+    }
+
+    /* Intro & Image Cards with Hover Overlay */
     .hockey-intro {
       background-color: var(--st-white);
     }
 
     .intro-content {
-      max-width: 860px;
+      max-width: 880px;
     }
 
     .intro-content p {
-      font-size: 1rem;
+      font-size: 1.02rem;
       line-height: 1.85;
       color: var(--st-text);
       margin: 0 0 16px;
@@ -488,32 +521,43 @@
 
     .hockey-gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-      margin-top: 38px;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+      margin-top: 44px;
     }
 
     .gallery-card {
+      position: relative;
       margin: 0;
-      background: var(--st-bg-light);
-      border: 1px solid var(--st-border);
+      height: 340px;
       border-radius: var(--st-radius);
       overflow: hidden;
       box-shadow: var(--st-shadow);
+      background-color: var(--st-navy-dark);
     }
 
     .gallery-card img {
       width: 100%;
-      height: 260px;
+      height: 100%;
       object-fit: cover;
       object-position: center 20%;
       display: block;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
     }
 
     .gallery-card figcaption {
-      padding: 14px 18px;
-      font-size: 0.88rem;
-      color: var(--st-muted);
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 44px 22px 18px;
+      background: linear-gradient(180deg, rgba(8, 22, 32, 0) 0%, rgba(8, 22, 32, 0.92) 100%);
+      color: var(--st-white);
+      font-size: 0.92rem;
+      font-weight: 500;
+      line-height: 1.55;
     }
 
     /* Programmes */
@@ -523,7 +567,7 @@
 
     .programme-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
       gap: 24px;
     }
 
@@ -531,23 +575,30 @@
       background: var(--st-white);
       border: 1px solid var(--st-border);
       border-radius: var(--st-radius);
-      padding: 26px 22px;
+      padding: 28px 24px;
       box-shadow: var(--st-shadow);
       display: flex;
       flex-direction: column;
+      transition: var(--st-transition);
+    }
+
+    .programme-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--st-gold);
+      box-shadow: var(--st-shadow-hover);
     }
 
     .programme-number {
       font-size: 0.85rem;
       font-weight: 800;
       color: var(--st-gold);
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       margin-bottom: 8px;
     }
 
     .programme-card h3 {
       font-family: 'Playfair Display', serif;
-      font-size: 1.32rem;
+      font-size: 1.35rem;
       line-height: 1.3;
       color: var(--st-navy);
       margin: 0 0 10px;
@@ -561,7 +612,7 @@
 
     .programme-card ul {
       list-style: none;
-      padding: 14px 0 0;
+      padding: 16px 0 0;
       margin: auto 0 0;
       border-top: 1px solid var(--st-border);
     }
@@ -570,7 +621,7 @@
       position: relative;
       padding-left: 16px;
       font-size: 0.88rem;
-      margin-bottom: 7px;
+      margin-bottom: 8px;
       color: var(--st-text);
     }
 
@@ -589,26 +640,34 @@
 
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
     }
 
     .service-item {
       background: var(--st-bg-light);
       border-left: 4px solid var(--st-navy);
       border-radius: var(--st-radius-sm);
-      padding: 22px 20px;
+      padding: 24px 22px;
+      transition: var(--st-transition);
+    }
+
+    .service-item:hover {
+      background: var(--st-white);
+      border-left-color: var(--st-gold);
+      transform: translateY(-4px);
+      box-shadow: var(--st-shadow);
     }
 
     .service-item h3 {
-      font-size: 1.04rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: var(--st-navy);
       margin: 0 0 8px;
     }
 
     .service-item p {
-      font-size: 0.91rem;
+      font-size: 0.92rem;
       color: var(--st-muted);
       margin: 0;
     }
@@ -620,27 +679,34 @@
 
     .destination-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
     }
 
     .destination-card {
       background: var(--st-white);
       border: 1px solid rgba(16, 42, 58, 0.09);
       border-radius: var(--st-radius);
-      padding: 24px 20px;
+      padding: 26px 22px;
       box-shadow: var(--st-shadow);
+      transition: var(--st-transition);
+    }
+
+    .destination-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--st-gold);
+      box-shadow: var(--st-shadow-hover);
     }
 
     .destination-card h3 {
       font-family: 'Playfair Display', serif;
-      font-size: 1.32rem;
+      font-size: 1.35rem;
       color: var(--st-navy);
       margin: 0 0 8px;
     }
 
     .destination-card p {
-      font-size: 0.91rem;
+      font-size: 0.92rem;
       color: var(--st-muted);
       margin: 0;
     }
@@ -652,37 +718,44 @@
 
     .partner-types {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 14px;
-      margin-bottom: 34px;
+      margin-bottom: 36px;
     }
 
     .partner-types > div {
       background: var(--st-bg-light);
       border: 1px solid var(--st-border);
       border-radius: var(--st-radius-sm);
-      padding: 14px 16px;
+      padding: 15px 18px;
       font-size: 0.9rem;
       font-weight: 600;
       color: var(--st-navy);
+      transition: var(--st-transition);
+    }
+
+    .partner-types > div:hover {
+      border-color: var(--st-gold);
+      background: var(--st-white);
+      transform: translateY(-2px);
     }
 
     .partnership-statement {
       background: var(--st-navy);
       color: var(--st-white);
       border-radius: var(--st-radius);
-      padding: 32px 28px;
+      padding: 36px 32px;
     }
 
     .partnership-statement h3 {
       font-family: 'Playfair Display', serif;
-      font-size: 1.55rem;
+      font-size: 1.6rem;
       color: var(--st-gold);
-      margin: 0 0 10px;
+      margin: 0 0 12px;
     }
 
     .partnership-statement p {
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       color: rgba(255, 255, 255, 0.9);
       margin: 0 0 10px;
     }
@@ -697,27 +770,33 @@
 
     .advantage-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
     }
 
     .advantage-grid article {
       background: var(--st-white);
       border: 1px solid var(--st-border);
       border-radius: var(--st-radius);
-      padding: 22px 20px;
+      padding: 24px 22px;
       box-shadow: var(--st-shadow);
+      transition: var(--st-transition);
+    }
+
+    .advantage-grid article:hover {
+      transform: translateY(-4px);
+      border-color: var(--st-gold);
     }
 
     .advantage-grid h3 {
-      font-size: 1.02rem;
+      font-size: 1.04rem;
       font-weight: 700;
       color: var(--st-navy);
       margin: 0 0 8px;
     }
 
     .advantage-grid p {
-      font-size: 0.91rem;
+      font-size: 0.92rem;
       color: var(--st-muted);
       margin: 0;
     }
@@ -738,7 +817,8 @@
       background: var(--st-bg-light);
       border: 1px solid var(--st-border);
       border-radius: var(--st-radius-sm);
-      padding: 16px 20px;
+      padding: 18px 22px;
+      transition: var(--st-transition);
     }
 
     .faq-list details[open] {
@@ -748,38 +828,38 @@
     }
 
     .faq-list summary {
-      font-size: 0.96rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: var(--st-navy);
       cursor: pointer;
     }
 
     .faq-list p {
-      font-size: 0.92rem;
+      font-size: 0.93rem;
       color: var(--st-text);
-      margin: 10px 0 0;
+      margin: 12px 0 0;
     }
 
     /* CTA */
     .hockey-cta {
       background: linear-gradient(135deg, var(--st-navy-dark) 0%, var(--st-navy-soft) 100%);
       color: var(--st-white);
-      padding: 80px 0;
+      padding: 84px 0;
       text-align: center;
     }
 
     .hockey-cta h2 {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(1.85rem, 3.5vw, 2.7rem);
+      font-size: clamp(1.9rem, 3.5vw, 2.75rem);
       color: var(--st-white);
-      margin: 0 0 12px;
+      margin: 0 0 14px;
     }
 
     .hockey-cta p {
-      font-size: 0.98rem;
+      font-size: 1rem;
       color: rgba(255, 255, 255, 0.88);
       max-width: 680px;
-      margin: 0 auto 26px;
+      margin: 0 auto 28px;
     }
 
     .cta-actions {
@@ -863,18 +943,18 @@
     @media (max-width: 768px) {
       .section-padding,
       .hockey-cta {
-        padding: 56px 0;
+        padding: 60px 0;
       }
 
       .hockey-hero {
-        min-height: 68vh;
+        min-height: 72vh;
       }
 
       .hockey-hero-overlay {
         background: linear-gradient(
           180deg,
-          rgba(9, 25, 35, 0.78) 0%,
-          rgba(9, 25, 35, 0.92) 100%
+          rgba(8, 22, 32, 0.78) 0%,
+          rgba(8, 22, 32, 0.92) 100%
         );
       }
 
@@ -932,6 +1012,7 @@
 
 <main>
 
+  <!-- HERO: OVERLAY ON IMAGE -->
   <section class="hockey-hero">
     <img
       src="/images/sports-tourism/field-hockey/egypt-sports-tour-womens-hockey-lineup.webp"
@@ -942,20 +1023,23 @@
       height="900">
     <div class="hockey-hero-overlay"></div>
 
-    <div class="container hockey-hero-content">
-      <span class="section-eyebrow">SPORTS TOURISM · EGYPT</span>
-      <h1>International Field Hockey Tours <span>in Egypt</span></h1>
-      <p class="hero-description">
-        Team Travel, Training Camps, Tournaments & Sports Destination Management for International Hockey Clubs, Schools, Universities and Sporting Organisations.
-      </p>
-      <div class="hero-actions">
-        <a href="#partnership-enquiry" class="btn-primary">Explore Partnership Opportunities</a>
-        <a href="#our-services" class="btn-secondary">Discover Our Services</a>
+    <div class="hockey-hero-content">
+      <div class="hockey-hero-inner">
+        <span class="section-eyebrow">SPORTS TOURISM · EGYPT</span>
+        <h1>International Field Hockey Tours <span>in Egypt</span></h1>
+        <p class="hero-description">
+          Team Travel, Training Camps, Tournaments & Sports Destination Management for International Hockey Clubs, Schools, Universities and Sporting Organisations.
+        </p>
+        <div class="hero-actions">
+          <a href="#partnership-enquiry" class="btn-primary">Explore Partnership Opportunities</a>
+          <a href="#our-services" class="btn-secondary">Discover Our Services</a>
+        </div>
+        <div class="hero-caption">TripToDeal Travel Services · Egypt Destination Management</div>
       </div>
-      <div class="hero-caption">TripToDeal Travel Services · Egypt Destination Management</div>
     </div>
   </section>
 
+  <!-- CONTENT STARTS HERE -->
   <section class="hockey-intro section-padding">
     <div class="container">
       <div class="section-heading">
@@ -991,4 +1075,345 @@
 
         <figure class="gallery-card">
           <img
-            src="/images/sports-tourism/field-hockey/Youth-hockey-team-group-photo-during-a-sports-training-camp-
+            src="/images/sports-tourism/field-hockey/Youth-hockey-team-group-photo-during-a-sports-training-camp-in-Egypt_hero-section-egypt-pyramids-holiday-tour2.webp"
+            alt="Youth field hockey team group photo during a sports training camp and tour in Egypt"
+            width="800"
+            height="533"
+            loading="lazy">
+          <figcaption>International youth and school hockey delegations combining sport with Egyptian heritage.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-programmes section-padding" id="programmes">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-eyebrow">OUR SPECIALISATION</span>
+        <h2>International Hockey Programmes</h2>
+        <p>
+          Destination programmes developed around the sporting objectives, operational requirements and travel expectations of international hockey organisations.
+        </p>
+      </div>
+
+      <div class="programme-grid">
+        <article class="programme-card">
+          <span class="programme-number">01</span>
+          <h3>International Hockey Training Camps</h3>
+          <p>Coordinated destination arrangements for hockey teams seeking structured training blocks in Egypt.</p>
+          <ul>
+            <li>Team accommodation arrangements.</li>
+            <li>Training pitch scheduling and facility coordination.</li>
+            <li>Transportation between hotels and training venues.</li>
+            <li>Team meal and athletic catering arrangements.</li>
+            <li>Airport reception and transfers.</li>
+            <li>Optional leisure and cultural activities.</li>
+          </ul>
+        </article>
+
+        <article class="programme-card">
+          <span class="programme-number">02</span>
+          <h3>Hockey Tours & Sporting Exchanges</h3>
+          <p>International sporting visits combining team travel, competitive friendly matches and cultural exchange.</p>
+          <ul>
+            <li>Club and academy hockey tours.</li>
+            <li>School and university team visits.</li>
+            <li>Friendly match coordination with local clubs.</li>
+            <li>International sporting exchanges.</li>
+            <li>Youth development programmes.</li>
+            <li>Combined sports and cultural itineraries.</li>
+          </ul>
+        </article>
+
+        <article class="programme-card">
+          <span class="programme-number">03</span>
+          <h3>Tournament & Team Delegations</h3>
+          <p>Full operational execution for international tournament participants and organised delegations.</p>
+          <ul>
+            <li>Team and official accommodation.</li>
+            <li>Airport arrival and departure management.</li>
+            <li>Dedicated team and delegation transportation.</li>
+            <li>Hotel-to-venue transfer coordination.</li>
+            <li>Match-day logistics and group movement control.</li>
+            <li>Optional destination experiences.</li>
+          </ul>
+        </article>
+
+        <article class="programme-card">
+          <span class="programme-number">04</span>
+          <h3>Youth, School & University Hockey</h3>
+          <p>Educational and sporting travel programmes for young athletes and academic institutions.</p>
+          <ul>
+            <li>School hockey teams.</li>
+            <li>University and college delegations.</li>
+            <li>Youth hockey academies.</li>
+            <li>Student sporting programmes.</li>
+            <li>Coach and teacher arrangements.</li>
+            <li>Supervision-conscious group logistics.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-services section-padding" id="our-services">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-eyebrow">DESTINATION MANAGEMENT</span>
+        <h2>Complete Ground Operations. One Coordinated Destination Partner.</h2>
+        <p>We execute the local services required to support international sports travel and tournament programmes in Egypt.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-item">
+          <h3>Team Accommodation</h3>
+          <p>Hotel sourcing, reservations, rooming arrangements and group accommodation coordination based on operational requirements and budget.</p>
+        </article>
+
+        <article class="service-item">
+          <h3>Airport & Delegation Services</h3>
+          <p>Arrival coordination, airport reception, transfer arrangements and departure assistance for teams, coaches and officials.</p>
+        </article>
+
+        <article class="service-item">
+          <h3>Sports Transportation</h3>
+          <p>Organised ground transportation between hotels, training facilities, competition venues and scheduled destinations.</p>
+        </article>
+
+        <article class="service-item">
+          <h3>Training & Match Venue Coordination</h3>
+          <p>Local coordination with suitable sports facilities, pitches and sporting partners according to each programme's requirements.</p>
+        </article>
+
+        <article class="service-item">
+          <h3>Group & Event Operations</h3>
+          <p>End-to-end coordination of schedules, transportation movements, accommodation arrangements and local service providers.</p>
+        </article>
+
+        <article class="service-item">
+          <h3>Cultural & Educational Experiences</h3>
+          <p>Tailor-made experiences introducing international teams to Egypt's historical, cultural and educational attractions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-destination section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-eyebrow">DISCOVER EGYPT</span>
+        <h2>More Than a Sporting Trip</h2>
+        <p>Combine sporting commitments with the cultural richness and distinctive heritage of Egypt.</p>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card">
+          <h3>Cairo & Giza</h3>
+          <p>Discover the Pyramids of Giza, the Grand Egyptian Museum and the historic landmarks of Egypt's capital.</p>
+        </article>
+
+        <article class="destination-card">
+          <h3>Alexandria</h3>
+          <p>Explore Egypt's Mediterranean heritage, historic waterfront and cultural attractions.</p>
+        </article>
+
+        <article class="destination-card">
+          <h3>Luxor & Aswan</h3>
+          <p>Experience ancient Egyptian heritage through extraordinary temples, monuments and landscapes.</p>
+        </article>
+
+        <article class="destination-card">
+          <h3>The Red Sea</h3>
+          <p>Extend a sporting visit with optional leisure programmes and coastal experiences.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-partnership section-padding" id="partnership-enquiry">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-eyebrow">INTERNATIONAL B2B COOPERATION</span>
+        <h2>Building Partnerships Across the Global Sports Travel Industry</h2>
+        <p>We welcome cooperation with organisations seeking local destination management and ground operational support in Egypt.</p>
+      </div>
+
+      <div class="partner-types">
+        <div>International Field Hockey Clubs</div>
+        <div>National & Regional Sports Federations</div>
+        <div>International Sports Tour Operators</div>
+        <div>School & University Sports Departments</div>
+        <div>Hockey Academies & Youth Organisations</div>
+        <div>Sports Travel Management Companies</div>
+        <div>Tournament & Event Organisers</div>
+        <div>Educational & Multi-Sport Organisations</div>
+      </div>
+
+      <div class="partnership-statement">
+        <h3>Your Local Partner in Egypt.</h3>
+        <p>We believe successful international sports travel is built on trust, operational clarity and consistent local coordination.</p>
+        <p>Our approach is based on transparent communication, carefully coordinated services and tailor-made programmes developed around each partner's needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-advantage section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-eyebrow">THE TRIPTODEAL APPROACH</span>
+        <h2>Local Knowledge. Structured Operations. International Partnership.</h2>
+      </div>
+
+      <div class="advantage-grid">
+        <article>
+          <h3>Egypt-Based Expertise</h3>
+          <p>Local destination knowledge and operational coordination from our base in Egypt since 2009.</p>
+        </article>
+
+        <article>
+          <h3>A Genuine B2B DMC Model</h3>
+          <p>Ground operations and destination services for international travel and sports organisations.</p>
+        </article>
+
+        <article>
+          <h3>Tailor-Made Programmes</h3>
+          <p>Every itinerary is developed according to sporting objectives, group size and budget.</p>
+        </article>
+
+        <article>
+          <h3>Coordinated Ground Operations</h3>
+          <p>Accommodation, transportation and local services under one coordinated programme.</p>
+        </article>
+
+        <article>
+          <h3>Flexible B2B Cooperation</h3>
+          <p>Partnership arrangements designed around the commercial and operational needs of our clients.</p>
+        </article>
+
+        <article>
+          <h3>A Distinctive Destination</h3>
+          <p>Combining sporting programmes with Egypt's unique historical and cultural experiences.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-faq section-padding" id="faq">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+        <h2>International Hockey Travel to Egypt</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Can TripToDeal coordinate field hockey training camps in Egypt?</summary>
+          <p>Yes. We coordinate destination arrangements including accommodation, transportation and local sports facility scheduling based on each team's schedule and requirements.</p>
+        </details>
+
+        <details>
+          <summary>Do you arrange hockey tours for schools and universities?</summary>
+          <p>Yes. We develop tailor-made group programmes for schools, universities, academies and educational organisations, combining sporting arrangements with cultural experiences.</p>
+        </details>
+
+        <details>
+          <summary>Can international teams play friendly matches and tournaments in Egypt?</summary>
+          <p>Yes. We handle local fixture coordination, venue logistics and operational arrangements with suitable clubs, facilities and sporting partners.</p>
+        </details>
+
+        <details>
+          <summary>Does TripToDeal provide team accommodation and transportation?</summary>
+          <p>Yes. Hotel coordination, airport transfers, team transportation and local ground operations are among our core destination management services.</p>
+        </details>
+
+        <details>
+          <summary>Can sports travel companies work with TripToDeal?</summary>
+          <p>Yes. We welcome B2B cooperation with international sports travel companies, tour operators and organisations seeking local ground operations in Egypt.</p>
+        </details>
+
+        <details>
+          <summary>Can cultural visits be included in hockey programmes?</summary>
+          <p>Yes. Cultural and historical experiences can be integrated into the itinerary around the team's sporting schedule and available time.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="hockey-cta">
+    <div class="container">
+      <span class="section-eyebrow">LET'S WORK TOGETHER</span>
+      <h2>Let's Plan Your Next Hockey Programme in Egypt.</h2>
+      <p>
+        Your team's objectives. Our local destination expertise.
+        Tell us about your organisation, proposed dates, group size and sporting requirements.
+      </p>
+      <div class="cta-actions">
+        <a href="mailto:tamer@triptodeal.com?subject=International%20Hockey%20Programme%20in%20Egypt" class="btn-primary">
+          Discuss a Partnership
+        </a>
+        <a
+          href="https://wa.me/201144454404?text=Hello%20TripToDeal%2C%20I%20am%20interested%20in%20an%20international%20hockey%20programme%20in%20Egypt."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary">
+          Contact via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" aria-label="TripToDeal Home">
+          <img
+            src="/logo.png.webp"
+            alt="TripToDeal Travel Services"
+            width="180"
+            height="62"
+            loading="lazy">
+        </a>
+        <p>
+          TripToDeal Travel Services is an Egypt-based Destination Management Company specialising in inbound ground operations and tailor-made programmes for international travel partners and organised groups.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="/">Home</a>
+        <a href="/about/">About Us</a>
+        <a href="/egypt-programs/">Egypt Programs</a>
+        <a href="/sports-tourism/">Sports Tourism</a>
+        <a href="/partnership/">B2B Partnership</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Sports Travel</h3>
+        <a href="/sports-tourism/">Sports Tourism in Egypt</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Business Enquiries</h3>
+        <p>Cairo, Egypt</p>
+        <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
+        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
+        <a href="https://wa.me/201144454404">WhatsApp: +20 114 445 4404</a>
+        <a href="tel:+201551577131">+20 155 157 7131</a>
+        <a href="tel:+201551570796">+20 155 157 0796</a>
+        <a href="tel:+20237723274">+20 2 3772 3274</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 TripToDeal Travel Services. Established in 2009. All Rights Reserved.</p>
+      <p>Egypt Destination Management Company</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
