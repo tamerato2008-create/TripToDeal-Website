@@ -25,9 +25,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://raw.githubusercontent.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tour.css">
+  <link rel="stylesheet" href="/global.css">
 </head>
 <body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
   <header class="site-header">
     <div class="container nav">
       <a href="/" class="logo" aria-label="TripToDeal home">
@@ -35,23 +37,38 @@
           src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png"
           onerror="this.onerror=null;this.src='/images/triptodeal-logo.png'"
           alt="TripToDeal Travel Services"
-          width="220" height="72"
+          width="240" height="66"
           fetchpriority="high" decoding="async">
       </a>
-      <button class="menu-toggle" aria-label="Toggle main menu" aria-expanded="false" aria-controls="main-menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="main-menu" class="main-menu" aria-label="Main navigation">
+
+      <nav class="main-menu" aria-label="Main navigation">
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/about-us.html">About Us</a></li>
-          <li><a href="https://triptodeal.com/tours">Tours</a></li>
+          <li><a href="https://triptodeal.com/tours" class="active">Tours</a></li>
           <li><a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports</a></li>
           <li><a href="/partnership.html">Partnership</a></li>
           <li><a href="/contact-us.html">Contact</a></li>
           <li><a href="#enquire" class="nav-button">Enquire Now</a></li>
         </ul>
       </nav>
+
+      <details class="mobile-menu-details">
+        <summary class="mobile-menu-summary" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </summary>
+        <nav class="mobile-drawer" aria-label="Mobile navigation">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about-us.html">About Us</a></li>
+            <li><a href="https://triptodeal.com/tours">Tours</a></li>
+            <li><a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports</a></li>
+            <li><a href="/partnership.html">Partnership</a></li>
+            <li><a href="/contact-us.html">Contact</a></li>
+            <li><a href="#enquire" class="nav-button">Enquire Now</a></li>
+          </ul>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -141,27 +158,24 @@
       <div class="container">
         <span class="section-kicker">Photo Gallery</span>
         <h2 class="section-title">Scenes Along Cairo, Luxor & Aswan</h2>
-        <div class="highlights-grid">
-          <article class="highlight-card" style="background-image: url('https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Giza-Cairo/pyramids.webp');">
-            <span class="highlight-num">01</span>
-            <h3>Pyramids of Giza</h3>
-            <p>Giza Plateau · Cairo</p>
-          </article>
-          <article class="highlight-card" style="background-image: url('https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp');">
-            <span class="highlight-num">02</span>
-            <h3>Nile Cruise Sailing</h3>
-            <p>Luxor to Aswan</p>
-          </article>
-          <article class="highlight-card" style="background-image: url('https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-historic-egyptian-sacred-art-aswan-egypt-y252_hero-section-egypt-pyramids-holiday-tour2.webp');">
-            <span class="highlight-num">03</span>
-            <h3>Philae Temple</h3>
-            <p>Aswan Sanctuary</p>
-          </article>
-          <article class="highlight-card" style="background-image: url('https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Camel%20Tour%20in%20Aswan%20and%20luxor.webp');">
-            <span class="highlight-num">04</span>
-            <h3>Upper Egypt</h3>
-            <p>Luxor & Aswan</p>
-          </article>
+        <p class="section-intro">Easily replaceable gallery images for each leg of the journey.</p>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Giza-Cairo/pyramids.webp" alt="Pyramids of Giza near Cairo" width="600" height="420" loading="lazy" decoding="async">
+            <figcaption>Pyramids of Giza · Cairo</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp" alt="Nile cruise sailing between Luxor and Aswan" width="600" height="420" loading="lazy" decoding="async">
+            <figcaption>Nile Cruise · Luxor & Aswan</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-historic-egyptian-sacred-art-aswan-egypt-y252_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Temple in Aswan" width="600" height="420" loading="lazy" decoding="async">
+            <figcaption>Philae Temple · Aswan</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Camel%20Tour%20in%20Aswan%20and%20luxor.webp" alt="Upper Egypt scenery in Luxor and Aswan" width="600" height="420" loading="lazy" decoding="async">
+            <figcaption>Upper Egypt · Luxor & Aswan</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -335,36 +349,59 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a href="/" class="logo-footer">TRIPTO<span>DEAL</span></a>
-        <p>Destination Management · Inbound Travel · Egypt</p>
+  <footer class="global-footer">
+    <div class="container">
+      <div class="global-footer-main">
+        <div class="global-footer-brand">
+          <a href="/" class="footer-logo">
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png"
+                 onerror="this.onerror=null;this.src='/images/triptodeal-logo.png'"
+                 alt="TripToDeal Travel Services"
+                 width="220" height="62" loading="lazy" decoding="async">
+          </a>
+          <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
+          <a href="/about-us.html" class="footer-more">Discover TripToDeal →</a>
+        </div>
+
+        <div class="global-footer-column">
+          <h3>Discover</h3>
+          <a href="/">Home</a>
+          <a href="/about-us.html">About Us</a>
+          <a href="https://triptodeal.com/tours">Tours</a>
+          <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
+          <a href="/partnership.html">Partnership</a>
+          <a href="/contact-us.html">Contact Us</a>
+        </div>
+
+        <div class="global-footer-column">
+          <h3>Egypt Tours</h3>
+          <a href="https://triptodeal.com/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">8-Day Cairo, Luxor & Aswan Nile</a>
+          <a href="https://triptodeal.com/tours/egypt/cairo-alexandria-tour-package-7-days/">7-Day Cairo & Alexandria</a>
+          <a href="https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/">9-Day Nile, Luxor & Hurghada</a>
+          <a href="https://triptodeal.com/tours">All Egypt Tours</a>
+        </div>
+
+        <div class="global-footer-column global-footer-contact">
+          <h3>Contact Our Team</h3>
+          <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
+          <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
+          <div class="footer-phone-group">
+            <span>Mobile & WhatsApp</span>
+            <a href="tel:+201144454404">+20 114 445 4404</a>
+            <a href="https://wa.me/201144454404" target="_blank" rel="noopener noreferrer">WhatsApp Business ↗</a>
+          </div>
+          <a href="/contact-us.html" class="footer-contact-cta">Contact Us ↗</a>
+        </div>
       </div>
-      <nav class="footer-links">
-        <a href="/">Home</a>
-        <a href="/about-us.html">About Us</a>
-        <a href="https://triptodeal.com/tours">Tours</a>
-        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
-        <a href="/partnership.html">Partnership</a>
-        <a href="/contact-us.html">Contact</a>
-      </nav>
+
+      <div class="global-footer-bottom">
+        <p>© 2026 TripToDeal Travel Services. All Rights Reserved.</p>
+        <p>Inbound Travel & Destination Management – Egypt</p>
+        <a href="/contact-us.html">Business Enquiries</a>
+      </div>
     </div>
-    <div class="copyright">© 2026 TripToDeal. All rights reserved.</div>
   </footer>
 
-  <script>
-    (function () {
-      var toggle = document.querySelector('.menu-toggle');
-      var menu = document.getElementById('main-menu');
-      if (!toggle || !menu) return;
-      toggle.addEventListener('click', function () {
-        var expanded = this.getAttribute('aria-expanded') === 'true';
-        this.setAttribute('aria-expanded', String(!expanded));
-        menu.classList.toggle('is-open');
-      });
-    })();
-  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
