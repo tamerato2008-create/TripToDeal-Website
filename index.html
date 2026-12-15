@@ -26,42 +26,42 @@
   <meta property="og:title" content="Egypt DMC for International Tour Operators | TripToDeal">
   <meta property="og:description" content="Your trusted local destination partner in Egypt for inbound ground operations, tailor-made tours, Nile journeys, group travel and sports tourism.">
   <meta property="og:url" content="https://triptodeal.com/">
-  <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
+  <meta property="og:image" content="https://triptodeal.com/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Egypt DMC for International Tour Operators | TripToDeal">
   <meta name="twitter:description" content="Inbound ground operations, tailor-made tours, Nile cruises, group travel and sports tourism in Egypt.">
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
+  <meta name="twitter:image" content="https://triptodeal.com/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp">
 
   <!-- Fonts & Preconnects -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://raw.githubusercontent.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Preload LCP Hero Image -->
-  <link rel="preload" as="image" href="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp" fetchpriority="high">
 
   <!-- CSS -->
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/hero.css">
 
-  <!-- Calm Poetic Typography, Deep Gold & Contrast Polish -->
+  <!-- Clean Contrast & Logo Polish (No Hidden Elements on Load) -->
   <style>
     :root {
-      --gold-deep: #8c5a00;
-      --gold-rich: #a86c00;
+      --gold-deep: #7a4e00;
+      --gold-rich: #996200;
       --gold-warm-text: #f3c65f;
       --ink-dark: #15222b;
-      --ink-body: #2e3d47;
+      --ink-body: #25343f;
+      --ink-muted: #4b5d6b;
     }
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink-body);
-      line-height: 1.72;
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -70,116 +70,59 @@
       letter-spacing: -0.01em;
     }
 
-    h1 {
-      font-weight: 600;
+    .brand-logo {
+      background: transparent !important;
+      padding: 0 !important;
+      border: 0 !important;
+      box-shadow: none !important;
     }
 
-    .hero-content-area {
-      color: #f8fafc;
-      opacity: 1;
+    .brand-logo img,
+    .footer-logo img {
+      background: transparent !important;
+      mix-blend-mode: multiply;
+      object-fit: contain;
     }
 
-    .hero-eyebrow {
-      color: var(--gold-warm-text);
-      opacity: 1;
-      letter-spacing: 0.14em;
-      font-weight: 600;
+    .hero-eyebrow,
+    .eyebrow {
+      color: var(--gold-deep) !important;
+      opacity: 1 !important;
+      font-weight: 700;
     }
 
     .hero-content-area h1 em,
     .hero-content-area em {
-      color: var(--gold-warm-text);
+      color: var(--gold-rich) !important;
       font-style: italic;
-      opacity: 1;
+      opacity: 1 !important;
     }
 
-    .hero-content-area span,
-    .hero-trust-line span {
-      color: #edf2f7;
-      opacity: 1;
+    .hero-trust-line,
+    .hero-trust-line span,
+    .hero-trust-line strong {
+      color: var(--ink-dark) !important;
+      opacity: 1 !important;
     }
 
-    .eyebrow {
-      color: var(--gold-warm-text);
-      opacity: 1;
-      letter-spacing: 0.12em;
-    }
-
-    .eyebrow.dark-eyebrow {
-      color: var(--gold-deep);
-      opacity: 1;
-      font-weight: 700;
-    }
-
-    .intro-section p,
-    .services-section .section-heading p,
-    .service-card p,
-    .partnership-section p {
-      color: var(--ink-body);
-      opacity: 1;
-    }
-
-    .experience-number {
-      color: var(--gold-rich);
-      opacity: 1;
-      font-weight: 700;
-    }
-
+    .experience-number,
     .partnership-values .value-item span {
-      color: var(--gold-deep);
-      opacity: 1;
+      color: var(--gold-deep) !important;
+      opacity: 1 !important;
       font-weight: 700;
-    }
-
-    .contact-section p {
-      color: #edf2f7;
-      opacity: 1;
-    }
-
-    .global-footer,
-    .global-footer p,
-    .global-footer span {
-      color: #d6dee6;
-      opacity: 1;
     }
 
     .btn.btn-gold {
-      background-color: #b87900;
-      border-color: #b87900;
+      background-color: #996200;
+      border-color: #996200;
       color: #ffffff;
       font-weight: 600;
       opacity: 1;
-      transition: transform 0.35s ease, background-color 0.35s ease, box-shadow 0.35s ease;
     }
 
     .btn.btn-gold:hover {
-      background-color: #966200;
-      border-color: #966200;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(140, 90, 0, 0.25);
-    }
-
-    .program-card img,
-    .intro-image img,
-    .sports-photo img {
-      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.6s ease;
-    }
-
-    .program-card:hover img,
-    .intro-image:hover img,
-    .sports-photo:hover img {
-      transform: scale(1.035);
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+      background-color: #7a4e00;
+      border-color: #7a4e00;
     }
   </style>
 
@@ -193,7 +136,7 @@
     "@type": "TravelAgency",
     "name": "TripToDeal Travel Services",
     "url": "https://triptodeal.com/",
-    "logo": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png",
+    "logo": "https://triptodeal.com/images/triptodeal-logo.png",
     "foundingDate": "2009",
     "telephone": "+20-114-445-4404",
     "email": "info@triptodeal.com",
@@ -218,10 +161,10 @@
   <div class="container header-inner">
     <a class="brand" href="/" aria-label="TripToDeal Home">
       <span class="brand-logo">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png"
-             onerror="this.onerror=null;this.src='/images/triptodeal-logo.png'"
+        <img src="/images/triptodeal-logo.png"
+             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png'"
              alt="TripToDeal Travel Services Logo"
-             width="220" height="96"
+             width="180" height="72"
              fetchpriority="high" decoding="async">
       </span>
     </a>
@@ -229,19 +172,19 @@
     <nav class="desktop-nav" aria-label="Main navigation">
       <a href="/" class="nav-link active" aria-current="page">Home</a>
       <a href="/about-us.html" class="nav-link">About Us</a>
-      <a href="https://triptodeal.com/tours" class="nav-link">Tours</a>
+      <a href="/tours" class="nav-link">Tours</a>
       <details class="nav-dropdown">
         <summary class="nav-link">Sports</summary>
         <div class="nav-submenu">
-          <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/" class="nav-link">Field Hockey Tours in Egypt</a>
+          <a href="/images/sports-tourism/field-hockey-tours-egypt/" class="nav-link">Field Hockey Tours in Egypt</a>
           <a href="/#sports" class="nav-link">Sports Overview</a>
         </div>
       </details>
-      <a href="/#partnership" class="nav-link">Partnership</a>
+      <a href="/partnership.html" class="nav-link">Partnership</a>
       <a href="/contact-us.html" class="nav-link">Contact</a>
     </nav>
 
-    <a href="/contact-us.html" class="header-cta">Partner With Us <span aria-hidden="true">↗</span></a>
+    <a href="/partnership.html" class="header-cta">Partner With Us <span aria-hidden="true">↗</span></a>
 
     <details class="mobile-menu">
       <summary aria-label="Open navigation menu">
@@ -250,15 +193,15 @@
       <nav class="mobile-nav" aria-label="Mobile navigation">
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
-        <a href="https://triptodeal.com/tours">Tours</a>
+        <a href="/tours">Tours</a>
         <details class="mobile-submenu">
           <summary>Sports</summary>
-          <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours in Egypt</a>
+          <a href="/images/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours in Egypt</a>
           <a href="/#sports">Sports Overview</a>
         </details>
-        <a href="/#partnership">Partnership</a>
+        <a href="/partnership.html">Partnership</a>
         <a href="/contact-us.html">Contact</a>
-        <a href="/contact-us.html" class="mobile-nav-cta">Partner With Us</a>
+        <a href="/partnership.html" class="mobile-nav-cta">Partner With Us</a>
       </nav>
     </details>
   </div>
@@ -280,8 +223,8 @@
         Since 2009, TripToDeal has shaped unhurried, deeply memorable journeys across Egypt — blending warm hospitality and seamless ground care for international tour operators, schools, and sports teams.
       </p>
       <div class="hero-buttons">
-        <a href="https://triptodeal.com/tours" class="hero-btn hero-btn-primary">Explore Tours <span aria-hidden="true">→</span></a>
-        <a href="/contact-us.html" class="hero-btn hero-btn-outline">Become a Partner</a>
+        <a href="/tours" class="hero-btn hero-btn-primary">Explore Tours <span aria-hidden="true">→</span></a>
+        <a href="/partnership.html" class="hero-btn hero-btn-outline">Become a Partner</a>
       </div>
       <div class="hero-trust-line">
         <span><strong>2009</strong> Established</span>
@@ -294,10 +237,10 @@
   </div>
 
   <div class="hero-photo">
-    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp"
-         onerror="this.onerror=null;this.src='https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/egypt-sports-tour-womens-hockey-lineup.webp'"
+    <img src="/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp"
+         onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp'"
          alt="South African hockey team group tour organized by TripToDeal in Egypt"
-         width="1400" height="900"
+         width="1200" height="800"
          fetchpriority="high" decoding="async">
   </div>
 </section>
@@ -307,7 +250,7 @@
   <div class="container">
     <div class="section-heading intro-heading">
       <div>
-        <div class="eyebrow dark-eyebrow"><span></span> WHO WE ARE</div>
+        <div class="eyebrow"><span></span> WHO WE ARE</div>
         <h2>A Dedicated DMC. <span>Rooted in Egypt.</span></h2>
       </div>
       <div class="intro-description">
@@ -318,8 +261,8 @@
 
     <div class="intro-grid">
       <div class="intro-image">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp"
-             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=1200&q=80'"
+        <img src="/images/Nile%20tour%20luxor%20and%20Aswan.webp"
+             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp'"
              alt="Golden sunset over a serene Nile cruise sailing between Luxor and Aswan"
              width="800" height="500"
              loading="lazy" decoding="async">
@@ -329,7 +272,7 @@
         </div>
       </div>
       <div class="intro-content">
-        <div class="eyebrow dark-eyebrow"><span></span> OUR APPROACH</div>
+        <div class="eyebrow"><span></span> OUR APPROACH</div>
         <h3>Quiet elegance behind every journey in Egypt.</h3>
         <p>Our role is to care for the rhythm and detail on the ground. From serene Nile evenings and hand-selected stays to private transfers and heartfelt local hosting — we help partners plan with quiet confidence.</p>
         <div class="experience-line">
@@ -349,7 +292,7 @@
 <section class="services-section section-padding" id="services">
   <div class="container">
     <div class="section-heading centered-heading">
-      <div class="eyebrow dark-eyebrow"><span></span> WHAT WE DO</div>
+      <div class="eyebrow"><span></span> WHAT WE DO</div>
       <h2>Ground Operations. <span>Thoughtfully Coordinated.</span></h2>
       <p>The essential destination services international partners rely on to operate seamless travel programs in Egypt.</p>
     </div>
@@ -400,233 +343,19 @@
     </div>
 
     <div class="programs-grid">
-      <a href="https://triptodeal.com/tours/egypt/cairo-alexandria-tour-package-7-days/" class="program-card program-large">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/ancient-pyramid-details.webp"
-             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Giza-Cairo/pyramids.webp'"
-             alt="7-day Cairo and Alexandria tour package covering Giza Pyramids and Mediterranean coast"
+      <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/" class="program-card program-large">
+        <img src="/images/Nile%20tour%20luxor%20and%20Aswan.webp"
+             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp'"
+             alt="8-day All-Inclusive Cairo, Luxor and Aswan Nile Cruise tour package"
              width="800" height="500"
              loading="lazy" decoding="async">
         <div class="program-card-overlay"></div>
         <div class="program-card-content">
-          <span>01 / 7 DAYS · CAIRO & ALEXANDRIA</span>
-          <h3>Classic Egypt (7 Days)</h3>
-          <p>Giza Pyramids, Grand Egyptian Museum, historic Cairo, and sea-breeze evenings in Alexandria.</p>
-          <span class="program-link-text">View 7-Day Tour →</span>
+          <span>01 / 8 DAYS · ALL-INCLUSIVE*</span>
+          <h3>Cairo, Luxor & Aswan Nile Cruise</h3>
+          <p>3 nights in Cairo & 4 nights on a Nile cruise between Luxor and Aswan (All-Inclusive ground & cruise package).</p>
+          <span class="program-link-text">View 8-Day Itinerary →</span>
         </div>
       </a>
 
-      <a href="https://triptodeal.com/tours/egypt/cairo-nile-cruise-alexandria-8-days" class="program-card">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Nile%20tour%20luxor%20and%20Aswan.webp"
-             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-historic-egyptian-sacred-art-aswan-egypt-y252_hero-section-egypt-pyramids-holiday-tour2.webp'"
-             alt="8-day tour combining Cairo, Nile Cruise, and Alexandria"
-             width="600" height="450"
-             loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
-        <div class="program-card-content">
-          <span>02 / 8 DAYS · CAIRO, NILE & ALEX</span>
-          <h3>Cairo, Nile & Alexandria</h3>
-          <p>3 nights in Cairo, 3 nights aboard a Nile Cruise, and 1 night along Alexandria's coast.</p>
-          <span class="program-link-text">View 8-Day Tour →</span>
-        </div>
-      </a>
-
-      <a href="https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/tour" class="program-card">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Camel%20Tour%20in%20Aswan%20and%20luxor.webp"
-             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1582299863833-8755f8d99694?auto=format&fit=crop&w=900&q=80'"
-             alt="9-day Nile Cruise, Luxor, and Hurghada Red Sea tour"
-             width="600" height="450"
-             loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
-        <div class="program-card-content">
-          <span>03 / 9 DAYS · NILE, LUXOR & HURGHADA</span>
-          <h3>Nile, Luxor & Hurghada</h3>
-          <p>Ancient temples along the Nile paired with tranquil Red Sea sunsets in Hurghada.</p>
-          <span class="program-link-text">View 9-Day Tour →</span>
-        </div>
-      </a>
-
-      <a href="https://triptodeal.com/private-egypt-nile-cruise" class="program-card">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/philae-temple-explorer/philae-temple-isis-historic-egyptian-sacred-art-aswan-egypt-y252_hero-section-egypt-pyramids-holiday-tour2.webp"
-             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1588691515911-52913d5dfe6e?auto=format&fit=crop&w=900&q=80'"
-             alt="Private Egypt Nile Cruise experience"
-             width="600" height="450"
-             loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
-        <div class="program-card-content">
-          <span>04 / PRIVATE NILE JOURNEY</span>
-          <h3>Private Egypt Nile Cruise</h3>
-          <p>Intimate, unhurried river cruising through Upper Egypt with private guiding and transfers.</p>
-          <span class="program-link-text">Explore Nile Cruise →</span>
-        </div>
-      </a>
-
-      <a href="https://triptodeal.com/tours" class="program-card">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/Alexandria/alexandria-mediterranean.webp"
-             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/camel-path-giza.webp'"
-             alt="Coastal Mediterranean and bespoke Egypt tours"
-             width="600" height="450"
-             loading="lazy" decoding="async">
-        <div class="program-card-overlay"></div>
-        <div class="program-card-content">
-          <span>05 / ALL TOURS & BESPOKE ROUTES</span>
-          <h3>All Egypt Tours</h3>
-          <p>Full collection of cultural, coastal, Nile, and custom journeys across Egypt.</p>
-          <span class="program-link-text">Discover All Tours →</span>
-        </div>
-      </a>
-    </div>
-
-    <div class="programs-more">
-      <a href="https://triptodeal.com/tours" class="btn btn-dark">Explore All Tours →</a>
-    </div>
-  </div>
-</section>
-
-<!-- SPORTS -->
-<section class="sports-section art-sports-section" id="sports">
-  <div class="sports-overlay"></div>
-  <div class="container sports-content art-sports-content">
-    <div class="art-sports-panel">
-      <div class="art-kicker">SPECIALIZED DESTINATION MANAGEMENT</div>
-      <div class="art-line"></div>
-      <h2>Where Sport <span>Meets Discovery.</span></h2>
-      <p>Welcoming international sports clubs, schools, and teams to Egypt with smooth hospitality, training and match logistics, and inspiring cultural moments between games.</p>
-      <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/" class="btn btn-gold">FIELD HOCKEY TOURS IN EGYPT <span aria-hidden="true">↗</span></a>
-      <a href="/contact-us.html?subject=Sports%20Partnership" class="btn btn-dark">DEVELOP YOUR SPORTS PROGRAM <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="sports-photo">
-      <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">
-        <img src="https://triptodeal.com/images/sports-tourism/field-hockey/egypt-sports-tour-womens-hockey-lineup.webp"
-             onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/South%20Africa%20hockey%20tours%20Group%20to%20Egypt.webp'"
-             alt="Field hockey training camp and team gathering in Egypt with TripToDeal"
-             width="800" height="500"
-             loading="lazy" decoding="async">
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- PARTNERSHIP -->
-<section class="partnership-section section-padding" id="partnership">
-  <div class="container partnership-grid">
-    <div class="partnership-heading">
-      <div class="eyebrow dark-eyebrow"><span></span> B2B PARTNERSHIPS</div>
-      <h2>Your Egypt Partner. <span>On the Ground.</span></h2>
-    </div>
-    <div class="partnership-content">
-      <p>We partner with international tour operators, travel agencies, and educational institutions who value calm reliability, genuine care, and deep local roots in Egypt.</p>
-      <p>Whether you are crafting a signature Egypt tour or welcoming a special group — we listen closely first and shape every detail around your vision.</p>
-      <a href="/contact-us.html?subject=Egypt%20DMC%20Partnership" class="btn btn-dark">Start a Business Conversation →</a>
-    </div>
-  </div>
-  <div class="container partnership-values">
-    <div class="value-item"><span>01</span><strong>Local Destination Knowledge</strong></div>
-    <div class="value-item"><span>02</span><strong>Flexible Tour Coordination</strong></div>
-    <div class="value-item"><span>03</span><strong>B2B-Focused Communication</strong></div>
-    <div class="value-item"><span>04</span><strong>Partner-Oriented Approach</strong></div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="contact-section" id="contact">
-  <div class="container contact-inner">
-    <div class="eyebrow"><span></span> LET'S WORK TOGETHER</div>
-    <h2>Planning Egypt? <span>Let's Build It Together.</span></h2>
-    <p>Share your vision, dates, or group plans with us. We would love to listen and shape a journey your travelers will treasure.</p>
-    <div class="contact-actions">
-      <a href="/contact-us.html" class="btn btn-gold">Contact TripToDeal →</a>
-      <a href="mailto:tamer@triptodeal.com" class="contact-email">tamer@triptodeal.com</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="global-footer">
-  <div class="container">
-    <div class="global-footer-main">
-      <div class="global-footer-brand">
-        <a href="/" class="footer-logo">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/triptodeal-logo.png"
-               onerror="this.onerror=null;this.src='/images/triptodeal-logo.png'"
-               alt="TripToDeal Travel Services"
-               width="220" height="96"
-               loading="lazy" decoding="async">
-        </a>
-        <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
-        <a href="/about-us.html" class="footer-more">Discover TripToDeal →</a>
-        <div class="footer-socials">
-          <a href="https://www.facebook.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><span aria-hidden="true">f</span></a>
-          <a href="https://www.instagram.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><span aria-hidden="true">ig</span></a>
-          <a href="https://www.linkedin.com/in/tamer-abdelaal-25b8191a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
-        </div>
-      </div>
-
-      <div class="global-footer-column">
-        <h3>Discover</h3>
-        <a href="/">Home</a>
-        <a href="/about-us.html">About Us</a>
-        <a href="https://triptodeal.com/tours">Tours</a>
-        <a href="/#sports">Sports</a>
-        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
-        <a href="/#partnership">Partnerships</a>
-        <a href="/contact-us.html">Contact Us</a>
-      </div>
-
-      <div class="global-footer-column">
-        <h3>Egypt Tours</h3>
-        <a href="https://triptodeal.com/tours/egypt/cairo-alexandria-tour-package-7-days/">7-Day Cairo & Alexandria</a>
-        <a href="https://triptodeal.com/tours/egypt/cairo-nile-cruise-alexandria-8-days">8-Day Cairo, Nile & Alex</a>
-        <a href="https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/tour">9-Day Nile, Luxor & Hurghada</a>
-        <a href="https://triptodeal.com/private-egypt-nile-cruise">Private Egypt Nile Cruise</a>
-        <a href="https://triptodeal.com/tours">All Egypt Tours</a>
-        <a href="/#partnership">B2B Partnerships</a>
-      </div>
-
-      <div class="global-footer-column global-footer-contact">
-        <h3>Contact Our Team</h3>
-        <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
-        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
-        <div class="footer-phone-group">
-          <span>Mobile & WhatsApp</span>
-          <a href="tel:+201144454404">+20 114 445 4404</a>
-          <a href="https://wa.me/201144454404" target="_blank" rel="noopener noreferrer">WhatsApp Business ↗</a>
-          <a href="tel:+201551577131">+20 155 157 7131</a>
-          <a href="tel:+201551570796">+20 155 157 0796</a>
-          <span>Office Telephone</span>
-          <a href="tel:+20237723274">+20 2 3772 3274</a>
-        </div>
-        <a href="/contact-us.html" class="footer-contact-cta">Contact Us ↗</a>
-      </div>
-    </div>
-
-    <div class="global-footer-bottom">
-      <p>© 2026 TripToDeal Travel Services. All Rights Reserved.</p>
-      <p>Inbound Travel & Destination Management – Egypt</p>
-      <a href="/contact-us.html">Business Enquiries</a>
-    </div>
-  </div>
-</footer>
-
-<script defer>
-  document.addEventListener('DOMContentLoaded', function () {
-    if (!('IntersectionObserver' in window)) return;
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('is-visible');
-          observer.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.12 });
-
-    document.querySelectorAll('.section-heading, .service-card, .program-card, .intro-grid, .partnership-grid').forEach(el => {
-      el.classList.add('reveal');
-      observer.observe(el);
-    });
-  });
-</script>
-<script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
-</body>
-</html>
+      <a href="/tours/egypt/cairo-alexandria-tour-package-7-days/" class="program-
