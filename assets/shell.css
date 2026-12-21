@@ -1,0 +1,237 @@
+:root {
+  --tdd-navy: #0A1928;
+  --tdd-navy-2: #0F2437;
+  --tdd-cream: #FAF7F2;
+  --tdd-gold: #C6A46A;
+  --tdd-ink: #123347;
+  --tdd-muted: rgba(250, 247, 242, 0.76);
+}
+
+.tdd-container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+.tdd-topbar {
+  background: var(--tdd-navy);
+  color: rgba(250, 247, 242, 0.85);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  padding: 7px 0;
+}
+
+.tdd-topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tdd-topbar a {
+  color: var(--tdd-gold);
+  text-decoration: none;
+}
+
+.tdd-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--tdd-cream);
+  border-bottom: 1px solid rgba(10, 25, 40, 0.1);
+}
+
+.tdd-nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.tdd-logo-plate {
+  display: inline-flex;
+  align-items: center;
+  background: #FFFFFF;
+  padding: 6px 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(10, 25, 40, 0.08);
+}
+
+.tdd-logo-plate--lg {
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.tdd-logo-plate img {
+  display: block;
+  height: auto;
+}
+
+.tdd-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.tdd-nav a {
+  color: var(--tdd-ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.tdd-nav a:hover {
+  color: #8F6B2E;
+}
+
+.tdd-nav .tdd-nav-cta {
+  background: var(--tdd-navy);
+  color: #FFFFFF;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.tdd-menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(10, 25, 40, 0.2);
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.tdd-menu-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--tdd-navy);
+  margin: 4px 0;
+}
+
+.tdd-footer {
+  background: linear-gradient(180deg, var(--tdd-navy-2) 0%, var(--tdd-navy) 100%);
+  color: var(--tdd-cream);
+  padding: 64px 0 26px;
+}
+
+.tdd-footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(3, 1fr);
+  gap: 40px;
+  padding-bottom: 44px;
+}
+
+.tdd-footer-brand p {
+  margin: 16px 0 14px;
+  color: var(--tdd-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tdd-footer-more {
+  display: inline-block;
+  color: var(--tdd-gold);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.tdd-footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.tdd-footer-social a {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid rgba(250, 247, 242, 0.22);
+  color: var(--tdd-cream);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tdd-footer-col h3 {
+  margin: 0 0 16px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tdd-gold);
+}
+
+.tdd-footer-col a {
+  display: block;
+  color: rgba(250, 247, 242, 0.85);
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.tdd-footer-col a:hover {
+  color: var(--tdd-gold);
+}
+
+.tdd-footer-meta {
+  margin: 14px 0 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(250, 247, 242, 0.12);
+}
+
+.tdd-footer-meta span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tdd-gold);
+  margin-bottom: 6px;
+}
+
+.tdd-footer-btn {
+  display: inline-block !important;
+  border: 1px solid rgba(198, 164, 106, 0.65);
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.tdd-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+  border-top: 1px solid rgba(250, 247, 242, 0.14);
+  font-size: 13px;
+  color: rgba(250, 247, 242, 0.72);
+}
+
+.tdd-footer-bottom a {
+  color: var(--tdd-cream);
+  text-decoration: none;
+}
+
+@media (max-width: 960px) {
+  .tdd-footer-grid { grid-template-columns: 1fr 1fr; }
+  .tdd-menu-toggle { display: inline-block; }
+  .tdd-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: var(--tdd-cream);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 4%;
+    border-bottom: 1px solid rgba(10, 25, 40, 0.14);
+  }
+  .tdd-nav.is-open { display: flex; }
+}
+
+@media (max-width: 560px) {
+  .tdd-footer-grid { grid-template-columns: 1fr; }
+}
