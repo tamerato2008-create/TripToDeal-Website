@@ -1,302 +1,77 @@
-:root {
-  --tdd-navy: #0A1928;
-  --tdd-navy-2: #12283D;
-  --tdd-gold: #C6A46A;
-  --tdd-gold-dark: #6E4700;
-  --tdd-text: #FFFFFF;
-  --tdd-muted: rgba(255, 255, 255, 0.82);
-  --tdd-border: rgba(255, 255, 255, 0.14);
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e6e8ec;
 }
 
-.tdd-container {
-  width: min(1200px, 92%);
-  margin: 0 auto;
-}
-
-/* Topbar بسيط بلون موحد */
-.tdd-topbar {
-  background: var(--tdd-navy);
-  color: var(--tdd-muted);
+.topbar {
+  background: #0b1b2b;
+  color: #ffffff;
   font-size: 12px;
-  border-bottom: 1px solid var(--tdd-border);
 }
 
-.tdd-topbar-inner {
-  min-height: 36px;
+.topbar-inner,
+.nav-inner,
+.footer-grid,
+.footer-bottom {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 16px;
+}
+
+.topbar-inner {
+  min-height: 36px;
+}
+
+.nav-inner {
+  min-height: 76px;
   flex-wrap: wrap;
 }
 
-.tdd-topbar a {
-  color: var(--tdd-text);
-  text-decoration: none;
-  border-bottom: 1px solid rgba(198, 164, 106, 0.6);
-}
-
-/* Header هادي وبسيط */
-.tdd-header {
-  position: sticky;
-  top: 0;
-  z-index: 500;
-  background: var(--tdd-navy);
-  border-bottom: 1px solid var(--tdd-border);
-}
-
-.tdd-nav-wrap {
-  min-height: 78px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.tdd-logo {
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-  flex-shrink: 0;
-}
-
-.tdd-logo-plate {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: #FFFFFF;
-}
-
-.tdd-logo-plate img {
+.brand img {
   display: block;
-  height: 52px;
   width: auto;
-  max-width: 210px;
+  height: 52px;
   object-fit: contain;
 }
 
-/* Navigation بدون ألوان كثيرة */
-.tdd-nav {
+.main-nav,
+.footer-links {
   display: flex;
   align-items: center;
-  gap: 22px;
-}
-
-.tdd-nav a {
-  color: var(--tdd-text);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  white-space: nowrap;
-  padding: 8px 2px;
-}
-
-.tdd-nav a:hover,
-.tdd-nav a[aria-current="page"] {
-  color: var(--tdd-gold);
-}
-
-.tdd-nav .tdd-nav-cta {
-  padding: 10px 16px;
-  border-radius: 7px;
-  background: var(--tdd-gold);
-  color: var(--tdd-navy);
-  font-weight: 700;
-}
-
-.tdd-nav .tdd-nav-cta:hover {
-  color: var(--tdd-navy);
-  filter: brightness(1.05);
-}
-
-.tdd-menu-toggle {
-  display: none;
-  width: 44px;
-  height: 44px;
-  border-radius: 8px;
-  border: 1px solid var(--tdd-border);
-  background: transparent;
-  color: var(--tdd-text);
-  cursor: pointer;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.tdd-menu-toggle span {
-  width: 20px;
-  height: 2px;
-  background: currentColor;
-  display: block;
-}
-
-/* Footer بدون لوجو سفلي + لمس مريح للموبايل */
-.tdd-footer {
-  background: var(--tdd-navy);
-  color: var(--tdd-text);
-  padding: 56px 0 26px;
-  border-top: 1px solid var(--tdd-border);
-}
-
-.tdd-footer-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
-  gap: 32px;
-  margin-bottom: 36px;
-}
-
-.tdd-footer-title {
-  margin: 0 0 10px;
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--tdd-text);
-}
-
-.tdd-footer-brand p {
-  margin: 0 0 14px;
-  color: var(--tdd-muted);
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.tdd-footer-more {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--tdd-gold);
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 14px;
-}
-
-.tdd-footer-social {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 10px;
-}
-
-.tdd-footer-social a {
-  width: 44px;
-  height: 44px;
-  border-radius: 8px;
-  border: 1px solid var(--tdd-border);
-  color: var(--tdd-text);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.tdd-footer-social a:hover {
-  border-color: var(--tdd-gold);
-  color: var(--tdd-gold);
-}
-
-.tdd-footer-col h3 {
-  margin: 0 0 12px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--tdd-gold);
-}
-
-.tdd-footer-col a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 38px;
-  color: var(--tdd-muted);
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.tdd-footer-col a:hover {
-  color: var(--tdd-text);
-}
-
-.tdd-footer-btn {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 10px;
-  padding: 0 16px;
-  border-radius: 7px;
-  background: var(--tdd-gold);
-  color: var(--tdd-navy) !important;
-  font-weight: 700;
-}
-
-.tdd-footer-bottom {
-  padding-top: 18px;
-  border-top: 1px solid var(--tdd-border);
-  display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 13px;
-  color: var(--tdd-muted);
+  gap: 18px;
 }
 
-.tdd-footer-bottom a {
-  color: var(--tdd-text);
+.main-nav a,
+.footer-links a {
+  color: #0b1b2b;
   text-decoration: none;
-  border-bottom: 1px solid rgba(198, 164, 106, 0.6);
+  font-weight: 500;
 }
 
-/* تحسين التباين العام للصفحات المرتبطة بـ shell.css */
-.eyebrow.dark {
-  color: var(--tdd-gold-dark) !important;
+.nav-cta {
+  background: #0b1b2b;
+  color: #ffffff !important;
+  padding: 10px 16px;
+  border-radius: 6px;
 }
 
-.btn-wa {
-  background: #146C43 !important;
-  color: #FFFFFF !important;
+.site-footer {
+  background: #f6f7f9;
+  color: #0b1b2b;
+  padding: 32px 0 20px;
+  border-top: 1px solid #e6e8ec;
 }
 
-@media (max-width: 960px) {
-  .tdd-menu-toggle {
-    display: inline-flex;
-  }
-
-  .tdd-nav {
-    display: none;
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 100%;
-    background: var(--tdd-navy-2);
-    border-bottom: 1px solid var(--tdd-border);
-    padding: 16px 4%;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-  }
-
-  .tdd-nav.is-open {
-    display: flex;
-  }
-
-  .tdd-nav a {
-    min-height: 44px;
-    display: flex;
-    align-items: center;
-  }
-
-  .tdd-footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
+.footer-grid {
+  align-items: flex-start;
+  padding-bottom: 20px;
 }
 
-@media (max-width: 600px) {
-  .tdd-logo-plate img {
-    height: 46px;
-  }
-
-  .tdd-footer-grid {
-    grid-template-columns: 1fr;
-  }
+.footer-bottom {
+  border-top: 1px solid #e6e8ec;
+  padding-top: 14px;
+  font-size: 13px;
+  color: #4b5563;
 }
