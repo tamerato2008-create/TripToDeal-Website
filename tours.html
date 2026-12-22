@@ -25,6 +25,8 @@
   <meta property="og:description" content="Curated Egypt tours, Nile cruises, and tailor-made group programs coordinated on the ground in Egypt.">
   <meta property="og:url" content="https://triptodeal.com/tours.html">
   <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -45,9 +47,9 @@
       --cream: #FAF7F2;
       --soft: #F3EEE5;
       --gold: #C6A46A;
-      --gold-dark: #8F6B2E;
-      --muted: #4F6170;
-      --border: rgba(10, 25, 40, 0.12);
+      --gold-dark: #7A581E;
+      --muted: #465766;
+      --border: rgba(10, 25, 40, 0.14);
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -63,7 +65,7 @@
 
     .eyebrow {
       display: inline-block; font-size: 12px; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;
+      letter-spacing: 0.12em; text-transform: uppercase; color: #E2C692; margin-bottom: 10px;
     }
     .eyebrow.dark { color: var(--gold-dark); }
     .section-title {
@@ -91,18 +93,18 @@
       font-size: clamp(2.1rem, 4.4vw, 3.2rem);
       line-height: 1.15;
     }
-    .tours-hero p { margin: 0 0 20px; color: rgba(255,255,255,0.88); }
+    .tours-hero p { margin: 0 0 20px; color: rgba(255,255,255,0.9); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
     .hero-media {
       border-radius: 16px; overflow: hidden;
-      border: 1px solid rgba(198,164,106,0.35);
+      border: 1px solid rgba(198,164,106,0.4);
       aspect-ratio: 16 / 10;
     }
     .hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.88rem; color: rgba(255,255,255,0.82); }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.88rem; color: rgba(255,255,255,0.9); }
     .hero-pills span {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.22);
       padding: 6px 12px; border-radius: 999px;
     }
 
@@ -144,13 +146,13 @@
       display: inline-block; padding: 12px 20px; border-radius: 8px;
       text-decoration: none; font-weight: 700; font-size: 0.94rem;
     }
-    .btn-gold { background: var(--gold); color: var(--navy); }
-    .btn-wa { background: #1F9D55; color: #FFFFFF; }
-    .btn-outline { border: 1px solid rgba(255,255,255,0.4); color: #FFFFFF; }
+    .btn-gold { background: #D8B97D; color: var(--navy); }
+    .btn-wa { background: #15803D; color: #FFFFFF; }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.55); color: #FFFFFF; }
 
     .cta { background: var(--navy); color: #FFFFFF; padding: 64px 0; text-align: center; }
     .cta h2 { margin: 0 0 10px; font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
-    .cta p { max-width: 680px; margin: 0 auto 22px; color: rgba(255,255,255,0.85); }
+    .cta p { max-width: 680px; margin: 0 auto 22px; color: rgba(255,255,255,0.9); }
     .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
     @media (max-width: 900px) {
@@ -215,9 +217,9 @@
       <a href="/">Home</a>
       <a href="/about-us.html">About Us</a>
       <a href="/tours.html" aria-current="page">Tours</a>
-      <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+      <a href="/sports-tourism/field-hockey-tours-egypt/">Sports</a>
       <a href="/partnership.html">Partnership</a>
-      <a href="https://triptodeal.com/contact-us">Contact</a>
+      <a href="/contact-us">Contact</a>
       <a class="tdd-nav-cta" href="/partnership.html">Partner With Us ↗</a>
     </nav>
   </div>
@@ -236,7 +238,7 @@
       </p>
       <div class="hero-actions">
         <a href="#featured-tours" class="btn btn-gold">Explore Tour Portfolio →</a>
-        <a href="https://triptodeal.com/contact-us" class="btn btn-outline">Request Operator Quote</a>
+        <a href="/contact-us" class="btn btn-outline">Request Operator Quote</a>
       </div>
       <div class="hero-pills">
         <span>Since 2009 · Egypt Ground DMC</span>
@@ -413,7 +415,7 @@
     <p>Tell us your target dates, group profile, or desired itinerary — our team in Egypt will respond with clear options and competitive ground rates.</p>
     <div class="cta-actions">
       <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20proposal%20for%20Egypt%20tours." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Operations Desk ↗</a>
-      <a href="https://triptodeal.com/contact-us" class="btn btn-gold">Request Tour Proposal →</a>
+      <a href="/contact-us" class="btn btn-gold">Request Tour Proposal →</a>
       <a href="mailto:tamer@triptodeal.com" class="btn btn-outline">tamer@triptodeal.com</a>
     </div>
   </div>
@@ -440,9 +442,9 @@
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
         <a href="/tours.html">Tours</a>
-        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">Partnerships</a>
-        <a href="https://triptodeal.com/contact-us">Contact Us</a>
+        <a href="/contact-us">Contact Us</a>
       </div>
 
       <div class="tdd-footer-col">
@@ -451,7 +453,7 @@
         <a href="/tours/nile-cruises/">Nile Cruises</a>
         <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
         <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">B2B Partnerships</a>
       </div>
 
@@ -464,7 +466,7 @@
           <a href="tel:+201144454404">+20 114 445 4404</a>
           <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20to%20connect%20with%20operations." target="_blank" rel="noopener noreferrer">WhatsApp Operations Desk ↗</a>
         </div>
-        <a href="https://triptodeal.com/contact-us" class="tdd-footer-btn">Contact Us ↗</a>
+        <a href="/contact-us" class="tdd-footer-btn">Contact Us ↗</a>
       </div>
     </div>
 
@@ -477,8 +479,9 @@
 </footer>
 
 <script defer>
-  document.getElementById("year").textContent = new Date().getFullYear();
   (function () {
+    var yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
     var btn = document.querySelector('.tdd-menu-toggle');
     var nav = document.getElementById('tdd-main-menu');
     if (btn && nav) {
