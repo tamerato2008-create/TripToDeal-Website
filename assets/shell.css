@@ -50,6 +50,11 @@
   font-weight: 500;
 }
 
+.main-nav a:hover,
+.footer-links a:hover {
+  color: #334155;
+}
+
 .nav-cta {
   background: #0b1b2b;
   color: #ffffff !important;
