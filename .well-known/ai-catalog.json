@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "identifier": "https://triptodeal.com/.well-known/ai-catalog.json",
+  "entries": [
+    {
+      "identifier": "https://triptodeal.com/#dmc-catalog",
+      "title": "TripToDeal Egypt DMC",
+      "description": "B2B Egypt Destination Management Company since 2009: private tours, Nile cruises, educational groups, and field hockey sports tourism.",
+      "url": "https://triptodeal.com/",
+      "mediaType": "text/html",
+      "representativeQueries": [
+        "Egypt DMC for international tour operators",
+        "Nile cruise ground handling Egypt B2B",
+        "field hockey tours in Egypt",
+        "educational school trips Egypt"
+      ]
+    },
+    {
+      "identifier": "https://triptodeal.com/tours.html#catalog",
+      "title": "Egypt Tours & Itineraries Hub",
+      "description": "Curated multi-day Egypt tour packages, Nile cruises, and Red Sea extensions.",
+      "url": "https://triptodeal.com/tours.html",
+      "mediaType": "text/html",
+      "representativeQueries": [
+        "7 day Cairo Alexandria tour package",
+        "8 day Cairo Nile cruise Alexandria",
+        "9 day Nile cruise Luxor Hurghada"
+      ]
+    },
+    {
+      "identifier": "https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/#catalog",
+      "title": "Field Hockey Tours in Egypt",
+      "description": "Sports tourism logistics, training pitches, friendly fixtures, and cultural programs in Egypt.",
+      "url": "https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/",
+      "mediaType": "text/html",
+      "representativeQueries": [
+        "field hockey training camp Egypt",
+        "international hockey tour Egypt DMC"
+      ]
+    }
+  ]
+}
