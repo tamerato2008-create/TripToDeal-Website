@@ -1,13 +1,25 @@
 {
   "schemaVersion": "1.0",
+  "type": "catalog",
   "identifier": "https://triptodeal.com/.well-known/ai-catalog.json",
+  "displayName": "TripToDeal Egypt DMC",
+  "publisher": {
+    "name": "TripToDeal Travel Services",
+    "url": "https://triptodeal.com/"
+  },
   "entries": [
     {
+      "type": "entry",
       "identifier": "https://triptodeal.com/#dmc-catalog",
+      "displayName": "TripToDeal Egypt DMC",
       "title": "TripToDeal Egypt DMC",
       "description": "B2B Egypt Destination Management Company since 2009: private tours, Nile cruises, educational groups, and field hockey sports tourism.",
       "url": "https://triptodeal.com/",
       "mediaType": "text/html",
+      "publisher": {
+        "name": "TripToDeal Travel Services",
+        "url": "https://triptodeal.com/"
+      },
       "representativeQueries": [
         "Egypt DMC for international tour operators",
         "Nile cruise ground handling Egypt B2B",
@@ -16,11 +28,17 @@
       ]
     },
     {
+      "type": "entry",
       "identifier": "https://triptodeal.com/tours.html#catalog",
+      "displayName": "Egypt Tours & Itineraries Hub",
       "title": "Egypt Tours & Itineraries Hub",
       "description": "Curated multi-day Egypt tour packages, Nile cruises, and Red Sea extensions.",
       "url": "https://triptodeal.com/tours.html",
       "mediaType": "text/html",
+      "publisher": {
+        "name": "TripToDeal Travel Services",
+        "url": "https://triptodeal.com/"
+      },
       "representativeQueries": [
         "7 day Cairo Alexandria tour package",
         "8 day Cairo Nile cruise Alexandria",
@@ -28,11 +46,17 @@
       ]
     },
     {
+      "type": "entry",
       "identifier": "https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/#catalog",
+      "displayName": "Field Hockey Tours in Egypt",
       "title": "Field Hockey Tours in Egypt",
       "description": "Sports tourism logistics, training pitches, friendly fixtures, and cultural programs in Egypt.",
       "url": "https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/",
       "mediaType": "text/html",
+      "publisher": {
+        "name": "TripToDeal Travel Services",
+        "url": "https://triptodeal.com/"
+      },
       "representativeQueries": [
         "field hockey training camp Egypt",
         "international hockey tour Egypt DMC"
