@@ -1,44 +1,13 @@
 {
   "specVersion": "0.1",
+  "version": "1.0.0",
   "name": "TripToDeal Travel Services",
-  "description": "Egypt Destination Management Company (DMC) providing inbound ground operations, Nile cruises, group travel, educational tours, and sports tourism.",
-  "url": "https://triptodeal.com/",
   "entries": [
     {
       "id": "home",
-      "title": "TripToDeal Egypt DMC",
-      "url": "https://triptodeal.com/",
-      "description": "Inbound ground operations, tailor-made Egypt tours, Nile cruises, group travel, and sports tourism."
-    },
-    {
-      "id": "about",
-      "title": "About TripToDeal",
-      "url": "https://triptodeal.com/about-us.html",
-      "description": "Established Egypt DMC since 2009."
-    },
-    {
-      "id": "tours",
-      "title": "Egypt Tours",
-      "url": "https://triptodeal.com/tours.html",
-      "description": "Classic Egypt itineraries, Nile cruises, and group programmes."
-    },
-    {
-      "id": "field-hockey-tours",
-      "title": "Field Hockey Tours in Egypt",
-      "url": "https://triptodeal.com/sports-tourism/field-hockey-tours-egypt/",
-      "description": "Team travel, training camps, tournaments, and sports destination management."
-    },
-    {
-      "id": "partnership",
-      "title": "B2B Partnership",
-      "url": "https://triptodeal.com/partnership.html",
-      "description": "Ground contracting and partnerships for international tour operators."
-    },
-    {
-      "id": "contact",
-      "title": "Contact TripToDeal",
-      "url": "https://triptodeal.com/contact-us.html",
-      "description": "Cairo operations desk, WhatsApp, and inquiry form."
+      "type": "page",
+      "displayName": "TripToDeal Egypt DMC",
+      "url": "https://triptodeal.com/"
     }
   ]
 }
