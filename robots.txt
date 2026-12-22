@@ -2,11 +2,17 @@
 User-agent: *
 Allow: /
 
-# Explicitly allow AI Crawlers to read the site
+# Explicitly allow AI crawlers & search assistants
 User-agent: GPTBot
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-Web
@@ -17,6 +23,13 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# AI & Agent Reference Files (informational; robots.txt standard parses Sitemap directives)
+# LLM-Index: https://triptodeal.com/llms.txt
+# LLM-Full: https://triptodeal.com/llms-full.txt
 
 # Sitemap Location
 Sitemap: https://triptodeal.com/sitemap.xml
