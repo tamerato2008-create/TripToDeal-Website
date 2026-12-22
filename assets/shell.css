@@ -1,9 +1,10 @@
 :root {
   --tdd-navy: #0A1928;
-  --tdd-navy-2: #132A40;
+  --tdd-navy-2: #12283D;
   --tdd-gold: #C6A46A;
+  --tdd-gold-dark: #6E4700;
   --tdd-text: #FFFFFF;
-  --tdd-muted: rgba(255, 255, 255, 0.78);
+  --tdd-muted: rgba(255, 255, 255, 0.82);
   --tdd-border: rgba(255, 255, 255, 0.14);
 }
 
@@ -12,8 +13,9 @@
   margin: 0 auto;
 }
 
+/* Topbar بسيط بلون موحد */
 .tdd-topbar {
-  background: #07121D;
+  background: var(--tdd-navy);
   color: var(--tdd-muted);
   font-size: 12px;
   border-bottom: 1px solid var(--tdd-border);
@@ -29,10 +31,12 @@
 }
 
 .tdd-topbar a {
-  color: var(--tdd-gold);
+  color: var(--tdd-text);
   text-decoration: none;
+  border-bottom: 1px solid rgba(198, 164, 106, 0.6);
 }
 
+/* Header هادي وبسيط */
 .tdd-header {
   position: sticky;
   top: 0;
@@ -42,11 +46,11 @@
 }
 
 .tdd-nav-wrap {
-  min-height: 72px;
+  min-height: 78px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
 }
 
 .tdd-logo {
@@ -59,23 +63,24 @@
 .tdd-logo-plate {
   display: inline-flex;
   align-items: center;
-  padding: 4px 8px;
+  padding: 5px 10px;
   border-radius: 8px;
   background: #FFFFFF;
 }
 
 .tdd-logo-plate img {
   display: block;
-  height: 40px;
+  height: 52px;
   width: auto;
-  max-width: 170px;
+  max-width: 210px;
   object-fit: contain;
 }
 
+/* Navigation بدون ألوان كثيرة */
 .tdd-nav {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
 }
 
 .tdd-nav a {
@@ -84,6 +89,7 @@
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
+  padding: 8px 2px;
 }
 
 .tdd-nav a:hover,
@@ -92,17 +98,22 @@
 }
 
 .tdd-nav .tdd-nav-cta {
-  padding: 9px 14px;
+  padding: 10px 16px;
   border-radius: 7px;
   background: var(--tdd-gold);
   color: var(--tdd-navy);
   font-weight: 700;
 }
 
+.tdd-nav .tdd-nav-cta:hover {
+  color: var(--tdd-navy);
+  filter: brightness(1.05);
+}
+
 .tdd-menu-toggle {
   display: none;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 8px;
   border: 1px solid var(--tdd-border);
   background: transparent;
@@ -121,10 +132,11 @@
   display: block;
 }
 
+/* Footer بدون لوجو سفلي + لمس مريح للموبايل */
 .tdd-footer {
   background: var(--tdd-navy);
   color: var(--tdd-text);
-  padding: 56px 0 24px;
+  padding: 56px 0 26px;
   border-top: 1px solid var(--tdd-border);
 }
 
@@ -138,6 +150,7 @@
 .tdd-footer-title {
   margin: 0 0 10px;
   font-size: 20px;
+  font-weight: 700;
   color: var(--tdd-text);
 }
 
@@ -145,7 +158,43 @@
   margin: 0 0 14px;
   color: var(--tdd-muted);
   font-size: 14px;
-  line-height: 1.65;
+  line-height: 1.7;
+}
+
+.tdd-footer-more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--tdd-gold);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.tdd-footer-social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tdd-footer-social a {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid var(--tdd-border);
+  color: var(--tdd-text);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tdd-footer-social a:hover {
+  border-color: var(--tdd-gold);
+  color: var(--tdd-gold);
 }
 
 .tdd-footer-col h3 {
@@ -157,11 +206,12 @@
 }
 
 .tdd-footer-col a {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
   color: var(--tdd-muted);
   text-decoration: none;
   font-size: 14px;
-  margin-bottom: 8px;
 }
 
 .tdd-footer-col a:hover {
@@ -169,9 +219,11 @@
 }
 
 .tdd-footer-btn {
-  display: inline-block;
-  margin-top: 8px;
-  padding: 10px 14px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 0 16px;
   border-radius: 7px;
   background: var(--tdd-gold);
   color: var(--tdd-navy) !important;
@@ -190,8 +242,19 @@
 }
 
 .tdd-footer-bottom a {
-  color: var(--tdd-gold);
+  color: var(--tdd-text);
   text-decoration: none;
+  border-bottom: 1px solid rgba(198, 164, 106, 0.6);
+}
+
+/* تحسين التباين العام للصفحات المرتبطة بـ shell.css */
+.eyebrow.dark {
+  color: var(--tdd-gold-dark) !important;
+}
+
+.btn-wa {
+  background: #146C43 !important;
+  color: #FFFFFF !important;
 }
 
 @media (max-width: 960px) {
@@ -210,11 +273,17 @@
     padding: 16px 4%;
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
+    gap: 8px;
   }
 
   .tdd-nav.is-open {
     display: flex;
+  }
+
+  .tdd-nav a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
   }
 
   .tdd-footer-grid {
@@ -223,6 +292,10 @@
 }
 
 @media (max-width: 600px) {
+  .tdd-logo-plate img {
+    height: 46px;
+  }
+
   .tdd-footer-grid {
     grid-template-columns: 1fr;
   }
