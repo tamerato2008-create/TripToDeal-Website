@@ -59,9 +59,62 @@
       color: var(--navy);
       line-height: 1.65;
     }
-    .container { width: min(1200px, 92%); margin: 0 auto; }
+    .tdd-container, .container { width: min(1200px, 92%); margin: 0 auto; }
     .section { padding: 64px 0; }
     .section-soft { background: var(--soft); }
+
+    .tdd-topbar {
+      background: var(--navy);
+      color: #F4F6F8;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+    }
+    .tdd-topbar-inner {
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tdd-topbar a {
+      color: #FFF0CC;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+      font-weight: 800;
+    }
+    .tdd-topbar a:hover,
+    .tdd-topbar a:focus-visible {
+      color: #FFFFFF;
+      outline: 2px solid #FFF0CC;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    .tdd-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+    .tdd-nav-wrap {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .tdd-logo { display: inline-flex; align-items: center; text-decoration: none; }
+    .tdd-logo-plate img { display: block; width: auto; height: 48px; object-fit: contain; }
+    .tdd-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .tdd-nav a { color: var(--navy); text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap; }
+    .tdd-nav a:hover { color: var(--gold-dark); }
+    .tdd-nav a.tdd-nav-cta { background: var(--navy); color: #FFFFFF; padding: 10px 16px; border-radius: 8px; }
+    .tdd-menu-toggle { display: none; background: transparent; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+    .tdd-menu-toggle span { display: block; width: 20px; height: 2px; background: var(--navy); margin: 4px 0; }
 
     .eyebrow {
       display: inline-block; font-size: 12px; font-weight: 800;
@@ -155,8 +208,25 @@
     .cta p { max-width: 680px; margin: 0 auto 22px; color: rgba(255,255,255,0.9); }
     .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
+    .tdd-footer { background: var(--soft); color: var(--navy); border-top: 1px solid var(--border); padding: 48px 0 24px; }
+    .tdd-footer-grid { display: grid; grid-template-columns: 1.25fr repeat(3, 1fr); gap: 28px; padding-bottom: 30px; }
+    .tdd-footer-brand p { margin: 0 0 12px; color: var(--muted); font-size: 14px; max-width: 360px; }
+    .tdd-footer-more { display: inline-block; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: none; margin-bottom: 14px; }
+    .tdd-footer-social { display: flex; gap: 8px; }
+    .tdd-footer-social a { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--border); background: #FFFFFF; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 700; }
+    .tdd-footer-col h3 { margin: 0 0 12px; font-size: 14px; font-weight: 800; }
+    .tdd-footer-col a { display: block; color: var(--muted); text-decoration: none; font-size: 13.5px; line-height: 1.95; }
+    .tdd-footer-meta { margin-top: 10px; display: flex; flex-direction: column; }
+    .tdd-footer-meta span { font-size: 12px; font-weight: 700; color: var(--navy); }
+    .tdd-footer-btn { display: inline-block; margin-top: 12px; background: var(--navy); color: #FFFFFF !important; padding: 9px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .tdd-footer-bottom { border-top: 1px solid var(--border); padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+    .tdd-footer-bottom a { color: var(--navy); text-decoration: none; font-weight: 600; }
+
     @media (max-width: 900px) {
-      .tours-hero-grid { grid-template-columns: 1fr; }
+      .tdd-menu-toggle { display: inline-block; }
+      .tdd-nav { display: none; width: 100%; padding: 14px 0 18px; flex-direction: column; align-items: flex-start; }
+      .tdd-nav.is-open { display: flex; }
+      .tours-hero-grid, .tdd-footer-grid { grid-template-columns: 1fr; }
     }
   </style>
 
@@ -189,7 +259,6 @@
 
 <body data-shell-slot>
 
-<!-- HEADER_SLOT -->
 <div class="tdd-topbar" role="complementary" aria-label="Announcement">
   <div class="tdd-container tdd-topbar-inner">
     <span>EGYPT INBOUND TRAVEL & DESTINATION MANAGEMENT</span>
@@ -224,7 +293,6 @@
     </nav>
   </div>
 </header>
-<!-- /HEADER_SLOT -->
 
 <main>
 
@@ -423,7 +491,6 @@
 
 </main>
 
-<!-- FOOTER_SLOT -->
 <footer class="tdd-footer">
   <div class="tdd-container">
     <div class="tdd-footer-grid">
@@ -509,7 +576,6 @@
     });
   })();
 </script>
-<!-- /FOOTER_SLOT -->
 
 <script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
 </body>
