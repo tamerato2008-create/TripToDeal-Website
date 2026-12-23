@@ -4,8 +4,8 @@
   --tdd-cream: #FAF7F2;
   --tdd-soft: #F3EEE5;
   --tdd-gold: #C6A46A;
-  --tdd-gold-dark: #8F6B2E;
-  --tdd-muted: #4F6170;
+  --tdd-gold-dark: #6E4B12;
+  --tdd-muted: #3F5160;
   --tdd-border: rgba(10, 25, 40, 0.14);
 }
 
@@ -26,7 +26,7 @@
 /* Topbar */
 .tdd-topbar {
   background: var(--tdd-navy);
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.94);
   font-size: 12px;
   letter-spacing: 0.05em;
 }
@@ -41,8 +41,16 @@
 }
 
 .tdd-topbar a {
-  color: var(--tdd-gold);
-  text-decoration: none;
+  color: #FFF0CC;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+
+.tdd-topbar a:hover,
+.tdd-topbar a:focus-visible {
+  color: #FFFFFF;
 }
 
 /* Header */
