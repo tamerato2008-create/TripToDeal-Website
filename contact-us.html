@@ -114,32 +114,29 @@
     .tdd-menu-toggle { display: none; background: transparent; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
     .tdd-menu-toggle span { display: block; width: 20px; height: 2px; background: var(--navy); margin: 4px 0; }
 
+    /* Calm, zero-image architectural header banner for instant LCP */
     .contact-banner {
-      position: relative;
-      background: var(--navy);
-      color: #FFFFFF;
-      padding: 84px 0;
-      overflow: hidden;
+      background: linear-gradient(180deg, #F3EEE5 0%, #FAF7F2 100%);
+      color: var(--navy);
+      padding: 60px 0 46px;
+      border-bottom: 1px solid var(--border);
     }
-    .contact-banner img {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; opacity: 0.28;
-    }
-    .contact-banner-inner { position: relative; z-index: 2; max-width: 740px; }
+    .contact-banner-inner { max-width: 760px; }
     .eyebrow {
       display: inline-block; font-size: 12px; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; color: #E2C692; margin-bottom: 10px;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 10px;
     }
     .eyebrow.dark { color: var(--gold-dark); }
     .contact-banner h1 {
       margin: 0 0 12px;
       font-family: 'Playfair Display', serif;
-      font-size: clamp(2.1rem, 4.5vw, 3.3rem);
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
       line-height: 1.15;
+      color: var(--navy);
     }
-    .contact-banner p { margin: 0; color: rgba(255,255,255,0.92); font-size: 1.05rem; }
+    .contact-banner p { margin: 0; color: var(--muted); font-size: 1.05rem; max-width: 680px; }
 
-    .contact-wrapper { padding: 68px 0; background: var(--cream); }
+    .contact-wrapper { padding: 56px 0 68px; background: var(--cream); }
     .contact-layout {
       display: grid;
       grid-template-columns: 1fr 1.2fr;
@@ -152,7 +149,7 @@
       color: #FFFFFF;
       padding: 36px;
       border-radius: 16px;
-      box-shadow: 0 14px 34px rgba(10, 25, 40, 0.14);
+      box-shadow: 0 14px 34px rgba(10, 25, 40, 0.12);
     }
     .contact-info h2 {
       margin: 0 0 22px;
@@ -344,8 +341,6 @@
 
 <main>
   <section class="contact-banner">
-    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp"
-         alt="Nile corridor in Aswan" width="1600" height="600" fetchpriority="high" decoding="async">
     <div class="container contact-banner-inner">
       <span class="eyebrow">Cairo Operations Desk · Since 2009</span>
       <h1>Contact Us</h1>
