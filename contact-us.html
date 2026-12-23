@@ -25,6 +25,8 @@
   <meta property="og:description" content="Connect with our Cairo operations desk for B2B contracts, custom Egypt routing, Nile cruises, and sports tours.">
   <meta property="og:url" content="https://triptodeal.com/contact-us">
   <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -45,9 +47,9 @@
       --cream: #FAF7F2;
       --soft: #F3EEE5;
       --gold: #C6A46A;
-      --gold-dark: #8F6B2E;
-      --muted: #4F6170;
-      --border: rgba(10, 25, 40, 0.12);
+      --gold-dark: #7A581E;
+      --muted: #465766;
+      --border: rgba(10, 25, 40, 0.14);
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -57,7 +59,60 @@
       color: var(--navy);
       line-height: 1.65;
     }
-    .container { width: min(1200px, 92%); margin: 0 auto; }
+    .tdd-container, .container { width: min(1200px, 92%); margin: 0 auto; }
+
+    .tdd-topbar {
+      background: var(--navy);
+      color: #F4F6F8;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+    }
+    .tdd-topbar-inner {
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tdd-topbar a {
+      color: #FFF0CC !important;
+      text-decoration: underline !important;
+      text-decoration-thickness: 2px !important;
+      text-underline-offset: 4px !important;
+      font-weight: 800;
+    }
+    .tdd-topbar a:hover,
+    .tdd-topbar a:focus-visible {
+      color: #FFFFFF !important;
+      outline: 2px solid #FFF0CC;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    .tdd-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+    .tdd-nav-wrap {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .tdd-logo { display: inline-flex; align-items: center; text-decoration: none; }
+    .tdd-logo-plate img { display: block; width: auto; height: 48px; object-fit: contain; }
+    .tdd-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .tdd-nav a { color: var(--navy); text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap; }
+    .tdd-nav a:hover { color: var(--gold-dark); }
+    .tdd-nav a.tdd-nav-cta { background: var(--navy); color: #FFFFFF; padding: 10px 16px; border-radius: 8px; }
+    .tdd-menu-toggle { display: none; background: transparent; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+    .tdd-menu-toggle span { display: block; width: 20px; height: 2px; background: var(--navy); margin: 4px 0; }
 
     .contact-banner {
       position: relative;
@@ -73,7 +128,7 @@
     .contact-banner-inner { position: relative; z-index: 2; max-width: 740px; }
     .eyebrow {
       display: inline-block; font-size: 12px; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;
+      letter-spacing: 0.12em; text-transform: uppercase; color: #E2C692; margin-bottom: 10px;
     }
     .eyebrow.dark { color: var(--gold-dark); }
     .contact-banner h1 {
@@ -82,7 +137,7 @@
       font-size: clamp(2.1rem, 4.5vw, 3.3rem);
       line-height: 1.15;
     }
-    .contact-banner p { margin: 0; color: rgba(255,255,255,0.9); font-size: 1.05rem; }
+    .contact-banner p { margin: 0; color: rgba(255,255,255,0.92); font-size: 1.05rem; }
 
     .contact-wrapper { padding: 68px 0; background: var(--cream); }
     .contact-layout {
@@ -102,46 +157,46 @@
     .contact-info h2 {
       margin: 0 0 22px;
       padding-bottom: 14px;
-      border-bottom: 1px solid rgba(255,255,255,0.14);
+      border-bottom: 1px solid rgba(255,255,255,0.16);
       font-family: 'Playfair Display', serif;
       font-size: 1.7rem;
     }
     .info-item { margin-bottom: 22px; }
     .info-item:last-child { margin-bottom: 0; }
     .info-item > strong {
-      display: block; color: var(--gold); font-size: 11px;
+      display: block; color: #E2C692; font-size: 11px;
       text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 8px;
     }
     .contact-text-link, .contact-text-value {
       display: block; color: #FFFFFF; text-decoration: none;
-      font-size: 0.95rem; line-height: 1.7;
+      font-size: 0.95rem; line-height: 1.75;
     }
-    .contact-text-link:hover { color: var(--gold); }
+    .contact-text-link:hover { color: #FFF0CC; text-decoration: underline; }
 
     .whatsapp-card {
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
       padding: 14px 16px;
-      background: rgba(31, 157, 85, 0.16);
-      border: 1px solid rgba(31, 157, 85, 0.55);
+      background: rgba(21, 128, 61, 0.24);
+      border: 1px solid rgba(124, 242, 169, 0.55);
       border-radius: 10px;
       text-decoration: none; color: #FFFFFF;
     }
-    .whatsapp-card:hover { background: rgba(31, 157, 85, 0.26); }
-    .whatsapp-title { display: block; font-size: 11px; font-weight: 800; color: #7CF2A9; text-transform: uppercase; letter-spacing: 0.08em; }
+    .whatsapp-card:hover { background: rgba(21, 128, 61, 0.34); }
+    .whatsapp-title { display: block; font-size: 11px; font-weight: 800; color: #9CF6BE; text-transform: uppercase; letter-spacing: 0.08em; }
     .whatsapp-number { display: block; font-size: 1rem; font-weight: 800; }
-    .whatsapp-cta { font-size: 12px; font-weight: 800; color: #7CF2A9; white-space: nowrap; }
+    .whatsapp-cta { font-size: 12px; font-weight: 800; color: #9CF6BE; white-space: nowrap; }
 
     .social-cards-grid { display: grid; gap: 10px; }
     .social-card {
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
       padding: 13px 16px;
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(198,164,106,0.35);
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(226,198,146,0.4);
       border-radius: 10px;
       text-decoration: none; color: #FFFFFF;
     }
-    .social-card:hover { border-color: var(--gold); background: rgba(198,164,106,0.16); }
-    .social-label { display: block; font-size: 11px; font-weight: 800; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; }
+    .social-card:hover { border-color: #FFF0CC; background: rgba(226,198,146,0.18); }
+    .social-label { display: block; font-size: 11px; font-weight: 800; color: #E2C692; text-transform: uppercase; letter-spacing: 0.08em; }
     .social-url { display: block; font-size: 0.94rem; font-weight: 700; }
 
     .contact-form {
@@ -159,12 +214,12 @@
     .form-group label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
     .form-group input, .form-group select, .form-group textarea {
       width: 100%; padding: 13px 14px;
-      border: 1px solid var(--border); border-radius: 8px;
+      border: 1px solid rgba(10, 25, 40, 0.24); border-radius: 8px;
       font-family: inherit; font-size: 0.94rem; color: var(--navy);
       background: var(--cream);
     }
     .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-      outline: 2px solid var(--gold); border-color: var(--gold); background: #FFFFFF;
+      outline: 2px solid var(--gold-dark); border-color: var(--gold-dark); background: #FFFFFF;
     }
     .form-group textarea { min-height: 125px; resize: vertical; }
 
@@ -188,14 +243,32 @@
     }
     .map-header h2 { margin: 0; font-family: 'Playfair Display', serif; font-size: 1.65rem; color: var(--navy); }
     .map-header p { margin: 4px 0 0; color: var(--muted); font-size: 0.94rem; }
+    .map-ext-link { color: var(--navy); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
     .map-frame {
       position: relative; width: 100%; aspect-ratio: 16 / 9; max-height: 460px;
       border-radius: 12px; overflow: hidden; border: 1px solid var(--border);
     }
     .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
+    .tdd-footer { background: var(--soft); color: var(--navy); border-top: 1px solid var(--border); padding: 48px 0 24px; }
+    .tdd-footer-grid { display: grid; grid-template-columns: 1.25fr repeat(3, 1fr); gap: 28px; padding-bottom: 30px; }
+    .tdd-footer-brand p { margin: 0 0 12px; color: var(--muted); font-size: 14px; max-width: 360px; }
+    .tdd-footer-more { display: inline-block; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: none; margin-bottom: 14px; }
+    .tdd-footer-social { display: flex; gap: 8px; }
+    .tdd-footer-social a { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--border); background: #FFFFFF; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 700; }
+    .tdd-footer-col h3 { margin: 0 0 12px; font-size: 14px; font-weight: 800; }
+    .tdd-footer-col a { display: block; color: var(--muted); text-decoration: none; font-size: 13.5px; line-height: 1.95; }
+    .tdd-footer-meta { margin-top: 10px; display: flex; flex-direction: column; }
+    .tdd-footer-meta span { font-size: 12px; font-weight: 700; color: var(--navy); }
+    .tdd-footer-btn { display: inline-block; margin-top: 12px; background: var(--navy); color: #FFFFFF !important; padding: 9px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .tdd-footer-bottom { border-top: 1px solid var(--border); padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+    .tdd-footer-bottom a { color: var(--navy); text-decoration: none; font-weight: 600; }
+
     @media (max-width: 900px) {
-      .contact-layout { grid-template-columns: 1fr; }
+      .tdd-menu-toggle { display: inline-block; }
+      .tdd-nav { display: none; width: 100%; padding: 14px 0 18px; flex-direction: column; align-items: flex-start; }
+      .tdd-nav.is-open { display: flex; }
+      .contact-layout, .tdd-footer-grid { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
       .contact-info, .contact-form { padding: 26px 20px; }
     }
@@ -234,7 +307,6 @@
 
 <body data-shell-slot>
 
-<!-- HEADER_SLOT -->
 <div class="tdd-topbar" role="complementary" aria-label="Announcement">
   <div class="tdd-container tdd-topbar-inner">
     <span>EGYPT INBOUND TRAVEL & DESTINATION MANAGEMENT</span>
@@ -262,14 +334,13 @@
       <a href="/">Home</a>
       <a href="/about-us.html">About Us</a>
       <a href="/tours.html">Tours</a>
-      <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+      <a href="/sports-tourism/field-hockey-tours-egypt/">Sports</a>
       <a href="/partnership.html">Partnership</a>
-      <a href="https://triptodeal.com/contact-us" aria-current="page">Contact</a>
+      <a href="/contact-us" aria-current="page">Contact</a>
       <a class="tdd-nav-cta" href="/partner-with-us/">Partner With Us ↗</a>
     </nav>
   </div>
 </header>
-<!-- /HEADER_SLOT -->
 
 <main>
   <section class="contact-banner">
@@ -308,7 +379,7 @@
         <div class="info-item">
           <strong>Additional Phones & Landline</strong>
           <a href="tel:+201551577131" class="contact-text-link">+20 155 157 7131</a>
-          <a href="tel:+2015551570796" class="contact-text-link">+20 155 157 0796</a>
+          <a href="tel:+201551570796" class="contact-text-link">+20 155 157 0796</a>
           <a href="tel:+20237723274" class="contact-text-link">Landline: +20 2 3772 3274</a>
         </div>
 
@@ -358,22 +429,22 @@
           <div class="form-row">
             <div class="form-group">
               <label for="name">Full Name</label>
-              <input type="text" name="name" id="name" placeholder="Full name or agency contact" required>
+              <input type="text" name="name" id="name" autocomplete="name" placeholder="Full name or agency contact" required>
             </div>
             <div class="form-group">
               <label for="company">Company / Tour Operator / School</label>
-              <input type="text" name="company" id="company" placeholder="Organization name (optional)">
+              <input type="text" name="company" id="company" autocomplete="organization" placeholder="Organization name (optional)">
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
               <label for="email">Email Address</label>
-              <input type="email" name="email" id="email" placeholder="name@company.com" required>
+              <input type="email" name="email" id="email" autocomplete="email" placeholder="name@company.com" required>
             </div>
             <div class="form-group">
               <label for="phone">Phone / WhatsApp</label>
-              <input type="text" name="phone" id="phone" placeholder="+44 / +1 / +27 ...">
+              <input type="tel" name="phone" id="phone" autocomplete="tel" placeholder="+44 / +1 / +27 ...">
             </div>
           </div>
 
@@ -414,7 +485,7 @@
             <h2>Trip to Deal on Google Maps</h2>
             <p>Greater Cairo, Egypt — Ground operations hub for inbound groups and B2B partners.</p>
           </div>
-          <a href="https://maps.google.com/?q=29.998715974841666,31.11837471151291" target="_blank" rel="noopener noreferrer" class="contact-text-link" style="color:var(--navy);font-weight:700;">Open in Google Maps ↗</a>
+          <a href="https://maps.google.com/?q=29.998715974841666,31.11837471151291" target="_blank" rel="noopener noreferrer" class="map-ext-link">Open in Google Maps ↗</a>
         </div>
         <div class="map-frame">
           <iframe
@@ -429,7 +500,6 @@
   </section>
 </main>
 
-<!-- FOOTER_SLOT -->
 <footer class="tdd-footer">
   <div class="tdd-container">
     <div class="tdd-footer-grid">
@@ -448,9 +518,9 @@
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
         <a href="/tours.html">Tours</a>
-        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">Partnerships</a>
-        <a href="https://triptodeal.com/contact-us">Contact Us</a>
+        <a href="/contact-us">Contact Us</a>
       </div>
 
       <div class="tdd-footer-col">
@@ -459,7 +529,7 @@
         <a href="/tours/nile-cruises/">Nile Cruises</a>
         <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
         <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">B2B Partnerships</a>
       </div>
 
@@ -472,7 +542,7 @@
           <a href="tel:+201144454404">+20 114 445 4404</a>
           <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20to%20connect%20with%20operations." target="_blank" rel="noopener noreferrer">WhatsApp Operations Desk ↗</a>
         </div>
-        <a href="https://triptodeal.com/contact-us" class="tdd-footer-btn">Contact Us ↗</a>
+        <a href="/contact-us" class="tdd-footer-btn">Contact Us ↗</a>
       </div>
     </div>
 
@@ -485,8 +555,9 @@
 </footer>
 
 <script defer>
-  document.getElementById("year").textContent = new Date().getFullYear();
   (function () {
+    var yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
     var btn = document.querySelector('.tdd-menu-toggle');
     var nav = document.getElementById('tdd-main-menu');
     if (btn && nav) {
@@ -497,7 +568,6 @@
     }
   })();
 </script>
-<!-- /FOOTER_SLOT -->
 
 <script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
 </body>
