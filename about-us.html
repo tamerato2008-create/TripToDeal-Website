@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-DTN6W6TCKR"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DTN6W6TCKR"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('config', 'G-DTN6W6TCKR');
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,6 +24,8 @@
   <meta property="og:description" content="Strategic Egypt ground partner since 2009 for international tour operators, educational delegations, and sports organizations.">
   <meta property="og:url" content="https://triptodeal.com/about-us.html">
   <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -43,9 +46,9 @@
       --cream: #FAF7F2;
       --soft: #F3EEE5;
       --gold: #C6A46A;
-      --gold-dark: #8F6B2E;
-      --muted: #4F6170;
-      --border: rgba(10, 25, 40, 0.12);
+      --gold-dark: #7A581E;
+      --muted: #465766;
+      --border: rgba(10, 25, 40, 0.14);
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -55,13 +58,66 @@
       color: var(--navy);
       line-height: 1.65;
     }
-    .container { width: min(1200px, 92%); margin: 0 auto; }
+    .tdd-container, .container { width: min(1200px, 92%); margin: 0 auto; }
     .skip-link {
       position: absolute; left: -9999px; top: 0;
       background: var(--navy); color: #FFFFFF;
       padding: 10px 16px; z-index: 9999; text-decoration: none;
     }
     .skip-link:focus { left: 12px; top: 12px; }
+
+    .tdd-topbar {
+      background: var(--navy);
+      color: #F4F6F8;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+    }
+    .tdd-topbar-inner {
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tdd-topbar a {
+      color: #FFF0CC !important;
+      text-decoration: underline !important;
+      text-decoration-thickness: 2px !important;
+      text-underline-offset: 4px !important;
+      font-weight: 800;
+    }
+    .tdd-topbar a:hover,
+    .tdd-topbar a:focus-visible {
+      color: #FFFFFF !important;
+      outline: 2px solid #FFF0CC;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+
+    .tdd-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+    .tdd-nav-wrap {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .tdd-logo { display: inline-flex; align-items: center; text-decoration: none; }
+    .tdd-logo-plate img { display: block; width: auto; height: 48px; object-fit: contain; }
+    .tdd-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .tdd-nav a { color: var(--navy); text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap; }
+    .tdd-nav a:hover { color: var(--gold-dark); }
+    .tdd-nav a.tdd-nav-cta { background: var(--navy); color: #FFFFFF; padding: 10px 16px; border-radius: 8px; }
+    .tdd-menu-toggle { display: none; background: transparent; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+    .tdd-menu-toggle span { display: block; width: 20px; height: 2px; background: var(--navy); margin: 4px 0; }
 
     .page-banner {
       position: relative;
@@ -74,12 +130,12 @@
     }
     .page-banner img {
       position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; opacity: 0.35;
+      object-fit: cover; opacity: 0.36;
     }
     .page-banner-content { position: relative; z-index: 2; padding: 68px 0; max-width: 760px; }
     .eyebrow {
       display: inline-block; font-size: 12px; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;
+      letter-spacing: 0.12em; text-transform: uppercase; color: #E2C692; margin-bottom: 10px;
     }
     .eyebrow.dark { color: var(--gold-dark); }
     .page-banner h1 {
@@ -88,7 +144,7 @@
       font-size: clamp(2rem, 4.2vw, 3.1rem);
       line-height: 1.15;
     }
-    .page-banner p { margin: 0; font-size: 1.05rem; color: rgba(255,255,255,0.9); }
+    .page-banner p { margin: 0; font-size: 1.05rem; color: rgba(255,255,255,0.92); }
 
     .section { padding: 64px 0; }
     .section-soft { background: var(--soft); }
@@ -161,18 +217,35 @@
       background: var(--navy); color: #FFFFFF; padding: 64px 0; text-align: center;
     }
     .cta h2 { margin: 0 0 10px; font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
-    .cta p { max-width: 680px; margin: 0 auto 22px; color: rgba(255,255,255,0.85); }
+    .cta p { max-width: 680px; margin: 0 auto 22px; color: rgba(255,255,255,0.9); }
     .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
     .btn {
       display: inline-block; padding: 12px 22px; border-radius: 8px;
       text-decoration: none; font-weight: 700;
     }
-    .btn-gold { background: var(--gold); color: var(--navy); }
-    .btn-wa { background: #1F9D55; color: #FFFFFF; }
-    .btn-outline { border: 1px solid rgba(255,255,255,0.45); color: #FFFFFF; }
+    .btn-gold { background: #D8B97D; color: var(--navy); }
+    .btn-wa { background: #15803D; color: #FFFFFF; }
+    .btn-outline { border: 1px solid rgba(255,255,255,0.55); color: #FFFFFF; }
+
+    .tdd-footer { background: var(--soft); color: var(--navy); border-top: 1px solid var(--border); padding: 48px 0 24px; }
+    .tdd-footer-grid { display: grid; grid-template-columns: 1.25fr repeat(3, 1fr); gap: 28px; padding-bottom: 30px; }
+    .tdd-footer-brand p { margin: 10px 0 12px; color: var(--muted); font-size: 14px; max-width: 360px; }
+    .tdd-footer-more { display: inline-block; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: none; margin-bottom: 14px; }
+    .tdd-footer-social { display: flex; gap: 8px; }
+    .tdd-footer-social a { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--border); background: #FFFFFF; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 700; }
+    .tdd-footer-col h3 { margin: 0 0 12px; font-size: 14px; font-weight: 800; }
+    .tdd-footer-col a { display: block; color: var(--muted); text-decoration: none; font-size: 13.5px; line-height: 1.95; }
+    .tdd-footer-meta { margin-top: 10px; display: flex; flex-direction: column; }
+    .tdd-footer-meta span { font-size: 12px; font-weight: 700; color: var(--navy); }
+    .tdd-footer-btn { display: inline-block; margin-top: 12px; background: var(--navy); color: #FFFFFF !important; padding: 9px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .tdd-footer-bottom { border-top: 1px solid var(--border); padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+    .tdd-footer-bottom a { color: var(--navy); text-decoration: none; font-weight: 600; }
 
     @media (max-width: 900px) {
-      .about-grid { grid-template-columns: 1fr; }
+      .tdd-menu-toggle { display: inline-block; }
+      .tdd-nav { display: none; width: 100%; padding: 14px 0 18px; flex-direction: column; align-items: flex-start; }
+      .tdd-nav.is-open { display: flex; }
+      .about-grid, .tdd-footer-grid { grid-template-columns: 1fr; }
     }
   </style>
 
@@ -185,6 +258,7 @@
     "logo": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png",
     "foundingDate": "2009",
     "email": "info@triptodeal.com",
+    "telephone": "+20-114-445-4404",
     "description": "Egypt-based B2B Destination Management Company specializing in inbound ground operations, educational travel, cultural journeys, and sports tourism since 2009.",
     "areaServed": { "@type": "Country", "name": "Egypt" },
     "sameAs": [
@@ -210,7 +284,6 @@
 <body data-shell-slot>
   <a href="#main" class="skip-link">Skip to main content</a>
 
-  <!-- HEADER_SLOT -->
   <div class="tdd-topbar" role="complementary" aria-label="Announcement">
     <div class="tdd-container tdd-topbar-inner">
       <span>EGYPT INBOUND TRAVEL & DESTINATION MANAGEMENT</span>
@@ -237,15 +310,14 @@
       <nav id="tdd-main-menu" class="tdd-nav" aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/about-us.html" aria-current="page">About Us</a>
-        <a href="/tours">Tours</a>
-        <a href="/sports-tourism-in-egypt/">Sports</a>
-        <a href="/partnership/">Partnership</a>
-        <a href="/contact/">Contact</a>
+        <a href="/tours.html">Tours</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+        <a href="/partnership.html">Partnership</a>
+        <a href="/contact-us">Contact</a>
         <a class="tdd-nav-cta" href="/partner-with-us/">Partner With Us ↗</a>
       </nav>
     </div>
   </header>
-  <!-- /HEADER_SLOT -->
 
   <main id="main">
     <section class="page-banner">
@@ -269,8 +341,8 @@
             <p class="about-quote">"We translate complex international requirements into structured, coordinated, and professionally delivered travel experiences."</p>
           </div>
           <div class="about-media">
-            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(6).webp"
-                 alt="Monumental Karnak Temple corridor representing TripToDeal ground operations in Upper Egypt" width="800" height="600" loading="lazy" decoding="async">
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp"
+                 alt="Giza Pyramids and desert heritage representing TripToDeal ground operations in Egypt" width="800" height="600" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -368,11 +440,11 @@
           <article class="program-card">
             <div>
               <div class="program-media">
-                <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(7).webp"
-                     alt="9-Day Luxury Private Egypt Tour" width="640" height="400" loading="lazy" decoding="async">
+                <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp"
+                     alt="Private Egypt Nile Cruise & Tailored Journey" width="640" height="400" loading="lazy" decoding="async">
               </div>
-              <h3>9-Day Luxury Private Tour & Cruise</h3>
-              <p>VIP meet-and-assist, private Egyptologists, and ultra-deluxe Nile sailing.</p>
+              <h3>Private Egypt Nile Cruise & Tailored Tour</h3>
+              <p>VIP meet-and-assist, private Egyptologists, and curated Nile sailing.</p>
             </div>
             <a href="/private-egypt-nile-cruise.html" class="program-link">View Programme →</a>
           </article>
@@ -387,14 +459,13 @@
         <p>Connect with our Cairo operations desk for contracted rates, custom routing, and dedicated group handling.</p>
         <div class="cta-actions">
           <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20to%20discuss%20a%20B2B%20partnership." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Operations Desk ↗</a>
-          <a href="/contact/" class="btn btn-gold">Contact Our Team</a>
-          <a href="/tours" class="btn btn-outline">Explore All Tours</a>
+          <a href="/contact-us" class="btn btn-gold">Contact Our Team</a>
+          <a href="/tours.html" class="btn btn-outline">Explore All Tours</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER_SLOT -->
   <footer class="tdd-footer">
     <div class="tdd-container">
       <div class="tdd-footer-grid">
@@ -411,9 +482,9 @@
           <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
           <a href="/about-us.html" class="tdd-footer-more">Discover TripToDeal →</a>
           <div class="tdd-footer-social" aria-label="Social media">
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://www.facebook.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+            <a href="https://www.linkedin.com/in/tamer-abdelaal-25b8191a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
           </div>
         </div>
 
@@ -421,10 +492,10 @@
           <h3>Discover</h3>
           <a href="/">Home</a>
           <a href="/about-us.html">About Us</a>
-          <a href="/tours">Tours</a>
-          <a href="/sports-tourism-in-egypt/">Sports Tourism</a>
-          <a href="/partnership/">Partnerships</a>
-          <a href="/contact/">Contact Us</a>
+          <a href="/tours.html">Tours</a>
+          <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+          <a href="/partnership.html">Partnerships</a>
+          <a href="/contact-us">Contact Us</a>
         </div>
 
         <div class="tdd-footer-col">
@@ -433,8 +504,8 @@
           <a href="/tours/nile-cruises/">Nile Cruises</a>
           <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
           <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-          <a href="/sports-tourism-in-egypt/">Sports Tourism</a>
-          <a href="/partnership/">B2B Partnerships</a>
+          <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+          <a href="/partnership.html">B2B Partnerships</a>
         </div>
 
         <div class="tdd-footer-col tdd-footer-contact">
@@ -446,7 +517,7 @@
             <a href="tel:+201144454404">+20 114 445 4404</a>
             <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20to%20connect%20with%20operations." target="_blank" rel="noopener noreferrer">WhatsApp Operations Desk ↗</a>
           </div>
-          <a href="/contact/" class="tdd-footer-btn">Contact Us ↗</a>
+          <a href="/contact-us" class="tdd-footer-btn">Contact Us ↗</a>
         </div>
       </div>
 
@@ -459,8 +530,9 @@
   </footer>
 
   <script defer>
-    document.getElementById("year").textContent = new Date().getFullYear();
     (function () {
+      var yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
       var btn = document.querySelector('.tdd-menu-toggle');
       var nav = document.getElementById('tdd-main-menu');
       if (!btn || !nav) return;
@@ -470,6 +542,7 @@
       });
     })();
   </script>
-  <!-- /FOOTER_SLOT -->
+
+  <script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
 </body>
 </html>
