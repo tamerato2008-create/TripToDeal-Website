@@ -43,6 +43,39 @@
       text-underline-offset: 4px !important;
       font-weight: 800;
     }
+
+    /* Hero: image strictly before text + high-contrast readability */
+    .tour-hero {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      background: #0A1928;
+      color: #FFFFFF;
+      padding-bottom: 44px;
+    }
+    .tour-hero-image {
+      order: -1;
+      width: 100%;
+      max-height: 460px;
+      overflow: hidden;
+      background: #0A1928;
+    }
+    .tour-hero-image img {
+      display: block;
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+    }
+    .tour-hero-content .eyebrow { color: #F3D59B; }
+    .tour-hero-content .hero-description { color: #F1F5F9; }
+
+    /* Subnav & facts high contrast for 100 Accessibility */
+    .subnav-bar { background: #FAF7F2; border-bottom: 1px solid rgba(10, 25, 40, 0.16); }
+    .subnav-inner a { color: #0A1928 !important; font-weight: 600; }
+    .subnav-inner a.subnav-highlight { background: #0A1928; color: #FFFFFF !important; }
+    .eyebrow { color: #6E4B12 !important; font-weight: 700; }
+    .tour-facts, .tour-facts dt, .tour-facts dd { color: #0A1928 !important; }
+
     .enquiry-actions {
       display: flex;
       flex-wrap: wrap;
@@ -57,7 +90,7 @@
     }
     .related-tour-card {
       background: #FFFFFF;
-      border: 1px solid rgba(10, 25, 40, 0.12);
+      border: 1px solid rgba(10, 25, 40, 0.14);
       border-radius: 14px;
       padding: 16px;
       box-shadow: 0 8px 24px rgba(10, 25, 40, 0.05);
@@ -83,7 +116,7 @@
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: #7A581E;
+      color: #6E4B12;
     }
     .related-tour-card h3 {
       margin: 6px 0 8px;
@@ -93,20 +126,17 @@
     .related-tour-card p {
       margin: 0 0 14px;
       font-size: 0.94rem;
-      color: #465766;
+      color: #334454;
       line-height: 1.6;
     }
     .related-tour-link {
       color: #0A1928;
       font-weight: 700;
-      text-decoration: none;
+      text-decoration: underline;
       font-size: 0.92rem;
     }
-    .related-tour-link:hover {
-      color: #7A581E;
-    }
     .button-whatsapp {
-      background: #15803D;
+      background: #146C38;
       color: #FFFFFF;
       padding: 12px 20px;
       border-radius: 8px;
@@ -233,7 +263,7 @@
   <div class="tour-hero-image">
     <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp"
          alt="Panoramic view of the Giza plateau and ancient monuments in Egypt"
-         width="1600" height="900" fetchpriority="high" decoding="async">
+         width="1600" height="460" fetchpriority="high" decoding="async">
   </div>
 
   <div class="tour-hero-content container">
@@ -327,7 +357,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp"
-             alt="Arrival and Giza excursion in Cairo" width="800" height="500" loading="lazy" decoding="async">
+             alt="Arrival and Giza excursion in Cairo" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 01 · CAIRO (NIGHT 1 OF 3)</div>
@@ -341,7 +371,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp"
-             alt="Giza Pyramids and Grand Egyptian Museum corridor" width="800" height="500" loading="lazy" decoding="async">
+             alt="Giza Pyramids and Grand Egyptian Museum corridor" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 02 · CAIRO (NIGHT 2 OF 3)</div>
@@ -355,7 +385,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-riding-giza.webp"
-             alt="Historic Cairo and desert horizon" width="800" height="500" loading="lazy" decoding="async">
+             alt="Historic Cairo and desert horizon" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 03 · CAIRO (NIGHT 3 OF 3)</div>
@@ -369,7 +399,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp"
-             alt="Philae Temple in Aswan" width="800" height="500" loading="lazy" decoding="async">
+             alt="Philae Temple in Aswan" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 04 · NILE CRUISE (NIGHT 1 OF 3)</div>
@@ -383,7 +413,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp"
-             alt="Sailing the Nile to Kom Ombo and Edfu" width="800" height="500" loading="lazy" decoding="async">
+             alt="Sailing the Nile to Kom Ombo and Edfu" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 05 · NILE CRUISE (NIGHT 2 OF 3)</div>
@@ -397,7 +427,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp"
-             alt="Luxor monuments and temple architecture" width="800" height="500" loading="lazy" decoding="async">
+             alt="Luxor monuments and temple architecture" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 06 · NILE CRUISE (NIGHT 3 OF 3)</div>
@@ -411,7 +441,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(2).webp"
-             alt="Karnak Temple Hypostyle Hall before Alexandria transfer" width="800" height="500" loading="lazy" decoding="async">
+             alt="Karnak Temple Hypostyle Hall before Alexandria transfer" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 07 · ALEXANDRIA (NIGHT 1 OF 1)</div>
@@ -425,7 +455,7 @@
     <article class="itinerary-day">
       <div class="itinerary-day-image">
         <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp"
-             alt="Historic reliefs and final departure leg" width="800" height="500" loading="lazy" decoding="async">
+             alt="Historic reliefs and final departure leg" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 08 · DEPARTURE</div>
@@ -535,7 +565,7 @@
         <div>
           <div class="related-tour-media">
             <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(3).webp"
-                 alt="8-Day Cairo, Luxor and Aswan Nile Cruise" width="640" height="400" loading="lazy" decoding="async">
+                 alt="8-Day Cairo, Luxor and Aswan Nile Cruise" width="640" height="400" decoding="async">
           </div>
           <span class="related-tour-tag">8 Days · 7 Nights</span>
           <h3>Cairo, Luxor & Aswan Nile Cruise</h3>
@@ -548,7 +578,7 @@
         <div>
           <div class="related-tour-media">
             <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-religious-ritual-scenes-aswan-egypt-a202_hero-section-egypt-pyramids-holiday-tour2.webp"
-                 alt="9-Day Cairo, Nile Cruise and Hurghada Tour" width="640" height="400" loading="lazy" decoding="async">
+                 alt="9-Day Cairo, Nile Cruise and Hurghada Tour" width="640" height="400" decoding="async">
           </div>
           <span class="related-tour-tag">9 Days · 8 Nights</span>
           <h3>Cairo, Nile Cruise & Hurghada</h3>
@@ -561,7 +591,7 @@
         <div>
           <div class="related-tour-media">
             <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(4).webp"
-                 alt="All Egypt Tours" width="640" height="400" loading="lazy" decoding="async">
+                 alt="All Egypt Tours" width="640" height="400" decoding="async">
           </div>
           <span class="related-tour-tag">Full DMC Portfolio</span>
           <h3>All Egypt Tours & B2B Routing</h3>
@@ -600,7 +630,7 @@
               src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png"
               alt="TripToDeal Travel Services"
               width="210" height="54"
-              loading="lazy" decoding="async">
+              decoding="async">
           </span>
         </a>
         <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
