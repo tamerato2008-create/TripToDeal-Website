@@ -47,8 +47,8 @@
       --cream: #FAF7F2;
       --soft: #F3EEE5;
       --gold: #C6A46A;
-      --gold-dark: #7A581E;
-      --muted: #465766;
+      --gold-dark: #6E4B12;
+      --muted: #3F5160;
       --border: rgba(10, 25, 40, 0.14);
     }
     *, *::before, *::after { box-sizing: border-box; }
@@ -60,168 +60,6 @@
       line-height: 1.65;
     }
 
-    /* Shell fallback (matches /assets/shell.css) */
-    .tdd-container { width: min(1200px, 92%); margin: 0 auto; }
-    .tdd-topbar {
-      background: var(--navy);
-      color: #F4F6F8;
-      font-size: 12px;
-      letter-spacing: 0.06em;
-    }
-    .tdd-topbar-inner {
-      min-height: 36px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .tdd-topbar a,
-    .tdd-topbar-inner a {
-      color: #F3DFB5;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      font-weight: 700;
-    }
-    .tdd-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: #FFFFFF;
-      border-bottom: 1px solid var(--border);
-    }
-    .tdd-nav-wrap {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-    .tdd-logo { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
-    .tdd-logo-plate { display: inline-flex; align-items: center; }
-    .tdd-logo-plate img { display: block; width: auto; height: 48px; object-fit: contain; }
-    .tdd-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-    .tdd-nav a {
-      color: var(--navy);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .tdd-nav a:hover { color: var(--gold-dark); }
-    .tdd-nav a.tdd-nav-cta {
-      background: var(--navy);
-      color: #FFFFFF;
-      padding: 10px 16px;
-      border-radius: 8px;
-    }
-    .tdd-menu-toggle {
-      display: none;
-      background: transparent;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      cursor: pointer;
-    }
-    .tdd-menu-toggle span {
-      display: block;
-      width: 20px;
-      height: 2px;
-      background: var(--navy);
-      margin: 4px 0;
-    }
-
-    .tdd-footer {
-      background: var(--soft);
-      color: var(--navy);
-      border-top: 1px solid var(--border);
-      padding: 48px 0 24px;
-    }
-    .tdd-footer-grid {
-      display: grid;
-      grid-template-columns: 1.25fr repeat(3, 1fr);
-      gap: 28px;
-      padding-bottom: 30px;
-    }
-    .tdd-footer-brand p {
-      margin: 0 0 12px;
-      color: var(--muted);
-      font-size: 14px;
-      max-width: 360px;
-    }
-    .tdd-footer-more {
-      display: inline-block;
-      font-weight: 700;
-      font-size: 14px;
-      color: var(--navy);
-      text-decoration: none;
-      margin-bottom: 14px;
-    }
-    .tdd-footer-social { display: flex; gap: 8px; }
-    .tdd-footer-social a {
-      width: 34px;
-      height: 34px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: #FFFFFF;
-      color: var(--navy);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .tdd-footer-social a:hover { background: var(--navy); color: #FFFFFF; }
-    .tdd-footer-col h3 { margin: 0 0 12px; font-size: 14px; font-weight: 800; color: var(--navy); }
-    .tdd-footer-col a {
-      display: block;
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 13.5px;
-      line-height: 1.95;
-    }
-    .tdd-footer-col a:hover { color: var(--navy); }
-    .tdd-footer-meta { margin-top: 10px; display: flex; flex-direction: column; }
-    .tdd-footer-meta span { font-size: 12px; font-weight: 700; color: var(--navy); }
-    .tdd-footer-btn {
-      display: inline-block;
-      margin-top: 12px;
-      background: var(--navy);
-      color: #FFFFFF !important;
-      padding: 9px 14px;
-      border-radius: 8px;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .tdd-footer-bottom {
-      border-top: 1px solid var(--border);
-      padding-top: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .tdd-footer-bottom a { color: var(--navy); text-decoration: none; font-weight: 600; }
-
-    @media (max-width: 900px) {
-      .tdd-menu-toggle { display: inline-block; }
-      .tdd-nav {
-        display: none;
-        width: 100%;
-        padding: 14px 0 18px;
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .tdd-nav.is-open { display: flex; }
-      .tdd-nav-wrap { flex-wrap: wrap; }
-      .tdd-footer-grid { grid-template-columns: 1fr; }
-    }
-
-    /* Page styles */
     .container { width: min(1200px, 92%); margin: 0 auto; }
     .section { padding: 68px 0; }
     .section-soft { background: var(--soft); }
@@ -404,7 +242,7 @@
       <a href="/" aria-current="page">Home</a>
       <a href="/about-us.html">About Us</a>
       <a href="/tours.html">Tours</a>
-      <a href="/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+      <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
       <a href="/partnership.html">Partnership</a>
       <a href="/contact-us">Contact</a>
       <a class="tdd-nav-cta" href="/partner-with-us/">Partner With Us ↗</a>
@@ -446,8 +284,8 @@
   <div class="container">
     <div class="about-grid">
       <div class="about-media">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp"
-             alt="Golden sunset over a serene Nile cruise sailing between Luxor and Aswan"
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp"
+             alt="Giza pyramids excursion organized by TripToDeal in Egypt"
              width="800" height="500" loading="lazy" decoding="async">
       </div>
       <div>
@@ -565,12 +403,12 @@
         <h2 class="section-title">Where Sport Meets Discovery.</h2>
         <p>Welcoming international sports clubs, schools, and teams to Egypt with smooth hospitality, training and match logistics, and inspiring cultural moments between games.</p>
         <div class="sports-actions">
-          <a href="/sports-tourism/field-hockey-tours-egypt/" class="btn btn-gold">Field Hockey Tours in Egypt ↗</a>
+          <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/" class="btn btn-gold">Field Hockey Tours in Egypt ↗</a>
           <a href="/contact-us" class="btn btn-dark">Develop Your Sports Program ↗</a>
         </div>
       </div>
       <div class="sports-media">
-        <a href="/sports-tourism/field-hockey-tours-egypt/">
+        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">
           <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/main/images/sports-tourism/field-hockey/egypt-sports-tour-womens-hockey-lineup.webp"
                alt="Field hockey training camp and team gathering in Egypt with TripToDeal"
                width="800" height="500" loading="lazy" decoding="async">
@@ -637,7 +475,7 @@
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
         <a href="/tours.html">Tours</a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">Partnerships</a>
         <a href="/contact-us">Contact Us</a>
       </div>
@@ -648,7 +486,7 @@
         <a href="/tours/nile-cruises/">Nile Cruises</a>
         <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
         <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="https://triptodeal.com/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">B2B Partnerships</a>
       </div>
 
