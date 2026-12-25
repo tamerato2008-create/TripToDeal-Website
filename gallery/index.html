@@ -10,303 +10,134 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Egypt Visual Showcase & Program Gallery | TripToDeal</title>
-  <meta name="description" content="Explore curated photography of Giza Pyramids, desert safaris, Philae Temple, Karnak, Luxor Temple and Nile journeys for TripToDeal Egypt travel programs.">
+  <title>Egypt Visual Gallery | TripToDeal</title>
+  <meta name="description" content="Visual gallery for TripToDeal Egypt tours, Nile cruises, pyramids, temples, desert safaris and sports delegations.">
   <meta name="theme-color" content="#102A3A">
   <link rel="icon" href="/favicon.ico">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
   <style>
     :root {
-      --navy: #102A3A;
-      --navy-dark: #081620;
-      --navy-soft: #1B3E54;
-      --gold: #C69C46;
-      --gold-dark: #8A651D;
-      --gold-hover: #D4AC57;
-      --bg-light: #F7F8FA;
-      --bg-warm: #F4F1EA;
-      --white: #FFFFFF;
-      --text: #1E293B;
-      --muted: #475569;
-      --border: #E2E8F0;
-      --radius: 18px;
-      --radius-sm: 10px;
-      --shadow: 0 14px 36px rgba(16, 42, 58, 0.08);
-      --shadow-hover: 0 24px 54px rgba(8, 22, 32, 0.22);
+      --navy: #102A3A; --navy-dark: #081620; --navy-soft: #1B3E54;
+      --gold: #C69C46; --gold-dark: #8A651D; --gold-hover: #D4AC57;
+      --bg-light: #F7F8FA; --white: #FFFFFF; --text: #1E293B; --muted: #475569;
+      --border: #E2E8F0; --radius: 18px; --radius-sm: 10px;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
-
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Montserrat', sans-serif;
-      color: var(--text);
-      background: var(--white);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
+    body { margin: 0; font-family: 'Montserrat', sans-serif; color: var(--text); background: var(--bg-light); line-height: 1.7; }
     a { color: inherit; }
-    .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .container { width: 100%; max-width: 1260px; margin: 0 auto; padding: 0 24px; }
 
-    /* Header */
-    .site-header {
-      position: sticky; top: 0; z-index: 200;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .header-inner {
-      min-height: 86px; display: flex; align-items: center;
-      justify-content: space-between; gap: 18px; padding: 8px 0;
-    }
-    .brand { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
-    .logo-img { height: 62px; width: auto; max-width: 220px; object-fit: contain; display: block; }
-    .nav-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-    .nav-links a {
-      text-decoration: none; font-size: 0.88rem; font-weight: 600; color: var(--navy);
-      padding: 6px 2px; transition: color 0.25s var(--ease);
-    }
-    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--gold-dark); }
-    .header-actions { display: flex; align-items: center; gap: 10px; }
-    .btn-ghost, .btn-navy {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 11px 18px; border-radius: var(--radius-sm); font-size: 0.84rem;
-      font-weight: 700; text-decoration: none; transition: all 0.3s var(--ease); white-space: nowrap;
-    }
-    .btn-ghost { border: 1.5px solid var(--border); color: var(--navy); background: var(--white); }
-    .btn-ghost:hover { border-color: var(--gold); color: var(--gold-dark); }
-    .btn-navy { background: var(--navy); color: var(--white); border: 1.5px solid var(--navy); }
-    .btn-navy:hover { background: var(--gold); border-color: var(--gold); color: var(--navy-dark); }
+    /* Unified Header */
+    .site-header { position: sticky; top: 0; z-index: 200; background: rgba(255,255,255,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 8px 0; }
+    .brand { display: inline-flex; align-items: center; text-decoration: none; }
+    .logo-img { height: 64px; width: auto; max-width: 230px; object-fit: contain; display: block; }
+    .desktop-nav { display: flex; align-items: center; gap: 20px; }
+    .desktop-nav > a, .nav-trigger { text-decoration: none; font-size: 0.88rem; font-weight: 600; color: var(--navy); padding: 8px 0; display: inline-flex; align-items: center; gap: 5px; }
+    .desktop-nav > a:hover, .nav-dropdown:hover .nav-trigger { color: var(--gold-dark); }
+    .nav-dropdown { position: relative; }
+    .nav-submenu { position: absolute; top: calc(100% + 6px); left: 0; min-width: 260px; background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: var(--radius-sm); box-shadow: 0 18px 42px rgba(16,42,58,0.14); padding: 8px; opacity: 0; visibility: hidden; transform: translateY(8px); transition: all 0.25s var(--ease); z-index: 250; }
+    .nav-dropdown:hover .nav-submenu, .nav-dropdown:focus-within .nav-submenu { opacity: 1; visibility: visible; transform: translateY(0); }
+    .nav-submenu a { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 6px; text-decoration: none; }
+    .nav-submenu a:hover { background: var(--bg-light); }
+    .nav-submenu strong { font-size: 0.86rem; color: var(--navy); }
+    .nav-submenu span { font-size: 0.75rem; color: var(--muted); }
+    .header-cta { padding: 11px 18px; border-radius: var(--radius-sm); background: var(--navy); color: var(--white); text-decoration: none; font-size: 0.84rem; font-weight: 700; transition: all 0.25s var(--ease); white-space: nowrap; }
+    .header-cta:hover { background: var(--gold); color: var(--navy-dark); }
+    .mobile-menu { display: none; position: relative; }
+    .mobile-menu > summary { list-style: none; cursor: pointer; padding: 8px; display: flex; flex-direction: column; gap: 5px; }
+    .mobile-menu > summary::-webkit-details-marker { display: none; }
+    .mobile-menu > summary span { width: 24px; height: 2.5px; background: var(--navy); display: block; border-radius: 2px; }
+    .mobile-nav-panel { position: absolute; right: 0; top: calc(100% + 8px); width: 260px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: 0 18px 42px rgba(16,42,58,0.16); padding: 12px; display: flex; flex-direction: column; gap: 6px; z-index: 260; }
+    .mobile-nav-panel a { text-decoration: none; color: var(--navy); font-weight: 600; font-size: 0.88rem; padding: 8px 10px; border-radius: 6px; }
+    .mobile-nav-panel a:hover { background: var(--bg-light); color: var(--gold-dark); }
 
-    /* Hero Showcase */
-    .showcase-hero {
-      position: relative; min-height: 70vh; max-height: 720px;
-      display: flex; align-items: flex-end; overflow: hidden;
-      background: var(--navy-dark); color: var(--white);
-    }
-    .showcase-hero img {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; object-position: center 45%;
-      filter: saturate(1.06) contrast(1.04);
-      transform: scale(1.02); transition: transform 1.4s var(--ease);
-    }
-    .showcase-hero:hover img { transform: scale(1.06); }
-    .showcase-hero::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(8, 22, 32, 0.25) 0%, rgba(8, 22, 32, 0.72) 60%, rgba(8, 22, 32, 0.94) 100%);
-    }
-    .hero-inner { position: relative; z-index: 2; padding: 64px 0 72px; width: 100%; }
-    .eyebrow {
-      display: inline-block; font-size: 0.75rem; font-weight: 700;
-      letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px;
-    }
-    .showcase-hero h1 {
-      font-family: 'Playfair Display', serif; font-size: clamp(2.2rem, 4.8vw, 3.8rem);
-      line-height: 1.12; margin: 0 0 16px; max-width: 780px;
-    }
-    .showcase-hero p {
-      margin: 0 0 28px; max-width: 640px; color: rgba(255, 255, 255, 0.9);
-      font-size: clamp(0.98rem, 1.3vw, 1.1rem);
-    }
-    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn-gold {
-      display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px;
-      border-radius: var(--radius-sm); background: var(--gold); color: var(--navy-dark);
-      font-weight: 700; font-size: 0.9rem; text-decoration: none; transition: all 0.3s var(--ease);
-    }
+    /* Hero */
+    .hero { position: relative; min-height: 60vh; max-height: 620px; display: flex; align-items: flex-end; overflow: hidden; background: var(--navy-dark); color: var(--white); }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,22,32,0.22) 0%, rgba(8,22,32,0.72) 58%, rgba(8,22,32,0.95) 100%); }
+    .hero-inner { position: relative; z-index: 2; padding: 54px 0 64px; width: 100%; }
+    .eyebrow { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.1rem, 4.4vw, 3.5rem); line-height: 1.12; margin: 0 0 14px; max-width: 720px; }
+    .hero p { margin: 0 0 24px; max-width: 590px; color: rgba(255,255,255,0.9); font-size: 1rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-gold { display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: var(--radius-sm); background: var(--gold); color: var(--navy-dark); font-weight: 700; font-size: 0.88rem; text-decoration: none; transition: all 0.25s var(--ease); }
     .btn-gold:hover { background: var(--gold-hover); transform: translateY(-2px); }
-    .btn-outline-light {
-      display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px;
-      border-radius: var(--radius-sm); border: 1.5px solid rgba(255, 255, 255, 0.45);
-      background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(8px);
-      color: var(--white); font-weight: 700; font-size: 0.9rem; text-decoration: none;
-      transition: all 0.3s var(--ease);
-    }
-    .btn-outline-light:hover { background: var(--white); color: var(--navy); border-color: var(--white); }
+    .btn-light { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: var(--radius-sm); border: 1.5px solid rgba(255,255,255,0.45); background: rgba(255,255,255,0.1); color: var(--white); font-weight: 700; font-size: 0.88rem; text-decoration: none; }
+    .btn-light:hover { background: var(--white); color: var(--navy); }
 
-    /* Filter & Return Bar */
-    .filter-bar {
-      position: sticky; top: 86px; z-index: 150;
-      background: rgba(247, 248, 250, 0.95); backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border); padding: 14px 0;
-    }
-    .filter-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 14px; flex-wrap: wrap;
-    }
-    .filter-pills { display: flex; gap: 8px; flex-wrap: wrap; }
-    .pill {
-      appearance: none; border: 1px solid var(--border); background: var(--white);
-      color: var(--navy); padding: 9px 16px; border-radius: 999px;
-      font-family: inherit; font-size: 0.83rem; font-weight: 700; cursor: pointer;
-      transition: all 0.25s var(--ease);
-    }
+    /* Filter Strip */
+    .filter-strip { position: sticky; top: 88px; z-index: 150; background: rgba(247,248,250,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 13px 0; }
+    .filter-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill { appearance: none; border: 1px solid var(--border); background: var(--white); color: var(--navy); padding: 8px 16px; border-radius: 999px; font-family: inherit; font-size: 0.82rem; font-weight: 700; cursor: pointer; transition: all 0.22s var(--ease); }
     .pill:hover { border-color: var(--gold); }
     .pill.is-active { background: var(--navy); color: var(--white); border-color: var(--navy); }
-    .return-links { display: flex; gap: 10px; flex-wrap: wrap; }
-    .return-link {
-      text-decoration: none; font-size: 0.82rem; font-weight: 700;
-      color: var(--gold-dark); padding: 8px 12px; border-radius: 8px;
-      background: rgba(198, 156, 70, 0.12); transition: background 0.25s var(--ease);
-    }
-    .return-link:hover { background: rgba(198, 156, 70, 0.22); }
+    .back-pill { text-decoration: none; font-size: 0.82rem; font-weight: 700; color: var(--gold-dark); padding: 8px 14px; border-radius: 999px; background: rgba(198,156,70,0.14); }
+    .back-pill:hover { background: rgba(198,156,70,0.24); }
 
     /* Gallery Grid */
-    .gallery-section { padding: 56px 0 92px; background: var(--bg-light); }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 22px;
-      grid-auto-flow: dense;
-    }
-    .photo-card {
-      grid-column: span 4;
-      position: relative; margin: 0; height: 340px;
-      border-radius: var(--radius); overflow: hidden;
-      background: var(--navy-dark); box-shadow: var(--shadow);
-      cursor: pointer; transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
-    }
-    .photo-card.is-wide { grid-column: span 6; height: 390px; }
-    .photo-card.is-tall { height: 420px; }
-    .photo-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
-    .photo-card img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: transform 0.85s var(--ease);
-    }
-    .photo-card:hover img { transform: scale(1.07); }
-    .photo-card::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(8, 22, 32, 0.04) 40%, rgba(8, 22, 32, 0.88) 100%);
-      pointer-events: none;
-    }
-    .photo-meta {
-      position: absolute; inset: auto 0 0 0; z-index: 2;
-      padding: 24px; color: var(--white);
-      display: flex; align-items: flex-end; justify-content: space-between; gap: 14px;
-    }
-    .photo-tag {
-      display: inline-block; font-size: 0.7rem; font-weight: 700;
-      letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold);
-      margin-bottom: 4px;
-    }
-    .photo-title {
-      font-family: 'Playfair Display', serif; font-size: 1.28rem;
-      line-height: 1.2; margin: 0;
-    }
-    .photo-actions { display: flex; gap: 8px; flex-shrink: 0; }
-    .icon-btn {
-      appearance: none; border: 1px solid rgba(255, 255, 255, 0.35);
-      background: rgba(8, 22, 32, 0.65); backdrop-filter: blur(8px);
-      color: var(--white); border-radius: 9px; padding: 8px 12px;
-      font-family: inherit; font-size: 0.76rem; font-weight: 700; cursor: pointer;
-      text-decoration: none; transition: all 0.25s var(--ease);
-    }
-    .icon-btn:hover { background: var(--gold); color: var(--navy-dark); border-color: var(--gold); }
-    .photo-card[hidden] { display: none; }
+    .gallery-wrap { padding: 48px 0 84px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; grid-auto-flow: dense; }
+    .card { grid-column: span 4; position: relative; margin: 0; height: 320px; border-radius: var(--radius); overflow: hidden; background: var(--navy-dark); box-shadow: 0 12px 30px rgba(16,42,58,0.08); cursor: pointer; transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease); }
+    .card.wide { grid-column: span 6; height: 370px; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 22px 48px rgba(8,22,32,0.22); }
+    .card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.8s var(--ease); }
+    .card:hover img { transform: scale(1.06); }
+    .card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,22,32,0.04) 42%, rgba(8,22,32,0.9) 100%); pointer-events: none; }
+    .card-meta { position: absolute; inset: auto 0 0 0; z-index: 2; padding: 20px 22px; color: var(--white); display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+    .card-meta small { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 3px; }
+    .card-meta h2 { font-family: 'Playfair Display', serif; font-size: 1.2rem; line-height: 1.2; margin: 0; }
+    .copy-btn { appearance: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(8,22,32,0.7); color: var(--white); border-radius: 8px; padding: 7px 11px; font-family: inherit; font-size: 0.74rem; font-weight: 700; cursor: pointer; flex-shrink: 0; }
+    .copy-btn:hover { background: var(--gold); color: var(--navy-dark); border-color: var(--gold); }
+    .card[hidden] { display: none; }
 
-    /* Program Return Band */
-    .program-return-band {
-      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-soft) 100%);
-      color: var(--white); padding: 72px 0;
-    }
-    .return-band-grid {
-      display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center;
-    }
-    .return-band-grid h2 {
-      font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.2vw, 2.6rem);
-      margin: 0 0 12px; line-height: 1.2;
-    }
-    .return-band-grid p { margin: 0; color: rgba(255, 255, 255, 0.86); }
-    .return-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .return-tile {
-      display: block; padding: 18px 20px; border-radius: var(--radius-sm);
-      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16);
-      text-decoration: none; transition: all 0.3s var(--ease);
-    }
-    .return-tile:hover { background: rgba(198, 156, 70, 0.18); border-color: var(--gold); transform: translateY(-3px); }
-    .return-tile strong { display: block; font-size: 0.96rem; color: var(--white); margin-bottom: 4px; }
-    .return-tile span { display: block; font-size: 0.8rem; color: var(--gold); }
+    /* Return Banner */
+    .return-band { background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-soft) 100%); color: var(--white); padding: 64px 0; }
+    .return-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .return-inner h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 6px; }
+    .return-inner p { margin: 0; color: rgba(255,255,255,0.85); }
+    .return-btns { display: flex; gap: 12px; flex-wrap: wrap; }
 
     /* Lightbox */
-    .lightbox {
-      position: fixed; inset: 0; z-index: 400;
-      background: rgba(5, 14, 22, 0.92); backdrop-filter: blur(14px);
-      display: none; align-items: center; justify-content: center; padding: 24px;
-    }
+    .lightbox { position: fixed; inset: 0; z-index: 400; background: rgba(5,14,22,0.92); backdrop-filter: blur(14px); display: none; align-items: center; justify-content: center; padding: 22px; }
     .lightbox.is-open { display: flex; }
-    .lightbox-box {
-      width: 100%; max-width: 1120px; background: var(--navy-dark);
-      border: 1px solid rgba(255, 255, 255, 0.14); border-radius: var(--radius);
-      overflow: hidden; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
-    }
-    .lightbox-stage {
-      position: relative; background: #040B11;
-      display: flex; align-items: center; justify-content: center;
-      max-height: 74vh; overflow: hidden;
-    }
-    .lightbox-stage img {
-      max-width: 100%; max-height: 74vh; width: auto; height: auto;
-      object-fit: contain; display: block;
-    }
-    .lb-nav {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      width: 46px; height: 46px; border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.25); background: rgba(8, 22, 32, 0.72);
-      color: var(--white); font-size: 1.4rem; cursor: pointer;
-    }
-    .lb-prev { left: 16px; }
-    .lb-next { right: 16px; }
-    .lightbox-bar {
-      padding: 18px 24px; display: flex; align-items: center;
-      justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--white);
-    }
-    .lightbox-bar h3 { font-family: 'Playfair Display', serif; margin: 0; font-size: 1.25rem; }
+    .lightbox-box { width: 100%; max-width: 1120px; background: var(--navy-dark); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius); overflow: hidden; }
+    .lightbox-stage { position: relative; background: #040B11; display: flex; align-items: center; justify-content: center; max-height: 75vh; }
+    .lightbox-stage img { max-width: 100%; max-height: 75vh; object-fit: contain; display: block; }
+    .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); background: rgba(8,22,32,0.75); color: var(--white); font-size: 1.4rem; cursor: pointer; }
+    .lb-prev { left: 16px; } .lb-next { right: 16px; }
+    .lightbox-bar { padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; color: var(--white); }
     .lightbox-bar small { color: var(--gold); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    .lightbox-bar h3 { font-family: 'Playfair Display', serif; margin: 0; font-size: 1.2rem; }
     .lb-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-    .toast {
-      position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(16px);
-      z-index: 500; background: var(--navy); color: var(--white);
-      border: 1px solid var(--gold); padding: 11px 20px; border-radius: 999px;
-      font-size: 0.85rem; font-weight: 700; opacity: 0; pointer-events: none;
-      transition: all 0.3s var(--ease);
-    }
+
+    .toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(14px); z-index: 500; background: var(--navy); color: var(--white); border: 1px solid var(--gold); padding: 10px 18px; border-radius: 999px; font-size: 0.84rem; font-weight: 700; opacity: 0; pointer-events: none; transition: all 0.25s var(--ease); }
     .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    /* Footer */
-    .site-footer {
-      background: var(--navy-dark); color: rgba(255, 255, 255, 0.78);
-      padding: 40px 0 28px; border-top: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .footer-row {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 20px; flex-wrap: wrap; font-size: 0.85rem;
-    }
-    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
-    .footer-links a { text-decoration: none; color: rgba(255, 255, 255, 0.82); }
-    .footer-links a:hover { color: var(--gold); }
+    /* Unified Footer */
+    .site-footer { background: var(--navy-dark); color: rgba(255,255,255,0.82); padding: 60px 0 26px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; margin-bottom: 36px; }
+    .footer-logo { height: 72px; width: auto; max-width: 240px; object-fit: contain; display: block; }
+    .footer-brand p { font-size: 0.86rem; color: rgba(255,255,255,0.72); margin: 12px 0 0; }
+    .footer-col h3 { font-size: 0.92rem; color: var(--gold); margin: 0 0 12px; }
+    .footer-col a, .footer-col p { display: block; font-size: 0.86rem; color: rgba(255,255,255,0.8); text-decoration: none; margin: 0 0 7px; }
+    .footer-col a:hover { color: var(--white); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 18px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 0.8rem; color: rgba(255,255,255,0.65); }
 
-    .wa-float {
-      position: fixed; right: 22px; bottom: 22px; z-index: 260;
-      display: inline-flex; align-items: center; gap: 9px; padding: 12px 18px;
-      border-radius: 999px; background: #15803D; color: #fff; text-decoration: none;
-      font-weight: 700; font-size: 0.86rem; box-shadow: 0 12px 28px rgba(21, 128, 61, 0.35);
-    }
+    .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 260; display: inline-flex; align-items: center; gap: 9px; padding: 12px 18px; border-radius: 999px; background: #15803D; color: #fff; text-decoration: none; font-weight: 700; font-size: 0.86rem; box-shadow: 0 12px 28px rgba(21,128,61,0.35); }
 
-    @media (max-width: 1024px) {
-      .photo-card, .photo-card.is-wide { grid-column: span 6; }
-      .return-band-grid { grid-template-columns: 1fr; }
+    @media (max-width: 960px) {
+      .desktop-nav, .header-cta { display: none; }
+      .mobile-menu { display: block; }
+      .card, .card.wide { grid-column: span 6; }
     }
-    @media (max-width: 720px) {
-      .nav-links { display: none; }
-      .filter-bar { top: 86px; }
-      .photo-card, .photo-card.is-wide, .photo-card.is-tall { grid-column: span 12; height: 290px; }
-      .return-cards { grid-template-columns: 1fr; }
+    @media (max-width: 680px) {
+      .card, .card.wide { grid-column: span 12; height: 280px; }
       .wa-label { display: none; }
     }
   </style>
@@ -318,253 +149,204 @@
     <a href="/" class="brand" aria-label="TripToDeal Home">
       <img src="/images/triptodeal-logo.png" alt="TripToDeal Travel Services" class="logo-img">
     </a>
-
-    <nav class="nav-links" aria-label="Gallery Navigation">
+    <nav class="desktop-nav" aria-label="Main Navigation">
       <a href="/">Home</a>
-      <a href="/egypt-programs/">Egypt Programs</a>
-      <a href="/sports-tourism/field-hockey-tours-egypt/">Hockey & Sports</a>
-      <a href="/partnership/">B2B Partnership</a>
-      <a href="/contact/">Contact</a>
+      <a href="/about-us.html">About Us</a>
+      <a href="/tours.html">Egypt Programs</a>
+      <div class="nav-dropdown">
+        <a href="/sports-tourism/" class="nav-trigger" aria-expanded="false">Sports Tourism ▾</a>
+        <div class="nav-submenu" role="menu">
+          <a href="/sports-tourism/" role="menuitem"><strong>All Sports Tourism</strong><span>Camps, fixtures & DMC operations</span></a>
+          <a href="/sports-tourism/field-hockey-tours-egypt/" role="menuitem"><strong>Field Hockey Tours</strong><span>Delegations & extensions</span></a>
+        </div>
+      </div>
+      <a href="/partnership.html">B2B Partnership</a>
+      <a href="/contact-us">Contact</a>
     </nav>
-
-    <div class="header-actions">
-      <a href="/egypt-programs/" class="btn-ghost">← Back to Programs</a>
-      <a href="/contact/" class="btn-navy">Request Quote</a>
-    </div>
+    <a href="/contact-us" class="header-cta">Discuss Your Programme</a>
+    <details class="mobile-menu">
+      <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
+      <nav class="mobile-nav-panel">
+        <a href="/">Home</a>
+        <a href="/about-us.html">About Us</a>
+        <a href="/tours.html">Egypt Programs</a>
+        <a href="/sports-tourism/">Sports Tourism</a>
+        <a href="/partnership.html">B2B Partnership</a>
+        <a href="/contact-us">Contact</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 <main>
-  <section class="showcase-hero">
-    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp" alt="Panoramic view of Egypt ancient wonders">
+  <section class="hero">
+    <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp" alt="Egypt heritage panorama">
     <div class="container hero-inner">
-      <span class="eyebrow">TRIPTODeal VISUAL ARCHIVE · EGYPT</span>
-      <h1>Curated Moments for Every Egypt Itinerary</h1>
-      <p>Distribute ready-to-use visuals across Nile cruises, heritage tours, desert safaris and sports delegations—with instant full-screen viewing and one-click return to your programs.</p>
-      <div class="hero-cta-row">
-        <a href="#gallery" class="btn-gold">Explore Visuals</a>
-        <a href="/egypt-programs/" class="btn-outline-light">Return to Programs</a>
+      <span class="eyebrow">TRIPTODeal GALLERY · EGYPT</span>
+      <h1>Visual Stories Built for Your Programs</h1>
+      <p>Pick a scene, copy its direct URL for itineraries, or jump straight back to Tours and Sports Tourism.</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn-gold">Browse Gallery</a>
+        <a href="/tours.html" class="btn-light">Back to Tours</a>
       </div>
     </div>
   </section>
 
-  <div class="filter-bar">
+  <div class="filter-strip">
     <div class="container filter-inner">
-      <div class="filter-pills" role="tablist" aria-label="Filter visuals by destination">
-        <button class="pill is-active" data-filter="all" role="tab" aria-selected="true">All Visuals</button>
+      <div class="pills" role="tablist">
+        <button class="pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
         <button class="pill" data-filter="giza" role="tab" aria-selected="false">Giza & Desert</button>
         <button class="pill" data-filter="aswan" role="tab" aria-selected="false">Aswan & Philae</button>
         <button class="pill" data-filter="luxor" role="tab" aria-selected="false">Luxor & Karnak</button>
-        <button class="pill" data-filter="nile" role="tab" aria-selected="false">Nile & Panoramas</button>
+        <button class="pill" data-filter="nile" role="tab" aria-selected="false">Nile</button>
       </div>
-
-      <div class="return-links">
-        <a href="/egypt-programs/" class="return-link">Egypt Programs</a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/" class="return-link">Hockey & Sports Tours</a>
-        <a href="/partnership/" class="return-link">B2B Partners</a>
-      </div>
+      <a href="/tours.html" class="back-pill">← Egypt Programs (Tours)</a>
     </div>
   </div>
 
-  <section class="gallery-section" id="gallery">
+  <section class="gallery-wrap" id="gallery">
     <div class="container">
-      <div class="gallery-grid" id="galleryGrid">
-
-        <figure class="photo-card is-wide" data-cat="nile" data-title="Nile Felucca & Aswan Horizon" data-tag="Nile & Panoramas" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp" alt="Nile river in Aswan" loading="eager">
-          <figcaption class="photo-meta">
-            <div><span class="photo-tag">Nile & Panoramas</span><h2 class="photo-title">Nile Felucca & Aswan Horizon</h2></div>
-            <div class="photo-actions">
-              <button type="button" class="icon-btn copy-url">Copy URL</button>
-              <a href="/egypt-programs/" class="icon-btn">Program</a>
-            </div>
-          </figcaption>
+      <div class="gallery-grid" id="grid">
+        <figure class="card wide" data-cat="nile" data-title="Nile Felucca at Aswan" data-tag="Nile" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp" alt="Nile Aswan" loading="eager">
+          <figcaption class="card-meta"><div><small>Nile</small><h2>Nile Felucca at Aswan</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card is-wide" data-cat="nile" data-title="Ancient Wonders Panorama" data-tag="Nile & Panoramas" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp" alt="Ancient wonders panorama in Egypt" loading="lazy">
-          <figcaption class="photo-meta">
-            <div><span class="photo-tag">Nile & Panoramas</span><h2 class="photo-title">Ancient Wonders Panorama</h2></div>
-            <div class="photo-actions">
-              <button type="button" class="icon-btn copy-url">Copy URL</button>
-              <a href="/egypt-programs/" class="icon-btn">Program</a>
-            </div>
-          </figcaption>
+        <figure class="card wide" data-cat="nile" data-title="Ancient Wonders Panorama" data-tag="Nile" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp" alt="Ancient wonders panorama" loading="lazy">
+          <figcaption class="card-meta"><div><small>Nile</small><h2>Ancient Wonders Panorama</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="giza" data-title="Giza Pyramids Camel Ride" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp" alt="Camel ride by the Giza Pyramids" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Giza & Desert</span><h2 class="photo-title">Giza Pyramids Camel Ride</h2></div></figcaption>
+        <figure class="card" data-cat="giza" data-title="Giza Pyramids Camel Ride" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp" alt="Camel ride Giza" loading="lazy">
+          <figcaption class="card-meta"><div><small>Giza & Desert</small><h2>Giza Pyramids Camel Ride</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="giza" data-title="Desert Caravan at Giza" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-riding-giza.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-riding-giza.webp" alt="Camel riding in Giza" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Giza & Desert</span><h2 class="photo-title">Desert Caravan at Giza</h2></div></figcaption>
+        <figure class="card" data-cat="giza" data-title="Desert Caravan at Giza" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-riding-giza.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-riding-giza.webp" alt="Camel riding Giza" loading="lazy">
+          <figcaption class="card-meta"><div><small>Giza & Desert</small><h2>Desert Caravan at Giza</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="giza" data-title="Sand Trail Across Giza" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp" alt="Camel path across Giza" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Giza & Desert</span><h2 class="photo-title">Sand Trail Across Giza</h2></div></figcaption>
+        <figure class="card" data-cat="giza" data-title="Sand Trail Across Giza" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp" alt="Camel path Giza" loading="lazy">
+          <figcaption class="card-meta"><div><small>Giza & Desert</small><h2>Sand Trail Across Giza</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="giza" data-title="Golden Sunset Over the Desert" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp" alt="Desert sunset in Egypt" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Giza & Desert</span><h2 class="photo-title">Golden Sunset Over the Desert</h2></div></figcaption>
+        <figure class="card" data-cat="giza" data-title="Desert Sunset" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp" alt="Desert sunset" loading="lazy">
+          <figcaption class="card-meta"><div><small>Giza & Desert</small><h2>Desert Sunset</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="giza" data-title="Dunes & Safari Route" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-camel-safari.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-camel-safari.webp" alt="Desert camel safari in Egypt" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Giza & Desert</span><h2 class="photo-title">Dunes & Safari Route</h2></div></figcaption>
+        <figure class="card" data-cat="giza" data-title="Desert Camel Safari" data-tag="Giza & Desert" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-camel-safari.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-camel-safari.webp" alt="Desert camel safari" loading="lazy">
+          <figcaption class="card-meta"><div><small>Giza & Desert</small><h2>Desert Camel Safari</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card is-wide" data-cat="aswan" data-title="Philae Temple Sanctuary" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Temple in Aswan" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Philae Temple Sanctuary</h2></div></figcaption>
+        <figure class="card wide" data-cat="aswan" data-title="Philae Temple Sanctuary" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-egyptian-heritage-site-aswan-egypt-x199_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Temple" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Philae Temple Sanctuary</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="aswan" data-title="Isis Ritual Reliefs" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-religious-ritual-scenes-aswan-egypt-a202_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-religious-ritual-scenes-aswan-egypt-a202_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Temple ritual scenes" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Isis Ritual Reliefs</h2></div></figcaption>
+        <figure class="card" data-cat="aswan" data-title="Isis Ritual Reliefs" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-religious-ritual-scenes-aswan-egypt-a202_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-religious-ritual-scenes-aswan-egypt-a202_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Isis reliefs" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Isis Ritual Reliefs</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="aswan" data-title="Sacred Wall Inscriptions" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-egyptian-wall-inscriptions-aswan-egypt-b255_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-egyptian-wall-inscriptions-aswan-egypt-b255_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae sacred wall inscriptions" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Sacred Wall Inscriptions</h2></div></figcaption>
+        <figure class="card" data-cat="aswan" data-title="Sacred Wall Inscriptions" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-egyptian-wall-inscriptions-aswan-egypt-b255_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-egyptian-wall-inscriptions-aswan-egypt-b255_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Wall inscriptions" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Sacred Wall Inscriptions</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="aswan" data-title="Carved Stone Heritage" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae wall carvings" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Carved Stone Heritage</h2></div></figcaption>
+        <figure class="card" data-cat="aswan" data-title="Carved Stone Heritage" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-sacred-wall-carvings-aswan-egypt-e232_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Wall carvings" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Carved Stone Heritage</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="aswan" data-title="Philae Hieroglyphic Panels" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-temple-wall-inscriptions-aswan-egypt-y226_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-temple-wall-inscriptions-aswan-egypt-y226_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae temple wall inscriptions" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Philae Hieroglyphic Panels</h2></div></figcaption>
+        <figure class="card" data-cat="aswan" data-title="Philae Hieroglyphic Panels" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-temple-wall-inscriptions-aswan-egypt-y226_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-temple-wall-inscriptions-aswan-egypt-y226_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae panels" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Philae Hieroglyphic Panels</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="aswan" data-title="Temple Relief Detail" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-carvings-aswan-egypt-l187_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-carvings-aswan-egypt-l187_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae Isis wall carvings" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Temple Relief Detail</h2></div></figcaption>
+        <figure class="card" data-cat="aswan" data-title="Temple Relief Detail" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-carvings-aswan-egypt-l187_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-carvings-aswan-egypt-l187_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Temple relief" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Temple Relief Detail</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="aswan" data-title="Sanctuary Narrative Inscriptions" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-inscriptions-aswan-egypt-v197_hero-section-egypt-pyramids-holiday-tour2.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-inscriptions-aswan-egypt-v197_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Philae wall inscriptions" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Aswan & Philae</span><h2 class="photo-title">Sanctuary Narrative Inscriptions</h2></div></figcaption>
+        <figure class="card" data-cat="aswan" data-title="Sanctuary Inscriptions" data-tag="Aswan & Philae" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-inscriptions-aswan-egypt-v197_hero-section-egypt-pyramids-holiday-tour2.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-wall-inscriptions-aswan-egypt-v197_hero-section-egypt-pyramids-holiday-tour2.webp" alt="Sanctuary inscriptions" loading="lazy">
+          <figcaption class="card-meta"><div><small>Aswan & Philae</small><h2>Sanctuary Inscriptions</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card is-wide" data-cat="luxor" data-title="Luxor Temple Colonnade" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Luxor%20Temple.webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Luxor%20Temple.webp" alt="Luxor Temple in Egypt" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Luxor Temple Colonnade</h2></div></figcaption>
+        <figure class="card wide" data-cat="luxor" data-title="Luxor Temple" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Luxor%20Temple.webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Luxor%20Temple.webp" alt="Luxor Temple" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Luxor Temple</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Great Precinct" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp" alt="Karnak Temple" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Great Precinct</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Great Precinct" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp" alt="Karnak 1" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Great Precinct</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Avenue & Columns" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(2).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(2).webp" alt="Karnak Temple columns" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Avenue & Columns</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Columns" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(2).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(2).webp" alt="Karnak 2" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Columns</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Monumental Stonework" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(3).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(3).webp" alt="Karnak Temple stonework" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Monumental Stonework</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Stonework" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(3).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(3).webp" alt="Karnak 3" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Stonework</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Courtyard Perspective" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(4).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(4).webp" alt="Karnak courtyard" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Courtyard Perspective</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Courtyard" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(4).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(4).webp" alt="Karnak 4" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Courtyard</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Pylon & Shadow Study" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(5).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(5).webp" alt="Karnak pylon" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Pylon & Shadow Study</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Pylon" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(5).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(5).webp" alt="Karnak 5" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Pylon</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Hypostyle Vista" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(6).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(6).webp" alt="Karnak vista" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Hypostyle Vista</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Vista" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(6).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(6).webp" alt="Karnak 6" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Vista</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Sacred Axis in Luxor" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(7).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(7).webp" alt="Karnak axis" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Sacred Axis in Luxor</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Sacred Axis" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(7).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(7).webp" alt="Karnak 7" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Sacred Axis</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Sunlit Sanctuary Pillars" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(8).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(8).webp" alt="Karnak pillars" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Sunlit Sanctuary Pillars</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Sanctuary Pillars" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(8).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(8).webp" alt="Karnak 8" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Sanctuary Pillars</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Relief Gallery" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(15).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(15).webp" alt="Karnak relief" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Relief Gallery</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Karnak Reliefs" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(15).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(15).webp" alt="Karnak 15" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Karnak Reliefs</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Inner Chamber Architecture" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(16).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(16).webp" alt="Karnak chamber" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Inner Chamber Architecture</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Inner Chamber" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(16).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(16).webp" alt="Karnak 16" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Inner Chamber</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Obelisk & Courtyard" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(17).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(17).webp" alt="Karnak courtyard" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Obelisk & Courtyard</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Obelisk Courtyard" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(17).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(17).webp" alt="Karnak 17" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Obelisk Courtyard</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Corridor Light" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(18).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(18).webp" alt="Karnak corridor" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Corridor Light</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Corridor Light" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(18).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(18).webp" alt="Karnak 18" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Corridor Light</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Ancient Stone Horizons" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(19).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(19).webp" alt="Karnak temple" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Ancient Stone Horizons</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Stone Horizons" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(19).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(19).webp" alt="Karnak 19" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Stone Horizons</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Karnak Processional Frame" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(22).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(22).webp" alt="Karnak processional" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Karnak Processional Frame</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Processional Frame" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(22).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(22).webp" alt="Karnak 22" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Processional Frame</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Sanctuary Gateways" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(23).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(23).webp" alt="Karnak gateways" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Sanctuary Gateways</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Sanctuary Gateways" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(23).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(23).webp" alt="Karnak 23" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Sanctuary Gateways</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
-        <figure class="photo-card" data-cat="luxor" data-title="Upper Egypt Heritage Frame" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(26).webp">
-          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(26).webp" alt="Karnak heritage" loading="lazy">
-          <figcaption class="photo-meta"><div><span class="photo-tag">Luxor & Karnak</span><h2 class="photo-title">Upper Egypt Heritage Frame</h2></div></figcaption>
+        <figure class="card" data-cat="luxor" data-title="Upper Egypt Heritage" data-tag="Luxor & Karnak" data-src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(26).webp">
+          <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(26).webp" alt="Karnak 26" loading="lazy">
+          <figcaption class="card-meta"><div><small>Luxor & Karnak</small><h2>Upper Egypt Heritage</h2></div><button type="button" class="copy-btn">Copy URL</button></figcaption>
         </figure>
-
       </div>
     </div>
   </section>
 
-  <section class="program-return-band">
-    <div class="container return-band-grid">
+  <section class="return-band">
+    <div class="container return-inner">
       <div>
-        <span class="eyebrow">SEAMLESS UX FLOW</span>
-        <h2>Ready to Attach Visuals to a Program?</h2>
-        <p>Return directly to your core TripToDeal pages or share a tailored Egypt itinerary with your clients and B2B partners.</p>
+        <span class="eyebrow">CONTINUE PLANNING</span>
+        <h2>Back to Your Programs</h2>
+        <p>Move straight into tours, sports delegations or B2B contracting.</p>
       </div>
-      <div class="return-cards">
-        <a href="/egypt-programs/" class="return-tile">
-          <strong>Egypt Programs</strong>
-          <span>Classic & Nile itineraries →</span>
-        </a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/" class="return-tile">
-          <strong>Hockey & Sports Tours</strong>
-          <span>Team camps & extensions →</span>
-        </a>
-        <a href="/partnership/" class="return-tile">
-          <strong>B2B Partnership</strong>
-          <span>Net contracting & DMCs →</span>
-        </a>
-        <a href="/contact/" class="return-tile">
-          <strong>Cairo Operations Desk</strong>
-          <span>Custom proposal request →</span>
-        </a>
+      <div class="return-btns">
+        <a href="/tours.html" class="btn-gold">Egypt Programs (Tours)</a>
+        <a href="/sports-tourism/" class="btn-light">Sports Tourism</a>
+        <a href="/partnership.html" class="btn-light">B2B Partnership</a>
       </div>
     </div>
   </section>
@@ -573,38 +355,53 @@
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
   <div class="lightbox-box">
     <div class="lightbox-stage">
-      <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+      <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
       <img id="lbImg" src="" alt="">
-      <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next image">›</button>
+      <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
     </div>
     <div class="lightbox-bar">
-      <div>
-        <small id="lbTag"></small>
-        <h3 id="lbTitle"></h3>
-      </div>
+      <div><small id="lbTag"></small><h3 id="lbTitle"></h3></div>
       <div class="lb-actions">
-        <button type="button" class="icon-btn" id="lbCopy">Copy Direct Image URL</button>
-        <a href="/egypt-programs/" class="btn-gold" style="padding:9px 16px;font-size:0.82rem;">Back to Programs</a>
-        <button type="button" class="icon-btn" id="lbClose">Close ✕</button>
+        <button type="button" class="copy-btn" id="lbCopy">Copy URL</button>
+        <a href="/tours.html" class="btn-gold" style="padding:8px 16px;font-size:0.82rem;">Back to Tours</a>
+        <button type="button" class="copy-btn" id="lbClose">Close ✕</button>
       </div>
     </div>
   </div>
 </div>
 
-<div class="toast" id="toast" role="status" aria-live="polite">Direct image URL copied</div>
+<div class="toast" id="toast" role="status" aria-live="polite">URL copied</div>
 
-<a class="wa-float" href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20I%20would%20like%20to%20build%20a%20program%20using%20your%20gallery." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-  <span>WhatsApp</span>
+<a class="wa-float" href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20I%20would%20like%20help%20with%20an%20Egypt%20program." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+  <span class="wa-label">WhatsApp</span>
 </a>
 
 <footer class="site-footer">
-  <div class="container footer-row">
-    <p style="margin:0;">© <span id="year">2026</span> TripToDeal Travel Services · Cairo, Egypt</p>
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/egypt-programs/">Egypt Programs</a>
-      <a href="/sports-tourism/field-hockey-tours-egypt/">Hockey & Sports</a>
-      <a href="/contact/">Contact</a>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/images/triptodeal-logo.png" alt="TripToDeal Travel Services" class="footer-logo" loading="lazy">
+        <p>Egypt Destination Management Company coordinating inbound tours, Nile cruises, educational groups and sports delegations since 2009.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <a href="/">Home</a>
+        <a href="/about-us.html">About Us</a>
+        <a href="/tours.html">Egypt Programs</a>
+        <a href="/sports-tourism/">Sports Tourism</a>
+        <a href="/partnership.html">B2B Partnership</a>
+      </div>
+      <div class="footer-col">
+        <h3>Cairo Operations Desk</h3>
+        <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
+        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
+        <a href="tel:+201144454404">+20 114 445 4404</a>
+        <p>Cairo, Egypt</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin:0;">© <span id="year">2026</span> TripToDeal Travel Services. All Rights Reserved.</p>
+      <p style="margin:0;">Inbound Travel & Destination Management – Egypt</p>
     </div>
   </div>
 </footer>
@@ -615,105 +412,40 @@
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
     const pills = Array.from(document.querySelectorAll(".pill"));
-    const cards = Array.from(document.querySelectorAll(".photo-card"));
-
+    const cards = Array.from(document.querySelectorAll(".card"));
     pills.forEach(pill => {
       pill.addEventListener("click", () => {
-        const filter = pill.dataset.filter;
-        pills.forEach(p => {
-          p.classList.toggle("is-active", p === pill);
-          p.setAttribute("aria-selected", p === pill ? "true" : "false");
-        });
-        cards.forEach(card => {
-          card.hidden = filter !== "all" && card.dataset.cat !== filter;
-        });
+        const f = pill.dataset.filter;
+        pills.forEach(p => { p.classList.toggle("is-active", p === pill); p.setAttribute("aria-selected", p === pill ? "true" : "false"); });
+        cards.forEach(c => { c.hidden = f !== "all" && c.dataset.cat !== f; });
       });
     });
 
     const toast = document.getElementById("toast");
-    let toastTimer;
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add("is-visible");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2200);
-    }
+    let t;
+    function notify(msg) { toast.textContent = msg; toast.classList.add("is-visible"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("is-visible"), 2000); }
+    function copy(url) { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(() => notify("URL copied")); else notify(url); }
 
-    function copyUrl(url) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(() => showToast("Direct image URL copied"));
-      } else {
-        showToast(url);
-      }
-    }
-
-    document.querySelectorAll(".copy-url").forEach(btn => {
-      btn.addEventListener("click", e => {
-        e.stopPropagation();
-        const card = btn.closest(".photo-card");
-        copyUrl(card.dataset.src);
-      });
+    document.querySelectorAll(".copy-btn").forEach(btn => {
+      if (btn.id === "lbCopy" || btn.id === "lbClose") return;
+      btn.addEventListener("click", e => { e.stopPropagation(); copy(btn.closest(".card").dataset.src); });
     });
 
-    const lightbox = document.getElementById("lightbox");
+    const lb = document.getElementById("lightbox");
     const lbImg = document.getElementById("lbImg");
     const lbTag = document.getElementById("lbTag");
     const lbTitle = document.getElementById("lbTitle");
-    let visibleCards = [];
-    let currentIndex = 0;
-
-    function openLightbox(card) {
-      visibleCards = cards.filter(c => !c.hidden);
-      currentIndex = Math.max(0, visibleCards.indexOf(card));
-      renderLightbox();
-      lightbox.classList.add("is-open");
-      document.body.style.overflow = "hidden";
-    }
-
-    function renderLightbox() {
-      const card = visibleCards[currentIndex];
-      if (!card) return;
-      lbImg.src = card.dataset.src;
-      lbImg.alt = card.dataset.title;
-      lbTag.textContent = card.dataset.tag;
-      lbTitle.textContent = card.dataset.title;
-    }
-
-    function closeLightbox() {
-      lightbox.classList.remove("is-open");
-      document.body.style.overflow = "";
-    }
-
-    cards.forEach(card => {
-      card.addEventListener("click", () => openLightbox(card));
-    });
-
-    document.getElementById("lbClose").addEventListener("click", closeLightbox);
-    document.getElementById("lbPrev").addEventListener("click", () => {
-      if (!visibleCards.length) return;
-      currentIndex = (currentIndex - 1 + visibleCards.length) % visibleCards.length;
-      renderLightbox();
-    });
-    document.getElementById("lbNext").addEventListener("click", () => {
-      if (!visibleCards.length) return;
-      currentIndex = (currentIndex + 1) % visibleCards.length;
-      renderLightbox();
-    });
-    document.getElementById("lbCopy").addEventListener("click", () => {
-      const card = visibleCards[currentIndex];
-      if (card) copyUrl(card.dataset.src);
-    });
-
-    lightbox.addEventListener("click", e => {
-      if (e.target === lightbox) closeLightbox();
-    });
-
-    document.addEventListener("keydown", e => {
-      if (!lightbox.classList.contains("is-open")) return;
-      if (e.key === "Escape") closeLightbox();
-      if (e.key === "ArrowLeft") document.getElementById("lbPrev").click();
-      if (e.key === "ArrowRight") document.getElementById("lbNext").click();
-    });
+    let visible = [], idx = 0;
+    function render() { const c = visible[idx]; if (!c) return; lbImg.src = c.dataset.src; lbImg.alt = c.dataset.title; lbTag.textContent = c.dataset.tag; lbTitle.textContent = c.dataset.title; }
+    function open(c) { visible = cards.filter(x => !x.hidden); idx = Math.max(0, visible.indexOf(c)); render(); lb.classList.add("is-open"); document.body.style.overflow = "hidden"; }
+    function close() { lb.classList.remove("is-open"); document.body.style.overflow = ""; }
+    cards.forEach(c => c.addEventListener("click", () => open(c)));
+    document.getElementById("lbClose").addEventListener("click", close);
+    document.getElementById("lbPrev").addEventListener("click", () => { if (!visible.length) return; idx = (idx - 1 + visible.length) % visible.length; render(); });
+    document.getElementById("lbNext").addEventListener("click", () => { if (!visible.length) return; idx = (idx + 1) % visible.length; render(); });
+    document.getElementById("lbCopy").addEventListener("click", () => { if (visible[idx]) copy(visible[idx].dataset.src); });
+    lb.addEventListener("click", e => { if (e.target === lb) close(); });
+    document.addEventListener("keydown", e => { if (!lb.classList.contains("is-open")) return; if (e.key === "Escape") close(); if (e.key === "ArrowLeft") document.getElementById("lbPrev").click(); if (e.key === "ArrowRight") document.getElementById("lbNext").click(); });
   })();
 </script>
 
