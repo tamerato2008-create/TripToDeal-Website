@@ -45,11 +45,27 @@
   <link rel="stylesheet" href="styles.css">
 
   <style>
+    .tdd-topbar a {
+      color: #FFF0CC !important;
+      text-decoration: underline !important;
+      text-decoration-thickness: 2px !important;
+      text-underline-offset: 4px !important;
+      font-weight: 800;
+    }
+    .tour-subnav {
+      background: #FAF7F2;
+      border-bottom: 1px solid rgba(10, 25, 40, 0.16);
+    }
+    .tour-subnav a {
+      color: #0A1928 !important;
+      font-weight: 600;
+    }
     .card-media {
       margin-bottom: 12px;
       border-radius: 10px;
       overflow: hidden;
       aspect-ratio: 16 / 10;
+      background: #0A1928;
     }
     .card-media img {
       display: block;
@@ -67,7 +83,7 @@
     .sector-card,
     .related-tour-card {
       background: #FFFFFF;
-      border: 1px solid rgba(10, 25, 40, 0.12);
+      border: 1px solid rgba(10, 25, 40, 0.14);
       border-radius: 14px;
       padding: 16px;
       box-shadow: 0 8px 24px rgba(10, 25, 40, 0.05);
@@ -85,7 +101,7 @@
     .related-tour-card p {
       margin: 0 0 14px;
       font-size: 0.94rem;
-      color: #4F6170;
+      color: #2D3E4E;
       line-height: 1.6;
     }
     .sector-tag {
@@ -94,18 +110,72 @@
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: #8F6B2E;
+      color: #6E4B12;
     }
     .related-tour-link {
       color: #0A1928;
       font-weight: 700;
-      text-decoration: none;
+      text-decoration: underline;
       font-size: 0.92rem;
     }
     .related-tour-link:hover {
-      color: #8F6B2E;
+      color: #6E4B12;
+    }
+    .enquiry-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .button-whatsapp {
+      background: #146C38;
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+    }
+    .button-whatsapp:hover {
+      background: #0F542B;
+    }
+    .tdd-footer-col a {
+      color: rgba(250, 247, 242, 0.92);
+    }
+    .tdd-footer-col a:hover {
+      color: #FFF0CC;
     }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TouristTrip",
+    "name": "9-Day Egypt Tour: Cairo, Nile Cruise & Hurghada",
+    "description": "9-day Egypt itinerary: 2 nights in Cairo, a 3-night Nile cruise from Aswan to Luxor, and 3 nights in Hurghada on the Red Sea.",
+    "duration": "P9D",
+    "url": "https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/",
+    "image": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp",
+    "provider": {
+      "@type": "TravelAgency",
+      "name": "TripToDeal Travel Services",
+      "url": "https://triptodeal.com",
+      "logo": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://triptodeal.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Tours", "item": "https://triptodeal.com/tours.html" },
+      { "@type": "ListItem", "position": 3, "name": "9-Day Cairo, Nile Cruise & Hurghada", "item": "https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/" }
+    ]
+  }
+  </script>
 </head>
 
 <body data-shell-slot>
@@ -137,11 +207,11 @@
 
       <nav id="tdd-main-menu" class="tdd-nav" aria-label="Main navigation">
         <a href="/">Home</a>
-        <a href="/about-us/">About Us</a>
-        <a href="/tours" aria-current="page">Tours</a>
-        <a href="/sports-tourism-in-egypt/">Sports</a>
-        <a href="/partnership/">Partnership</a>
-        <a href="/contact/">Contact</a>
+        <a href="/about-us.html">About Us</a>
+        <a href="/tours.html" aria-current="page">Tours</a>
+        <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+        <a href="/partnership.html">Partnership</a>
+        <a href="/contact-us">Contact</a>
         <a class="tdd-nav-cta" href="/partner-with-us/">Partner With Us ↗</a>
       </nav>
     </div>
@@ -159,6 +229,7 @@
       <a href="#accommodation">Accommodation</a>
       <a href="#notes">Notes</a>
       <a href="#related-tours">Related Tours</a>
+      <a href="/gallery/?cat=nile&from=nile-cruise-luxor-hurghada-9-days">Gallery Archive</a>
       <a href="#enquire">Enquire</a>
     </div>
   </nav>
@@ -618,38 +689,38 @@
               </div>
               <span class="sector-tag">8 Days · 7 Nights</span>
               <h3>Cairo, Nile Cruise & Alexandria</h3>
-              <p>Combines Upper Egypt cruising with historic Cairo and a Mediterranean night in Alexandria.</p>
+              <p>3 nights in Cairo, 3 nights sailing from Aswan to Luxor, and 1 night on the Mediterranean coast.</p>
             </div>
-            <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html" class="related-tour-link">View 8-Day Alex Programme →</a>
+            <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days/" class="related-tour-link">View 8-Day Cultural Route →</a>
           </article>
 
           <article class="related-tour-card">
             <div>
               <div class="card-media">
                 <img
-                  src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp"
-                  alt="Karnak Temple hub for browsing all Egypt tours"
+                  src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp"
+                  alt="All Egypt tour packages portfolio"
                   width="640" height="400" loading="lazy" decoding="async">
               </div>
               <span class="sector-tag">Full DMC Portfolio</span>
               <h3>All Egypt Tours & B2B Routing</h3>
-              <p>Browse FIT, group, educational, and custom Nile itineraries managed from Cairo.</p>
+              <p>Compare FIT, group, educational, and sports tourism packages across Egypt.</p>
             </div>
-            <a href="/tours" class="related-tour-link">Explore All Tours →</a>
+            <a href="/tours.html" class="related-tour-link">Explore All Tours →</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="cta" id="enquire">
+    <section class="section" id="enquire">
       <div class="container">
-        <span class="section-kicker" style="color:var(--gold-light)">Plan Your Journey</span>
-        <h2>Request This Itinerary</h2>
-        <p>Tell us your travel dates and group size — we'll send a tailored quotation within 24 hours.</p>
-        <div class="action-row">
-          <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20quote%20for%20the%209-Day%20Egypt%20Tour%20(Cairo%2C%20Nile%20Cruise%20%26%20Hurghada)." target="_blank" rel="noopener noreferrer" class="button button-whatsapp">WhatsApp Operations Desk ↗</a>
-          <a href="mailto:reservations@triptodeal.com?subject=Quote%20Request%20%E2%80%94%209-Day%20Egypt%20Tour" class="button">Request a Quote</a>
-          <a href="itinerary.pdf" class="button button-outline">Download PDF</a>
+        <span class="section-kicker">Operations Desk</span>
+        <h2 class="section-title">Request Your 9-Day Proposal</h2>
+        <p class="section-intro">Coordinate dates, cruise tiers, Red Sea resort categories, and group allocations directly with our Cairo desk.</p>
+        <div class="enquiry-actions">
+          <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20quote%20for%20the%209-Day%20Cairo%2C%20Nile%20Cruise%20%26%20Hurghada%20Tour." target="_blank" rel="noopener noreferrer" class="button-whatsapp">WhatsApp Operations Desk ↗</a>
+          <a href="mailto:info@triptodeal.com?subject=9-Day%20Cairo%2C%20Nile%20Cruise%20%26%20Hurghada%20Enquiry" class="button">Email Operations Desk</a>
+          <a href="/contact-us" class="button button-outline">Contact Page</a>
         </div>
       </div>
     </section>
@@ -665,27 +736,28 @@
               <img
                 src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png"
                 alt="TripToDeal Travel Services"
-                width="260" height="72"
+                width="210" height="54"
                 loading="lazy" decoding="async">
             </span>
           </a>
           <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
-          <a href="/about-us/" class="tdd-footer-more">Discover TripToDeal →</a>
+          <a href="/about-us.html" class="tdd-footer-more">Discover TripToDeal →</a>
           <div class="tdd-footer-social" aria-label="Social media">
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://www.facebook.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+            <a href="https://www.linkedin.com/in/tamer-abdelaal-25b8191a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
           </div>
         </div>
 
         <div class="tdd-footer-col">
           <h3>Discover</h3>
           <a href="/">Home</a>
-          <a href="/about-us/">About Us</a>
-          <a href="/tours">Tours</a>
-          <a href="/sports-tourism-in-egypt/">Sports Tourism</a>
-          <a href="/partnership/">Partnerships</a>
-          <a href="/contact/">Contact Us</a>
+          <a href="/about-us.html">About Us</a>
+          <a href="/tours.html">Tours</a>
+          <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+          <a href="/gallery/">Visual Gallery</a>
+          <a href="/partnership.html">Partnerships</a>
+          <a href="/contact-us">Contact Us</a>
         </div>
 
         <div class="tdd-footer-col">
@@ -693,102 +765,24 @@
           <a href="/tours/egypt/">Classic Egypt</a>
           <a href="/tours/nile-cruises/">Nile Cruises</a>
           <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
-          <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-          <a href="/sports-tourism-in-egypt/">Sports Tourism</a>
-          <a href="/partnership/">B2B Partnerships</a>
+          <a href="/images/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
         </div>
 
-        <div class="tdd-footer-col tdd-footer-contact">
-          <h3>Contact Our Team</h3>
+        <div class="tdd-footer-col">
+          <h3>Cairo Operations Desk</h3>
           <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
-          <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
-          <div class="tdd-footer-meta">
-            <span>Mobile & WhatsApp</span>
-            <a href="tel:+201144454404">+20 114 445 4404</a>
-            <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20to%20connect%20with%20operations." target="_blank" rel="noopener noreferrer">WhatsApp Operations Desk ↗</a>
-          </div>
-          <a href="/contact/" class="tdd-footer-btn">Contact Us ↗</a>
+          <a href="tel:+201144454404">+20 114 445 4404</a>
+          <p>Cairo, Egypt</p>
         </div>
       </div>
 
       <div class="tdd-footer-bottom">
-        <span>© <span id="year">2026</span> TripToDeal Travel Services. All Rights Reserved.</span>
-        <span>Inbound Travel & Destination Management – Egypt</span>
-        <a href="/partner-with-us/">Business Enquiries</a>
+        <span>© TripToDeal Travel Services · Cairo, Egypt</span>
+        <a href="/gallery/">Gallery</a>
       </div>
     </div>
   </footer>
-
-  <script defer>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    (function () {
-      var btn = document.querySelector('.tdd-menu-toggle');
-      var nav = document.getElementById('tdd-main-menu');
-      if (!btn || !nav) return;
-      btn.addEventListener('click', function () {
-        var open = nav.classList.toggle('is-open');
-        btn.setAttribute('aria-expanded', String(open));
-      });
-    })();
-  </script>
   <!-- /FOOTER_SLOT -->
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TouristTrip",
-    "name": "9-Day Egypt Tour: Cairo, Nile Cruise & Hurghada",
-    "description": "9-day Egypt itinerary: 2 nights in Cairo, a 3-night Nile cruise from Aswan to Luxor, and 3 nights in Hurghada on the Red Sea.",
-    "url": "https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/",
-    "image": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp",
-    "touristType": ["Cultural Tourism", "Historical Tourism", "Leisure"],
-    "itinerary": {
-      "@type": "ItemList",
-      "numberOfItems": 9,
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Arrival in Cairo" },
-        { "@type": "ListItem", "position": 2, "name": "Pyramids, Sphinx & Grand Egyptian Museum" },
-        { "@type": "ListItem", "position": 3, "name": "Cairo to Aswan & Philae Temple" },
-        { "@type": "ListItem", "position": 4, "name": "Kom Ombo Temple" },
-        { "@type": "ListItem", "position": 5, "name": "Edfu Temple & Sailing to Luxor" },
-        { "@type": "ListItem", "position": 6, "name": "Luxor to Hurghada" },
-        { "@type": "ListItem", "position": 7, "name": "Hurghada Red Sea Leisure" },
-        { "@type": "ListItem", "position": 8, "name": "Hurghada Second Day" },
-        { "@type": "ListItem", "position": 9, "name": "Hurghada to Cairo & Departure" }
-      ]
-    },
-    "provider": {
-      "@type": "TravelAgency",
-      "name": "TripToDeal",
-      "url": "https://triptodeal.com"
-    }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://triptodeal.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Tours", "item": "https://triptodeal.com/tours" },
-      { "@type": "ListItem", "position": 3, "name": "Egypt", "item": "https://triptodeal.com/tours/egypt/" },
-      { "@type": "ListItem", "position": 4, "name": "9-Day Egypt Tour", "item": "https://triptodeal.com/tours/egypt/nile-cruise-luxor-hurghada-9-days/" }
-    ]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "TripToDeal",
-    "url": "https://triptodeal.com",
-    "logo": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png",
-    "description": "Destination Management Company specialising in inbound travel to Egypt.",
-    "areaServed": "EG"
-  }
-  </script>
 
   <script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
 </body>
