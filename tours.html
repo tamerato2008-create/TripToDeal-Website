@@ -24,7 +24,7 @@
   <meta property="og:title" content="Egypt Tours & Bespoke Itineraries | TripToDeal DMC">
   <meta property="og:description" content="Curated Egypt tours, Nile cruises, and tailor-made group programs coordinated on the ground in Egypt.">
   <meta property="og:url" content="https://triptodeal.com/tours.html">
-  <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
+  <meta property="og:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
@@ -32,7 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Egypt Tours & Bespoke Itineraries | TripToDeal DMC">
   <meta name="twitter:description" content="Curated Egypt tours, Nile cruises, and tailor-made group programs coordinated on the ground in Egypt.">
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,11 +45,11 @@
     :root {
       --navy: #0A1928;
       --cream: #FAF7F2;
-      --soft: #F3EEE5;
+      --soft: #F2ECE2;
       --gold: #C6A46A;
-      --gold-dark: #7A581E;
-      --muted: #465766;
-      --border: rgba(10, 25, 40, 0.14);
+      --gold-dark: #5C3F0E;
+      --muted: #3A4B5A;
+      --border: rgba(10, 25, 40, 0.16);
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -59,13 +59,18 @@
       color: var(--navy);
       line-height: 1.65;
     }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #C6A46A;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
     .tdd-container, .container { width: min(1200px, 92%); margin: 0 auto; }
     .section { padding: 64px 0; }
     .section-soft { background: var(--soft); }
 
     .tdd-topbar {
       background: var(--navy);
-      color: #F4F6F8;
+      color: #F8FAFC;
       font-size: 12px;
       letter-spacing: 0.06em;
     }
@@ -83,13 +88,6 @@
       text-decoration-thickness: 2px;
       text-underline-offset: 4px;
       font-weight: 800;
-    }
-    .tdd-topbar a:hover,
-    .tdd-topbar a:focus-visible {
-      color: #FFFFFF;
-      outline: 2px solid #FFF0CC;
-      outline-offset: 2px;
-      border-radius: 2px;
     }
 
     .tdd-header {
@@ -111,14 +109,14 @@
     .tdd-logo-plate img { display: block; width: auto; height: 48px; object-fit: contain; }
     .tdd-nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
     .tdd-nav a { color: var(--navy); text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap; }
-    .tdd-nav a:hover { color: var(--gold-dark); }
-    .tdd-nav a.tdd-nav-cta { background: var(--navy); color: #FFFFFF; padding: 10px 16px; border-radius: 8px; }
+    .tdd-nav a:hover, .tdd-nav a[aria-current="page"] { color: var(--gold-dark); text-decoration: underline; text-underline-offset: 4px; }
+    .tdd-nav a.tdd-nav-cta { background: var(--navy); color: #FFFFFF; padding: 10px 16px; border-radius: 8px; text-decoration: none; }
     .tdd-menu-toggle { display: none; background: transparent; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
     .tdd-menu-toggle span { display: block; width: 20px; height: 2px; background: var(--navy); margin: 4px 0; }
 
     .eyebrow {
       display: inline-block; font-size: 12px; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; color: #E2C692; margin-bottom: 10px;
+      letter-spacing: 0.12em; text-transform: uppercase; color: #F3D59B; margin-bottom: 10px;
     }
     .eyebrow.dark { color: var(--gold-dark); }
     .section-title {
@@ -130,34 +128,38 @@
     .section-intro { max-width: 760px; color: var(--muted); margin: 0 0 24px; }
 
     .tours-hero {
-      background: linear-gradient(135deg, #0A1928 0%, #16334A 100%);
+      background: linear-gradient(135deg, #07131F 0%, #122C42 60%, #1B3A4B 100%);
       color: #FFFFFF;
       padding: 68px 0;
     }
     .tours-hero-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 36px;
       align-items: center;
     }
     .tours-hero h1 {
       margin: 0 0 14px;
       font-family: 'Playfair Display', serif;
-      font-size: clamp(2.1rem, 4.4vw, 3.2rem);
-      line-height: 1.15;
+      font-size: clamp(2.15rem, 4.4vw, 3.25rem);
+      line-height: 1.14;
+      color: #FFFFFF;
     }
-    .tours-hero p { margin: 0 0 20px; color: rgba(255,255,255,0.9); }
+    .tours-hero p { margin: 0 0 20px; color: #F1F5F9; font-size: 1.02rem; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
     .hero-media {
+      position: relative;
       border-radius: 16px; overflow: hidden;
-      border: 1px solid rgba(198,164,106,0.4);
+      border: 1px solid rgba(243, 213, 155, 0.55);
       aspect-ratio: 16 / 10;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+      background: #0A1928;
     }
     .hero-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.88rem; color: rgba(255,255,255,0.9); }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.88rem; color: #FFFFFF; }
     .hero-pills span {
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(243, 213, 155, 0.35);
       padding: 6px 12px; border-radius: 999px;
     }
 
@@ -179,11 +181,13 @@
     .tour-card, .dest-card, .std-card {
       background: #FFFFFF; border: 1px solid var(--border);
       border-radius: 14px; padding: 18px;
-      box-shadow: 0 8px 24px rgba(10, 25, 40, 0.05);
+      box-shadow: 0 8px 24px rgba(10, 25, 40, 0.06);
       display: flex; flex-direction: column; justify-content: space-between;
       text-decoration: none; color: inherit;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .card-media { aspect-ratio: 16 / 10; border-radius: 10px; overflow: hidden; margin-bottom: 14px; }
+    .tour-card:hover, .dest-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .card-media { aspect-ratio: 16 / 10; border-radius: 10px; overflow: hidden; margin-bottom: 14px; background: #0A1928; }
     .card-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
     .card-tag {
       display: inline-block; font-size: 0.74rem; font-weight: 800;
@@ -192,35 +196,39 @@
     }
     .tour-card h3, .dest-card h3, .std-card h3 { margin: 0 0 8px; font-size: 1.12rem; color: var(--navy); }
     .tour-card p, .dest-card p, .std-card p { margin: 0 0 14px; font-size: 0.94rem; color: var(--muted); }
-    .card-link { font-weight: 700; font-size: 0.92rem; color: var(--navy); }
+    .card-link { font-weight: 700; font-size: 0.92rem; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
     .tour-card:hover .card-link, .dest-card:hover .card-link { color: var(--gold-dark); }
 
     .btn {
       display: inline-block; padding: 12px 20px; border-radius: 8px;
       text-decoration: none; font-weight: 700; font-size: 0.94rem;
     }
-    .btn-gold { background: #D8B97D; color: var(--navy); }
-    .btn-wa { background: #15803D; color: #FFFFFF; }
-    .btn-outline { border: 1px solid rgba(255,255,255,0.55); color: #FFFFFF; }
+    .btn-gold { background: #E3C792; color: var(--navy); }
+    .btn-gold:hover { background: #F3D59B; }
+    .btn-wa { background: #146C38; color: #FFFFFF; }
+    .btn-wa:hover { background: #0F542B; }
+    .btn-outline { border: 1px solid rgba(255, 255, 255, 0.7); color: #FFFFFF; }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
 
     .cta { background: var(--navy); color: #FFFFFF; padding: 64px 0; text-align: center; }
-    .cta h2 { margin: 0 0 10px; font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
-    .cta p { max-width: 680px; margin: 0 auto 22px; color: rgba(255,255,255,0.9); }
+    .cta h2 { margin: 0 0 10px; font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); color: #FFFFFF; }
+    .cta p { max-width: 680px; margin: 0 auto 22px; color: #E2E8F0; }
     .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
     .tdd-footer { background: var(--soft); color: var(--navy); border-top: 1px solid var(--border); padding: 48px 0 24px; }
     .tdd-footer-grid { display: grid; grid-template-columns: 1.25fr repeat(3, 1fr); gap: 28px; padding-bottom: 30px; }
     .tdd-footer-brand p { margin: 0 0 12px; color: var(--muted); font-size: 14px; max-width: 360px; }
-    .tdd-footer-more { display: inline-block; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: none; margin-bottom: 14px; }
+    .tdd-footer-more { display: inline-block; font-weight: 700; font-size: 14px; color: var(--navy); text-decoration: underline; margin-bottom: 14px; }
     .tdd-footer-social { display: flex; gap: 8px; }
     .tdd-footer-social a { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--border); background: #FFFFFF; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 700; }
     .tdd-footer-col h3 { margin: 0 0 12px; font-size: 14px; font-weight: 800; }
     .tdd-footer-col a { display: block; color: var(--muted); text-decoration: none; font-size: 13.5px; line-height: 1.95; }
+    .tdd-footer-col a:hover { color: var(--navy); text-decoration: underline; }
     .tdd-footer-meta { margin-top: 10px; display: flex; flex-direction: column; }
     .tdd-footer-meta span { font-size: 12px; font-weight: 700; color: var(--navy); }
-    .tdd-footer-btn { display: inline-block; margin-top: 12px; background: var(--navy); color: #FFFFFF !important; padding: 9px 14px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+    .tdd-footer-btn { display: inline-block; margin-top: 12px; background: var(--navy); color: #FFFFFF !important; padding: 9px 14px; border-radius: 8px; font-weight: 700; text-decoration: none !important; }
     .tdd-footer-bottom { border-top: 1px solid var(--border); padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
-    .tdd-footer-bottom a { color: var(--navy); text-decoration: none; font-weight: 600; }
+    .tdd-footer-bottom a { color: var(--navy); text-decoration: underline; font-weight: 600; }
 
     @media (max-width: 900px) {
       .tdd-menu-toggle { display: inline-block; }
@@ -286,7 +294,8 @@
       <a href="/">Home</a>
       <a href="/about-us.html">About Us</a>
       <a href="/tours.html" aria-current="page">Tours</a>
-      <a href="/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+      <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+      <a href="/gallery/">Gallery</a>
       <a href="/partnership.html">Partnership</a>
       <a href="/contact-us">Contact</a>
       <a class="tdd-nav-cta" href="/partnership.html">Partner With Us ↗</a>
@@ -306,6 +315,7 @@
       </p>
       <div class="hero-actions">
         <a href="#featured-tours" class="btn btn-gold">Explore Tour Portfolio →</a>
+        <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20B2B%20proposal%20for%20Egypt%20tours." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Desk ↗</a>
         <a href="/contact-us" class="btn btn-outline">Request Operator Quote</a>
       </div>
       <div class="hero-pills">
@@ -315,8 +325,8 @@
       </div>
     </div>
     <div class="hero-media">
-      <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Nile%20Aswan.webp"
-           alt="Nile cruise journey through Luxor and Aswan curated by TripToDeal"
+      <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp"
+           alt="Panoramic view of ancient Egypt monuments curated by TripToDeal"
            width="1200" height="750" fetchpriority="high" decoding="async">
     </div>
   </div>
@@ -346,7 +356,7 @@
       <a href="/tours/egypt/cairo-alexandria-tour-package-7-days/" class="tour-card" data-category="coastal">
         <div>
           <div class="card-media">
-            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp"
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-ride-giza-pyramids-egypt-tour.webp"
                  alt="7-Day Cairo and Alexandria Tour Package" width="640" height="400" loading="lazy" decoding="async">
           </div>
           <span class="card-tag">01 / 7 Days · Cairo & Alexandria</span>
@@ -509,7 +519,8 @@
         <a href="/">Home</a>
         <a href="/about-us.html">About Us</a>
         <a href="/tours.html">Tours</a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/gallery/">Visual Gallery</a>
         <a href="/partnership.html">Partnerships</a>
         <a href="/contact-us">Contact Us</a>
       </div>
@@ -520,7 +531,7 @@
         <a href="/tours/nile-cruises/">Nile Cruises</a>
         <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
         <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
         <a href="/partnership.html">B2B Partnerships</a>
       </div>
 
