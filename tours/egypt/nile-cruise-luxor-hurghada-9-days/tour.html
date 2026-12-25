@@ -39,17 +39,31 @@
   <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Unified Shell Stylesheet (Header, Menu, Logo Plate & 4-Column Footer) -->
   <link rel="stylesheet" href="/assets/shell.css">
-  <!-- Programme Page Stylesheet (Hero, Cards, Map, Itinerary & CTA) -->
   <link rel="stylesheet" href="styles.css">
 
   <style>
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: #0A1928;
+      color: #FFFFFF;
+      padding: 10px 16px;
+      z-index: 999;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      left: 12px;
+      top: 12px;
+      border-radius: 6px;
+    }
     .tdd-topbar a {
-      color: #FFF0CC !important;
-      text-decoration: underline !important;
-      text-decoration-thickness: 2px !important;
-      text-underline-offset: 4px !important;
+      color: #FFF0CC;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
       font-weight: 800;
     }
     .tour-subnav {
@@ -57,7 +71,7 @@
       border-bottom: 1px solid rgba(10, 25, 40, 0.16);
     }
     .tour-subnav a {
-      color: #0A1928 !important;
+      color: #0A1928;
       font-weight: 600;
     }
     .card-media {
@@ -121,11 +135,27 @@
     .related-tour-link:hover {
       color: #6E4B12;
     }
+    .enquiry-box {
+      background: #FAF7F2;
+      border: 1px solid rgba(10, 25, 40, 0.16);
+      border-radius: 16px;
+      padding: 28px;
+    }
     .enquiry-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       margin-top: 20px;
+    }
+    .button-primary-dark {
+      background: #0A1928;
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
     }
     .button-whatsapp {
       background: #146C38;
@@ -141,10 +171,10 @@
       background: #0F542B;
     }
     .tdd-footer-col a {
-      color: rgba(250, 247, 242, 0.92);
+      color: #2D3E4E;
     }
     .tdd-footer-col a:hover {
-      color: #FFF0CC;
+      color: #0A1928;
     }
   </style>
 
@@ -181,7 +211,6 @@
 <body data-shell-slot>
   <a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- HEADER_SLOT -->
   <div class="tdd-topbar" role="complementary" aria-label="Announcement">
     <div class="tdd-container tdd-topbar-inner">
       <span>EGYPT INBOUND TRAVEL & DESTINATION MANAGEMENT</span>
@@ -210,13 +239,13 @@
         <a href="/about-us.html">About Us</a>
         <a href="/tours.html" aria-current="page">Tours</a>
         <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports</a>
+        <a href="/gallery/">Gallery</a>
         <a href="/partnership.html">Partnership</a>
         <a href="/contact-us">Contact</a>
-        <a class="tdd-nav-cta" href="/partner-with-us/">Partner With Us ↗</a>
+        <a class="tdd-nav-cta" href="/partnership.html">Partner With Us ↗</a>
       </nav>
     </div>
   </header>
-  <!-- /HEADER_SLOT -->
 
   <nav class="tour-subnav" aria-label="Tour sections">
     <div class="tour-subnav-inner">
@@ -349,8 +378,8 @@
           <article class="highlight-card" style="--grad: linear-gradient(135deg, #2C7A7B 0%, #1A4D4E 100%);">
             <div class="card-media">
               <img
-                src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/84256146faac51b2477d0f3ba1693f9fde68fc70/images/philae-temple-explorer/philae-temple-isis-temple-wall-inscriptions-aswan-egypt-y226_hero-section-egypt-pyramids-holiday-tour2.webp"
-                alt="Coastal and heritage highlights for the Red Sea leg"
+                src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp"
+                alt="Panoramic Egypt travel extension toward the Red Sea coast"
                 width="640" height="400"
                 loading="lazy" decoding="async">
             </div>
@@ -366,7 +395,7 @@
       <div class="container">
         <span class="section-kicker">Curated Visual Cards</span>
         <h2 class="section-title">Experience Layers Across the 9 Days</h2>
-        <p class="section-intro">Distinct imagery per card — zero duplicate assets across the page.</p>
+        <p class="section-intro">Distinct imagery per card across heritage and transfer legs.</p>
 
         <div class="sector-cards-grid">
           <article class="sector-card">
@@ -415,8 +444,6 @@
             <rect width="800" height="900" fill="#E8F0F5"/>
             <path d="M 80 140 L 590 140 L 700 155 L 740 290 L 650 400 L 700 520 L 660 700 L 620 780 L 200 780 Z" fill="#F5EDDE" stroke="#C6A46A" stroke-width="2.5" stroke-linejoin="round"/>
             <path d="M 450 155 Q 460 280, 480 400 Q 500 500, 515 560 Q 525 620, 530 700 Q 532 740, 535 780" fill="none" stroke="#3B7A9E" stroke-width="4" stroke-linecap="round"/>
-            <path d="M 450 155 Q 410 185, 385 215" fill="none" stroke="#3B7A9E" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M 450 155 Q 490 195, 530 230" fill="none" stroke="#3B7A9E" stroke-width="2.5" stroke-linecap="round"/>
             <path d="M 455 235 Q 380 450, 530 690" fill="none" stroke="#C6A46A" stroke-width="2.5" stroke-dasharray="4 6" opacity="0.75"/>
             <path d="M 530 690 Q 526 650, 521 617 Q 518 590, 515 565" fill="none" stroke="#C6A46A" stroke-width="3.5" stroke-dasharray="10 6"/>
             <path d="M 515 565 L 585 465" fill="none" stroke="#C6A46A" stroke-width="3.5" stroke-dasharray="10 6"/>
@@ -432,16 +459,6 @@
             <text x="505" y="650" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11" font-weight="600" fill="#647386">Kom Ombo</text>
             <circle cx="530" cy="690" r="12" fill="#0A1928" stroke="#C6A46A" stroke-width="3"/>
             <text x="530" y="715" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="15" font-weight="800" fill="#0A1928">Aswan</text>
-            <text x="200" y="105" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#3B7A9E" letter-spacing="2">MEDITERRANEAN SEA</text>
-            <text x="730" y="450" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#3B7A9E" letter-spacing="2" transform="rotate(65 730 450)">RED SEA</text>
-            <g transform="translate(80, 830)">
-              <line x1="0" y1="0" x2="30" y2="0" stroke="#3B7A9E" stroke-width="4"/>
-              <text x="40" y="4" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#647386">Nile River</text>
-              <line x1="150" y1="0" x2="180" y2="0" stroke="#C6A46A" stroke-width="2.5" stroke-dasharray="4 6"/>
-              <text x="190" y="4" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#647386">Flight</text>
-              <line x1="280" y1="0" x2="310" y2="0" stroke="#C6A46A" stroke-width="3.5" stroke-dasharray="10 6"/>
-              <text x="320" y="4" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#647386">Cruise / Road</text>
-            </g>
           </svg>
         </div>
       </div>
@@ -458,7 +475,7 @@
             <div class="day-number">01<small>Day</small></div>
             <div class="day-content">
               <h3>Arrival in Cairo</h3>
-              <p>Upon arrival at Cairo International Airport, guests are welcomed by our local representative and transferred to the hotel in a private, air-conditioned vehicle. The remainder of the day is at leisure.</p>
+              <p>Upon arrival at Cairo International Airport, guests are welcomed by our local representative and transferred to the hotel in a private, air-conditioned vehicle.</p>
               <div class="day-tags"><span>Cairo</span><span class="gold">Night 1 of 2 in Cairo</span></div>
             </div>
           </article>
@@ -468,9 +485,9 @@
             <div class="day-content">
               <h3>The Pyramids of Giza, the Great Sphinx & the Grand Egyptian Museum</h3>
               <ul>
-                <li><strong>Pyramids of Giza</strong> — monuments of Khufu, Khafre and Menkaure, with a stop at the panoramic viewpoint.</li>
-                <li><strong>The Great Sphinx</strong> — lion-bodied, human-headed symbol of royal power.</li>
-                <li><strong>Grand Egyptian Museum</strong> — monumental collections and modern exhibition spaces.</li>
+                <li><strong>Pyramids of Giza</strong> — Khufu, Khafre and Menkaure monuments with panoramic viewpoint.</li>
+                <li><strong>The Great Sphinx</strong> — Old Kingdom guardian sculpture.</li>
+                <li><strong>Grand Egyptian Museum</strong> — galleries and collections.</li>
               </ul>
               <div class="day-tags"><span>Giza</span><span>Cairo</span><span class="gold">Night 2 of 2 in Cairo</span></div>
             </div>
@@ -482,9 +499,7 @@
               <h3>Cairo → Aswan · High Dam, Philae Temple & Cruise Embarkation</h3>
               <ul>
                 <li>Domestic flight from Cairo to Aswan.</li>
-                <li><strong>Aswan High Dam</strong> — with views of Lake Nasser.</li>
-                <li><strong>Philae Temple</strong> — island sanctuary of the goddess Isis, accessed by motorboat.</li>
-                <li>Embark the Nile cruise vessel and settle into your cabin.</li>
+                <li><strong>Aswan High Dam</strong> and <strong>Philae Temple</strong> by motorboat, followed by cruise embarkation.</li>
               </ul>
               <div class="day-tags"><span>Aswan</span><span>Nile Cruise</span><span class="gold">Night 1 of 3 on Cruise</span></div>
             </div>
@@ -493,13 +508,8 @@
           <article class="day">
             <div class="day-number">04<small>Day</small></div>
             <div class="day-content">
-              <h3>Kom Ombo — A Unique Temple Beside the Nile</h3>
-              <ul>
-                <li>Sailing through the landscapes of Upper Egypt.</li>
-                <li><strong>Kom Ombo Temple</strong> — the rare double sanctuary dedicated to Sobek and Horus the Elder.</li>
-                <li>Optional visit to the <strong>Crocodile Museum</strong>.</li>
-                <li>Afternoon at leisure on board as the vessel continues towards Edfu.</li>
-              </ul>
+              <h3>Kom Ombo — Double Sanctuary Beside the Nile</h3>
+              <p>Sailing north with a visit to Kom Ombo Temple and optional Crocodile Museum stop.</p>
               <div class="day-tags"><span>Kom Ombo</span><span>Nile Cruise</span><span class="gold">Night 2 of 3 on Cruise</span></div>
             </div>
           </article>
@@ -508,11 +518,7 @@
             <div class="day-number">05<small>Day</small></div>
             <div class="day-content">
               <h3>Edfu Temple — Sailing Towards Luxor</h3>
-              <ul>
-                <li><strong>Temple of Horus at Edfu</strong> — one of the best-preserved temples in Egypt.</li>
-                <li>Continue sailing through the Esna area and the <strong>Esna Lock</strong>, subject to navigation arrangements.</li>
-                <li>Afternoon on board with views of Upper Egypt's riverbanks.</li>
-              </ul>
+              <p>Visit the Temple of Horus at Edfu and transit the Esna area subject to navigation schedules.</p>
               <div class="day-tags"><span>Edfu</span><span>Nile Cruise</span><span class="gold">Night 3 of 3 on Cruise</span></div>
             </div>
           </article>
@@ -520,19 +526,8 @@
           <article class="day">
             <div class="day-number">06<small>Day</small></div>
             <div class="day-content">
-              <h3>Luxor — The Ancient City of Thebes → Hurghada</h3>
-              <p><strong>West Bank:</strong></p>
-              <ul>
-                <li><strong>Valley of the Kings</strong> — royal New Kingdom tombs.</li>
-                <li><strong>Temple of Queen Hatshepsut</strong> at Deir el-Bahari.</li>
-                <li><strong>Colossi of Memnon</strong>.</li>
-              </ul>
-              <p><strong>East Bank:</strong></p>
-              <ul>
-                <li><strong>Karnak Temple Complex</strong> — including the Great Hypostyle Hall.</li>
-                <li><strong>Luxor Temple</strong>.</li>
-              </ul>
-              <p>Private, air-conditioned road transfer to Hurghada, crossing the Eastern Desert.</p>
+              <h3>Luxor — West & East Banks → Hurghada</h3>
+              <p>Valley of the Kings, Hatshepsut Temple, Colossi of Memnon, Karnak and Luxor Temple, then road transfer to Hurghada.</p>
               <div class="day-tags"><span>Luxor</span><span>Hurghada</span><span class="gold">Night 1 of 3 in Hurghada</span></div>
             </div>
           </article>
@@ -541,11 +536,7 @@
             <div class="day-number">07<small>Day</small></div>
             <div class="day-content">
               <h3>Hurghada — First Full Day on the Red Sea</h3>
-              <ul>
-                <li>A full day at leisure on the Red Sea coast.</li>
-                <li>Optional activities: snorkelling, boat trips, island excursions, swimming, and beach activities.</li>
-                <li>Enjoy the resort's beaches, pools and recreational facilities.</li>
-              </ul>
+              <p>Resort leisure, beach access, and optional snorkelling or boat trips.</p>
               <div class="day-tags"><span>Hurghada</span><span class="gold">Night 2 of 3 in Hurghada</span></div>
             </div>
           </article>
@@ -554,11 +545,7 @@
             <div class="day-number">08<small>Day</small></div>
             <div class="day-content">
               <h3>Hurghada — Second Full Day on the Red Sea</h3>
-              <ul>
-                <li>A second unhurried day on the Red Sea.</li>
-                <li>Suggested experiences: snorkelling excursion to Giftun Island, a diving discovery session, a spa afternoon, or simply the beach.</li>
-                <li>Optional sunset dinner cruise (subject to availability).</li>
-              </ul>
+              <p>Second coastal day at leisure with optional island excursions or spa time.</p>
               <div class="day-tags"><span>Hurghada</span><span class="gold">Night 3 of 3 in Hurghada</span></div>
             </div>
           </article>
@@ -567,7 +554,7 @@
             <div class="day-number">09<small>Day</small></div>
             <div class="day-content">
               <h3>Hurghada → Cairo → Departure</h3>
-              <p>Check out from the resort and transfer to Hurghada International Airport for the domestic flight to Cairo. On arrival, proceed with onward international departure arrangements according to the confirmed flight schedule.</p>
+              <p>Transfer to Hurghada International Airport for the flight to Cairo and onward international departure.</p>
               <div class="day-tags"><span>Hurghada</span><span>Cairo</span><span class="gold">End of Programme</span></div>
             </div>
           </article>
@@ -579,41 +566,22 @@
       <div class="container">
         <span class="section-kicker">Services</span>
         <h2 class="section-title">What's Included</h2>
-        <p class="section-intro">
-          The programme is designed as a coordinated ground arrangement, bringing together accommodation,
-          domestic transportation, sightseeing and local destination services.
-        </p>
-
         <div class="inc-grid">
           <div class="inc-box">
             <h3>Included</h3>
             <ul>
-              <li>Airport meet-and-assist services per the itinerary</li>
-              <li>2 nights' hotel accommodation in Cairo with breakfast</li>
-              <li>3 nights' accommodation aboard a Nile cruise</li>
-              <li>3 nights' resort accommodation in Hurghada</li>
-              <li>Domestic flight: Cairo → Aswan</li>
-              <li>Domestic flight: Hurghada → Cairo</li>
-              <li>Full-board meals during the Nile cruise</li>
-              <li>Resort meal plan in Hurghada as specified in the final quotation</li>
-              <li>Private air-conditioned ground transportation</li>
-              <li>Transfer from Luxor to Hurghada by road</li>
-              <li>Professional English-speaking Egyptologist guide</li>
-              <li>Local operational assistance throughout</li>
+              <li>Airport meet-and-assist and private transfers</li>
+              <li>2 nights Cairo hotel with breakfast, 3 nights Nile cruise (full board), 3 nights Hurghada resort</li>
+              <li>Domestic flights Cairo → Aswan and Hurghada → Cairo</li>
+              <li>Road transfer Luxor → Hurghada and Egyptologist guide</li>
             </ul>
           </div>
-
           <div class="inc-box excl">
             <h3>Not Included</h3>
             <ul>
-              <li>International airfare</li>
-              <li>Egyptian entry visa</li>
-              <li>Entrance fees to archaeological sites and museums unless specified</li>
-              <li>Optional excursions and activities</li>
-              <li>Personal expenses and beverages</li>
-              <li>Tips and gratuities</li>
-              <li>Travel insurance</li>
-              <li>Any service not expressly mentioned as included</li>
+              <li>International airfare, entry visa, and travel insurance</li>
+              <li>Site/museum entrance fees unless specified</li>
+              <li>Optional excursions, beverages, personal expenses, and tips</li>
             </ul>
           </div>
         </div>
@@ -624,8 +592,6 @@
       <div class="container">
         <span class="section-kicker">Accommodation</span>
         <h2 class="section-title">Where You'll Stay</h2>
-        <p class="section-intro">Eight nights across Cairo, the Nile, and the Red Sea coast.</p>
-
         <div class="table-wrap">
           <table>
             <thead><tr><th>Destination</th><th>Nights</th><th>Accommodation</th></tr></thead>
@@ -644,14 +610,11 @@
       <div class="container">
         <span class="section-kicker">Before You Book</span>
         <h2 class="section-title">Important Programme Notes</h2>
-        <div class="notes" style="margin-top:26px">
+        <div class="notes">
           <ul>
-            <li>Nile cruise departures operate according to specific sailing schedules; the final programme is aligned with the confirmed cruise departure date.</li>
-            <li>Sightseeing in Aswan and Luxor may be adjusted to accommodate actual embarkation, disembarkation and sailing times.</li>
-            <li>Access to individual tombs and special archaeological areas is subject to current admission regulations and ticket availability.</li>
-            <li>Domestic flight schedules and availability are reconfirmed before final booking.</li>
-            <li>The transfer from Luxor to Hurghada is arranged by road.</li>
-            <li>The final departure connection in Cairo should allow sufficient time between domestic and international flights; an additional Cairo overnight may be advisable depending on flight timings.</li>
+            <li>Nile cruise sailing schedules and Esna Lock transits are subject to river authority adjustments.</li>
+            <li>Domestic flight timings are confirmed against international arrival/departure slots.</li>
+            <li>Hotel and cruise tiers can be customized for FIT or B2B group allocations.</li>
           </ul>
         </div>
       </div>
@@ -659,54 +622,22 @@
 
     <section class="section section-soft" id="related-tours">
       <div class="container">
-        <span class="section-kicker">Internal Linking & Trade Alternatives</span>
-        <h2 class="section-title">Compare Other Egypt Programmes</h2>
-        <p class="section-intro">Helpful companion routes for tour operators comparing Nile cruise lengths, coastal extensions, and city combinations.</p>
-
+        <span class="section-kicker">More Egypt Programmes</span>
+        <h2 class="section-title">Related Tours</h2>
         <div class="related-tours-grid">
           <article class="related-tour-card">
             <div>
-              <div class="card-media">
-                <img
-                  src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/ancient-wonders-panorama.webp"
-                  alt="Giza panorama for the 8-day Cairo, Luxor and Aswan Nile cruise"
-                  width="640" height="400" loading="lazy" decoding="async">
-              </div>
-              <span class="sector-tag">8 Days · 7 Nights</span>
-              <h3>Cairo, Luxor & Aswan Nile Cruise</h3>
-              <p>3 nights in Cairo plus a 4-night Nile cruise from Luxor to Aswan with domestic flights.</p>
+              <h3>7-Day Cairo & Alexandria</h3>
+              <p>Classic capital and Mediterranean heritage route.</p>
             </div>
-            <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/" class="related-tour-link">View 8-Day Nile Programme →</a>
+            <a class="related-tour-link" href="/tours/egypt/cairo-alexandria-tour-package-7-days/">View 7-Day Tour →</a>
           </article>
-
           <article class="related-tour-card">
             <div>
-              <div class="card-media">
-                <img
-                  src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-path-giza.webp"
-                  alt="Giza route for the 8-day Cairo, Nile cruise and Alexandria itinerary"
-                  width="640" height="400" loading="lazy" decoding="async">
-              </div>
-              <span class="sector-tag">8 Days · 7 Nights</span>
-              <h3>Cairo, Nile Cruise & Alexandria</h3>
-              <p>3 nights in Cairo, 3 nights sailing from Aswan to Luxor, and 1 night on the Mediterranean coast.</p>
+              <h3>8-Day Cairo, Nile Cruise & Alexandria</h3>
+              <p>Grand circuit combining Nile cruising with coastal culture.</p>
             </div>
-            <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days/" class="related-tour-link">View 8-Day Cultural Route →</a>
-          </article>
-
-          <article class="related-tour-card">
-            <div>
-              <div class="card-media">
-                <img
-                  src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp"
-                  alt="All Egypt tour packages portfolio"
-                  width="640" height="400" loading="lazy" decoding="async">
-              </div>
-              <span class="sector-tag">Full DMC Portfolio</span>
-              <h3>All Egypt Tours & B2B Routing</h3>
-              <p>Compare FIT, group, educational, and sports tourism packages across Egypt.</p>
-            </div>
-            <a href="/tours.html" class="related-tour-link">Explore All Tours →</a>
+            <a class="related-tour-link" href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">View 8-Day Tour →</a>
           </article>
         </div>
       </div>
@@ -714,75 +645,42 @@
 
     <section class="section" id="enquire">
       <div class="container">
-        <span class="section-kicker">Operations Desk</span>
-        <h2 class="section-title">Request Your 9-Day Proposal</h2>
-        <p class="section-intro">Coordinate dates, cruise tiers, Red Sea resort categories, and group allocations directly with our Cairo desk.</p>
-        <div class="enquiry-actions">
-          <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20quote%20for%20the%209-Day%20Cairo%2C%20Nile%20Cruise%20%26%20Hurghada%20Tour." target="_blank" rel="noopener noreferrer" class="button-whatsapp">WhatsApp Operations Desk ↗</a>
-          <a href="mailto:info@triptodeal.com?subject=9-Day%20Cairo%2C%20Nile%20Cruise%20%26%20Hurghada%20Enquiry" class="button">Email Operations Desk</a>
-          <a href="/contact-us" class="button button-outline">Contact Page</a>
+        <div class="enquiry-box">
+          <span class="section-kicker">Direct DMC Desk</span>
+          <h2 class="section-title">Request B2B or Private Quotation</h2>
+          <p class="section-intro">Send your travel dates, cabin/room tier, and guest count for a tailored quotation.</p>
+          <div class="enquiry-actions">
+            <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20quote%20for%20the%209-Day%20Cairo%2C%20Nile%20Cruise%20and%20Hurghada%20tour." target="_blank" rel="noopener noreferrer" class="button-whatsapp">WhatsApp Operations Desk ↗</a>
+            <a href="/contact-us" class="button-primary-dark">Contact Form →</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER_SLOT -->
   <footer class="tdd-footer">
     <div class="tdd-container">
-      <div class="tdd-footer-grid">
-        <div class="tdd-footer-brand">
-          <a href="/" class="tdd-footer-logo" aria-label="TripToDeal home">
-            <span class="tdd-logo-plate tdd-logo-plate--lg">
-              <img
-                src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png"
-                alt="TripToDeal Travel Services"
-                width="210" height="54"
-                loading="lazy" decoding="async">
-            </span>
-          </a>
-          <p>Your destination partner in Egypt. Inbound travel and destination management solutions for international tour operators, educational institutions, and organizations.</p>
-          <a href="/about-us.html" class="tdd-footer-more">Discover TripToDeal →</a>
-          <div class="tdd-footer-social" aria-label="Social media">
-            <a href="https://www.facebook.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
-            <a href="https://www.instagram.com/triptodeal/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
-            <a href="https://www.linkedin.com/in/tamer-abdelaal-25b8191a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
-          </div>
-        </div>
-
-        <div class="tdd-footer-col">
-          <h3>Discover</h3>
-          <a href="/">Home</a>
-          <a href="/about-us.html">About Us</a>
-          <a href="/tours.html">Tours</a>
-          <a href="/images/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
-          <a href="/gallery/">Visual Gallery</a>
-          <a href="/partnership.html">Partnerships</a>
-          <a href="/contact-us">Contact Us</a>
-        </div>
-
-        <div class="tdd-footer-col">
-          <h3>Our Expertise</h3>
-          <a href="/tours/egypt/">Classic Egypt</a>
-          <a href="/tours/nile-cruises/">Nile Cruises</a>
-          <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
-          <a href="/images/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
-        </div>
-
-        <div class="tdd-footer-col">
-          <h3>Cairo Operations Desk</h3>
-          <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
-          <a href="tel:+201144454404">+20 114 445 4404</a>
-          <p>Cairo, Egypt</p>
-        </div>
-      </div>
-
       <div class="tdd-footer-bottom">
-        <span>© TripToDeal Travel Services · Cairo, Egypt</span>
-        <a href="/gallery/">Gallery</a>
+        <span>© <span id="year">2026</span> TripToDeal Travel Services. All Rights Reserved.</span>
+        <a href="/partnership.html">Business Enquiries</a>
       </div>
     </div>
   </footer>
-  <!-- /FOOTER_SLOT -->
+
+  <script defer>
+    (function () {
+      var yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+      var btn = document.querySelector('.tdd-menu-toggle');
+      var nav = document.getElementById('tdd-main-menu');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var open = nav.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', String(open));
+        });
+      }
+    })();
+  </script>
 
   <script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
 </body>
