@@ -44,7 +44,6 @@
       font-weight: 800;
     }
 
-    /* Hero: image strictly before text + high-contrast readability */
     .tour-hero {
       display: flex;
       flex-direction: column;
@@ -69,12 +68,47 @@
     .tour-hero-content .eyebrow { color: #F3D59B; }
     .tour-hero-content .hero-description { color: #F1F5F9; }
 
-    /* Subnav & facts high contrast for 100 Accessibility */
     .subnav-bar { background: #FAF7F2; border-bottom: 1px solid rgba(10, 25, 40, 0.16); }
     .subnav-inner a { color: #0A1928 !important; font-weight: 600; }
     .subnav-inner a.subnav-highlight { background: #0A1928; color: #FFFFFF !important; }
     .eyebrow { color: #6E4B12 !important; font-weight: 700; }
     .tour-facts, .tour-facts dt, .tour-facts dd { color: #0A1928 !important; }
+
+    .gallery-bridge {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 20px;
+      margin-top: 24px;
+      border-radius: 12px;
+      background: #FAF7F2;
+      border: 1px solid rgba(10, 25, 40, 0.14);
+    }
+    .gallery-bridge-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .gallery-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #0A1928;
+      background: #FFFFFF;
+      border: 1px solid rgba(10, 25, 40, 0.18);
+      text-decoration: none;
+    }
+    .gallery-chip:hover { border-color: #C69C46; background: #FFF8E7; }
+
+    .day-gallery-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #6E4B12;
+      text-decoration: underline;
+    }
 
     .enquiry-actions {
       display: flex;
@@ -161,42 +195,7 @@
       "name": "TripToDeal Travel Services",
       "url": "https://triptodeal.com",
       "logo": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png"
-    },
-    "itinerary": {
-      "@type": "ItemList",
-      "numberOfItems": 8,
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Arrival in Cairo – Welcome to Egypt" },
-        { "@type": "ListItem", "position": 2, "name": "Giza Pyramids, Great Sphinx & Grand Egyptian Museum" },
-        { "@type": "ListItem", "position": 3, "name": "Historic Cairo, Citadel & Khan El Khalili" },
-        { "@type": "ListItem", "position": 4, "name": "Fly to Aswan, Philae Temple & Nile Cruise Embarkation" },
-        { "@type": "ListItem", "position": 5, "name": "Sail the Nile – Kom Ombo & Temple of Horus at Edfu" },
-        { "@type": "ListItem", "position": 6, "name": "Luxor West Bank – Valley of the Kings & Hatshepsut Temple" },
-        { "@type": "ListItem", "position": 7, "name": "Karnak Temple & Transfer to Alexandria" },
-        { "@type": "ListItem", "position": 8, "name": "Bibliotheca Alexandrina, Qaitbay Citadel & Final Departure" }
-      ]
     }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://triptodeal.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Egypt Tours", "item": "https://triptodeal.com/tours/egypt/" },
-      { "@type": "ListItem", "position": 3, "name": "Cairo, Nile Cruise & Alexandria (8 Days)", "item": "https://triptodeal.com/tours/egypt/cairo-nile-cruise-alexandria-8-days/" }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "TripToDeal Travel Services",
-    "url": "https://triptodeal.com",
-    "logo": "https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/2c4df50d428b6a2164cbc287e3e09bc86e4be92b/images/triptodeal-logo.png",
-    "areaServed": "EG"
   }
   </script>
 </head>
@@ -247,6 +246,7 @@
     <a href="#inclusions">Inclusions</a>
     <a href="#faq">FAQs</a>
     <a href="#related-tours">Related Tours</a>
+    <a href="/gallery/?from=cairo-nile-cruise-alexandria-8-days">Gallery Archive</a>
     <a href="#enquiry" class="subnav-highlight">Request Quote</a>
   </div>
 </nav>
@@ -309,6 +309,16 @@
         </dl>
       </aside>
     </div>
+
+    <div class="gallery-bridge" aria-label="Visual archive shortcuts">
+      <span><strong>Explore stop visuals in the Gallery</strong> (deep-linked by route):</span>
+      <div class="gallery-bridge-links">
+        <a class="gallery-chip" href="/gallery/?cat=giza&from=cairo-nile-cruise-alexandria-8-days">Giza & Desert</a>
+        <a class="gallery-chip" href="/gallery/?cat=aswan&from=cairo-nile-cruise-alexandria-8-days">Aswan & Philae</a>
+        <a class="gallery-chip" href="/gallery/?cat=nile&from=cairo-nile-cruise-alexandria-8-days">Nile Panorama</a>
+        <a class="gallery-chip" href="/gallery/?cat=luxor&from=cairo-nile-cruise-alexandria-8-days">Luxor & Karnak</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -363,8 +373,8 @@
         <div class="day-number">DAY 01 · CAIRO (NIGHT 1 OF 3)</div>
         <h3>Arrival in Cairo – Welcome to Egypt</h3>
         <p>Upon arrival at Cairo International Airport, our representative welcomes you inside the terminal, assists with arrival formalities, and coordinates your private transfer.</p>
-        <p>Check in to your selected hotel in Cairo and enjoy the remainder of the day at leisure.</p>
         <p class="overnight"><strong>Overnight:</strong> Cairo.</p>
+        <a class="day-gallery-link" href="/gallery/?cat=giza&from=cairo-nile-cruise-alexandria-8-days#itinerary-day-1">View Giza gallery →</a>
       </div>
     </article>
 
@@ -376,22 +386,20 @@
       <div class="day-content">
         <div class="day-number">DAY 02 · CAIRO (NIGHT 2 OF 3)</div>
         <h3>Giza Pyramids, Great Sphinx & Grand Egyptian Museum</h3>
-        <p>After breakfast, depart for the Giza Plateau to explore the Great Pyramid of Khufu, Khafre, and Menkaure alongside the Great Sphinx.</p>
-        <p>Continue to the Grand Egyptian Museum (GEM) to explore its world-renowned Pharaonic treasures with your private Egyptologist.</p>
+        <p>After breakfast, depart for the Giza Plateau to explore the Great Pyramid of Khufu, Khafre, and Menkaure alongside the Great Sphinx and Grand Egyptian Museum.</p>
         <p class="overnight"><strong>Overnight:</strong> Cairo.</p>
       </div>
     </article>
 
     <article class="itinerary-day">
       <div class="itinerary-day-image">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/camel-riding-giza.webp"
-             alt="Historic Cairo and desert horizon" width="800" height="500" decoding="async">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/desert-sunset-egypt.webp"
+             alt="Historic Cairo and desert sunset horizon" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 03 · CAIRO (NIGHT 3 OF 3)</div>
         <h3>Historic Cairo & Khan El Khalili Bazaar</h3>
-        <p>Discover the layered heritage of Cairo with visits to the Citadel of Saladin, the Alabaster Mosque, and historic Cairo districts.</p>
-        <p>Conclude the day with a guided walk through the traditional alleys of Khan El Khalili Bazaar.</p>
+        <p>Discover the Citadel of Saladin, historic mosques, and Khan El Khalili Bazaar with your licensed Egyptologist.</p>
         <p class="overnight"><strong>Overnight:</strong> Cairo.</p>
       </div>
     </article>
@@ -404,9 +412,9 @@
       <div class="day-content">
         <div class="day-number">DAY 04 · NILE CRUISE (NIGHT 1 OF 3)</div>
         <h3>Fly to Aswan – Philae Temple & Cruise Embarkation</h3>
-        <p>Take a morning domestic flight from Cairo to Aswan and transfer to embark on your Nile Cruise in time for lunch.</p>
-        <p>In the afternoon, cross by motorboat to Agilkia Island to explore the enchanting Temple of Philae dedicated to the goddess Isis.</p>
+        <p>Morning flight to Aswan, Nile Cruise embarkation, and afternoon boat visit to Philae Temple on Agilkia Island.</p>
         <p class="overnight"><strong>Overnight:</strong> Nile Cruise – Aswan.</p>
+        <a class="day-gallery-link" href="/gallery/?cat=aswan&from=cairo-nile-cruise-alexandria-8-days">View Aswan & Philae gallery →</a>
       </div>
     </article>
 
@@ -418,37 +426,35 @@
       <div class="day-content">
         <div class="day-number">DAY 05 · NILE CRUISE (NIGHT 2 OF 3)</div>
         <h3>Sail the Nile – Kom Ombo & Temple of Horus at Edfu</h3>
-        <p>Begin sailing north along the Nile, stopping at Kom Ombo to visit its unique riverside double temple dedicated to Sobek and Haroeris.</p>
-        <p>Continue to Edfu to explore the remarkably preserved Temple of Horus before relaxing on board as the ship sails toward Luxor.</p>
+        <p>Sail north along the Nile with stops at Kom Ombo and Edfu before cruising toward Luxor.</p>
         <p class="overnight"><strong>Overnight:</strong> Nile Cruise.</p>
       </div>
     </article>
 
     <article class="itinerary-day">
       <div class="itinerary-day-image">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(1).webp"
-             alt="Luxor monuments and temple architecture" width="800" height="500" decoding="async">
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/1dd540bf41758d1f74d726677751c892537d70fc/Luxor%20Temple.webp"
+             alt="Luxor Temple and West Bank heritage" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 06 · NILE CRUISE (NIGHT 3 OF 3)</div>
         <h3>Luxor West Bank – Valley of the Kings & Hatshepsut Temple</h3>
-        <p>Cross to the West Bank of Luxor to explore the royal tombs of the Valley of the Kings, the terraced Mortuary Temple of Queen Hatshepsut, and the Colossi of Memnon.</p>
-        <p>Return to your Nile Cruise for your final evening aboard in Luxor.</p>
+        <p>Explore the Valley of the Kings, Hatshepsut Temple, and the Colossi of Memnon before your final evening aboard in Luxor.</p>
         <p class="overnight"><strong>Overnight:</strong> Nile Cruise – Luxor.</p>
       </div>
     </article>
 
     <article class="itinerary-day">
       <div class="itinerary-day-image">
-        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(2).webp"
+        <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(6).webp"
              alt="Karnak Temple Hypostyle Hall before Alexandria transfer" width="800" height="500" decoding="async">
       </div>
       <div class="day-content">
         <div class="day-number">DAY 07 · ALEXANDRIA (NIGHT 1 OF 1)</div>
         <h3>Karnak Temple & Transfer to Alexandria</h3>
-        <p>Disembark after breakfast to tour the colossal Hypostyle Hall of Karnak Temple in Luxor.</p>
-        <p>Travel north to Alexandria, check into your seafront hotel, and enjoy an afternoon stroll along the Mediterranean coast.</p>
+        <p>Tour Karnak Temple after disembarkation, then travel north to Alexandria for your seafront stay.</p>
         <p class="overnight"><strong>Overnight:</strong> Alexandria.</p>
+        <a class="day-gallery-link" href="/gallery/?cat=luxor&from=cairo-nile-cruise-alexandria-8-days">View Luxor & Karnak gallery →</a>
       </div>
     </article>
 
@@ -460,8 +466,7 @@
       <div class="day-content">
         <div class="day-number">DAY 08 · DEPARTURE</div>
         <h3>Bibliotheca Alexandrina, Qaitbay Citadel & Final Departure</h3>
-        <p>Begin the morning with visits to the modern Bibliotheca Alexandrina and the historic 15th-century Qaitbay Citadel overlooking the Mediterranean.</p>
-        <p>Continue with a private transfer to the airport for your international departure flight, bringing your Egyptian journey to a close.</p>
+        <p>Visit the Bibliotheca Alexandrina and Qaitbay Citadel, followed by your private airport transfer.</p>
         <p class="overnight"><strong>End of Services.</strong></p>
       </div>
     </article>
@@ -477,21 +482,9 @@
     </div>
     <p>The programme includes seven nights across Cairo, an Aswan-to-Luxor Nile Cruise, and Alexandria.</p>
     <div class="accommodation-grid">
-      <div class="accommodation-card">
-        <h3>Cairo</h3>
-        <p>3 Nights</p>
-        <span>Selected 4-star or 5-star hotel</span>
-      </div>
-      <div class="accommodation-card">
-        <h3>Nile Cruise (Aswan–Luxor)</h3>
-        <p>3 Nights</p>
-        <span>Full-board Nile cruise sailing north</span>
-      </div>
-      <div class="accommodation-card">
-        <h3>Alexandria</h3>
-        <p>1 Night</p>
-        <span>Selected Mediterranean hotel</span>
-      </div>
+      <div class="accommodation-card"><h3>Cairo</h3><p>3 Nights</p><span>Selected 4-star or 5-star hotel</span></div>
+      <div class="accommodation-card"><h3>Nile Cruise (Aswan–Luxor)</h3><p>3 Nights</p><span>Full-board Nile cruise sailing north</span></div>
+      <div class="accommodation-card"><h3>Alexandria</h3><p>1 Night</p><span>Selected Mediterranean hotel</span></div>
     </div>
   </div>
 </section>
@@ -540,15 +533,15 @@
     <div class="faq-list">
       <details class="faq-item">
         <summary>How are the 7 nights distributed in this 8-day Egypt tour?</summary>
-        <p>The itinerary includes 3 nights in Cairo, 3 nights aboard a Nile Cruise sailing from Aswan to Luxor, and 1 night in Alexandria.</p>
+        <p>3 nights in Cairo, 3 nights aboard a Nile Cruise from Aswan to Luxor, and 1 night in Alexandria.</p>
       </details>
       <details class="faq-item">
         <summary>Which direction does the Nile Cruise sail?</summary>
-        <p>The cruise starts in Aswan and sails north along the Nile to Luxor, visiting Philae Temple, Kom Ombo, Edfu, and Luxor's East and West Banks.</p>
+        <p>From Aswan north to Luxor, visiting Philae, Kom Ombo, Edfu, and Luxor.</p>
       </details>
       <details class="faq-item">
         <summary>Can TripToDeal tailor this itinerary for private clients or B2B groups?</summary>
-        <p>Yes. We customize hotel categories, Nile cruise tiers, domestic flight connections, and optional excursions for both private travellers and international travel partners.</p>
+        <p>Yes. Hotel tiers, cruise categories, flights, and optional excursions are customized for FIT and B2B partners.</p>
       </details>
     </div>
   </div>
@@ -564,12 +557,12 @@
       <article class="related-tour-card">
         <div>
           <div class="related-tour-media">
-            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(3).webp"
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(15).webp"
                  alt="8-Day Cairo, Luxor and Aswan Nile Cruise" width="640" height="400" decoding="async">
           </div>
           <span class="related-tour-tag">8 Days · 7 Nights</span>
           <h3>Cairo, Luxor & Aswan Nile Cruise</h3>
-          <p>All-Inclusive ground and river option with 3 nights in Cairo and a 4-night Luxor–Aswan cruise.</p>
+          <p>3 nights in Cairo and a 4-night Luxor–Aswan cruise.</p>
         </div>
         <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/" class="related-tour-link">View 8-Day Nile Programme →</a>
       </article>
@@ -582,7 +575,7 @@
           </div>
           <span class="related-tour-tag">9 Days · 8 Nights</span>
           <h3>Cairo, Nile Cruise & Hurghada</h3>
-          <p>Pairs Upper Egypt cruising with 3 unhurried nights on the Red Sea coast in Hurghada.</p>
+          <p>Pairs Upper Egypt cruising with 3 nights on the Red Sea coast.</p>
         </div>
         <a href="/tours/egypt/nile-cruise-luxor-hurghada-9-days/" class="related-tour-link">View 9-Day Red Sea Programme →</a>
       </article>
@@ -590,12 +583,12 @@
       <article class="related-tour-card">
         <div>
           <div class="related-tour-media">
-            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(4).webp"
+            <img src="https://raw.githubusercontent.com/tamerato2008-create/TripToDeal-Website/ec7753c248d94b4995383db009910c96c24fed66/images/karnak-temple/karnak%20temple%20(18).webp"
                  alt="All Egypt Tours" width="640" height="400" decoding="async">
           </div>
           <span class="related-tour-tag">Full DMC Portfolio</span>
           <h3>All Egypt Tours & B2B Routing</h3>
-          <p>Explore FIT, group, educational, and sports tourism packages managed from Cairo.</p>
+          <p>Explore FIT, group, educational, and sports tourism packages.</p>
         </div>
         <a href="/tours.html" class="related-tour-link">Explore All Tours →</a>
       </article>
@@ -608,7 +601,7 @@
     <div class="enquiry-content">
       <p class="eyebrow">TRIPTODEAL – EGYPT DESTINATION MANAGEMENT</p>
       <h2>Plan Your Journey with TripToDeal</h2>
-      <p>Share your travel dates, group size, and hotel or Nile cruise category preferences — our Cairo operations desk prepares tailored B2B and private proposals.</p>
+      <p>Share travel dates, group size, and hotel or Nile cruise preferences with our Cairo operations desk.</p>
       <div class="enquiry-actions">
         <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20a%20quote%20for%20the%208-Day%20Cairo%2C%20Nile%20Cruise%20%26%20Alexandria%20Tour." target="_blank" rel="noopener noreferrer" class="button-whatsapp">WhatsApp Operations Desk ↗</a>
         <a href="mailto:info@triptodeal.com?subject=8-Day%20Cairo%2C%20Nile%20Cruise%20%26%20Alexandria%20Enquiry" class="primary-button">Email Operations Desk</a>
@@ -648,6 +641,7 @@
         <a href="/about-us.html">About Us</a>
         <a href="/tours.html">Tours</a>
         <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
+        <a href="/gallery/">Visual Gallery</a>
         <a href="/partnership.html">Partnerships</a>
         <a href="/contact-us">Contact Us</a>
       </div>
@@ -657,46 +651,18 @@
         <a href="/tours/egypt/">Classic Egypt</a>
         <a href="/tours/nile-cruises/">Nile Cruises</a>
         <a href="/tours/egypt/cairo-luxor-aswan-nile-cruise-8-days/">Group Travel</a>
-        <a href="/tours/egypt/cairo-nile-cruise-alexandria-8-days.html">Educational Travel</a>
-        <a href="/sports-tourism/field-hockey-tours-egypt/">Sports Tourism</a>
-        <a href="/partnership.html">B2B Partnerships</a>
+        <a href="/sports-tourism/field-hockey-tours-egypt/">Field Hockey Tours</a>
       </div>
 
-      <div class="tdd-footer-col tdd-footer-contact">
-        <h3>Contact Our Team</h3>
+      <div class="tdd-footer-col">
+        <h3>Cairo Operations Desk</h3>
         <a href="mailto:info@triptodeal.com">info@triptodeal.com</a>
-        <a href="mailto:tamer@triptodeal.com">tamer@triptodeal.com</a>
-        <div class="tdd-footer-meta">
-          <span>Mobile & WhatsApp</span>
-          <a href="tel:+201144454404">+20 114 445 4404</a>
-          <a href="https://wa.me/201144454404?text=Hello%20TripToDeal%20DMC%2C%20we%20would%20like%20to%20connect%20with%20operations." target="_blank" rel="noopener noreferrer">WhatsApp Operations Desk ↗</a>
-        </div>
-        <a href="/contact-us" class="tdd-footer-btn">Contact Us ↗</a>
+        <a href="tel:+201144454404">+20 114 445 4404</a>
+        <p>Cairo, Egypt</p>
       </div>
-    </div>
-
-    <div class="tdd-footer-bottom">
-      <span>© <span id="year">2026</span> TripToDeal Travel Services. All Rights Reserved.</span>
-      <span>Inbound Travel & Destination Management – Egypt</span>
-      <a href="/partner-with-us/">Business Enquiries</a>
     </div>
   </div>
 </footer>
-
-<script defer>
-  (function () {
-    var yearEl = document.getElementById("year");
-    if (yearEl) yearEl.textContent = new Date().getFullYear();
-    var btn = document.querySelector('.tdd-menu-toggle');
-    var nav = document.getElementById('tdd-main-menu');
-    if (btn && nav) {
-      btn.addEventListener('click', function () {
-        var open = nav.classList.toggle('is-open');
-        btn.setAttribute('aria-expanded', String(open));
-      });
-    }
-  })();
-</script>
 
 <script src="https://api.usedalil.tech/widget.js" data-key="pk_NM7gcmBIeRp16u4iHOunTzUF" data-cfasync="false" async></script>
 </body>
